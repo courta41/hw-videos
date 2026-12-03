@@ -20,7 +20,7 @@ You own the outcome: **500 followers by day 7** (the start date is in `data/stat
    - package: the Drive folder has 10 videos, and `schedule_final.json` has 10 drive_ids.
 
    If a check fails, retry that stage once. If it still fails, mark it `error` with the reason (`python3 studio/status.py stage <name> error "<reason>"`), add a `block` problem, and carry on with whatever can still ship. For example, ship 8 videos instead of 10.
-4. Check yesterday's Chromebook work from `publish_*.json` (skill 6). Each unscheduled post becomes a problem plus a notification telling the owner what to do.
+4. Check yesterday's Chromebook work from `publish_*.json` (skill 6). Each `failed` post, or any video in the day's schedule with no entry at all, becomes a problem plus a notification telling the owner what to do. `already_posted` entries are fine and are not problems.
 5. **Optimise** (once analytics exist). Update `data/playbook.json` with:
    - `do`: top-quartile patterns, with evidence
    - `avoid`: bottom-quartile patterns that appeared at least twice
