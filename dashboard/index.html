@@ -56,6 +56,29 @@ svg text{paint-order:stroke;stroke:var(--zone);stroke-width:4px;font-family:Inte
 .legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;color:var(--mute);margin-top:8px}
 .legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:-1px}
 @media(max-width:600px){.fig{min-height:520px}.goal{grid-template-columns:100px minmax(0,1fr)}.log div{grid-template-columns:max-content minmax(0,1fr)}.log em{display:none}}
+.skills{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.sk{all:unset;box-sizing:border-box;cursor:pointer;display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;align-items:start;border:1px solid var(--line);border-radius:10px;padding:12px;background:var(--bg)}
+.sk:hover,.sk:focus-visible{border-color:var(--cobalt);box-shadow:0 0 0 3px color-mix(in srgb,var(--cobalt) 18%,transparent)}
+.sk .no{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font:700 18px "Space Grotesk",sans-serif;border:4px solid var(--wait);color:var(--ink)}
+.sk b{display:block;font:600 15px "Space Grotesk",sans-serif}
+.sk span{display:block;font-size:13px;color:var(--mute);line-height:1.35;margin-top:2px}
+.sk em{display:inline-block;font:600 11px Inter,sans-serif;font-style:normal;margin-top:6px;padding:1px 7px;border-radius:9px;background:var(--zone);color:var(--cobalt)}
+.stn{cursor:pointer}.stn:hover circle.ring{stroke-width:7}
+#drawer{position:fixed;top:0;right:0;bottom:0;width:min(640px,100%);background:var(--bg);border-left:1px solid var(--line);box-shadow:-12px 0 40px rgba(0,0,0,.18);z-index:20;display:flex;flex-direction:column;padding-top:env(safe-area-inset-top,0px)}
+#drawer header{padding:16px 20px;border-bottom:1px solid var(--line);display:grid;gap:8px}
+#drawer h2{font-size:24px}
+#drawer .acts{display:flex;flex-wrap:wrap;gap:8px}
+.btn{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:600 14px Inter,sans-serif;text-decoration:none;cursor:pointer}
+.btn.pri{background:var(--cobalt);border-color:var(--cobalt);color:#fff}
+.btn:hover{border-color:var(--cobalt)}
+#drawer .body{overflow:auto;padding:12px 20px 40px;padding-bottom:calc(40px + env(safe-area-inset-bottom,0px));font-size:15px}
+#drawer .body h3{font:600 17px "Space Grotesk",sans-serif;margin:18px 0 6px}
+#drawer .body pre{background:var(--zone);padding:10px;border-radius:6px;overflow-x:auto;font-size:12.5px}
+#drawer .body code{font-size:13px;background:var(--zone);padding:0 3px;border-radius:3px;overflow-wrap:anywhere}
+#drawer .body table{border-collapse:collapse;font-size:13px;display:block;overflow-x:auto}
+#drawer .body td,#drawer .body th{border:1px solid var(--line);padding:4px 6px;text-align:left;vertical-align:top}
+.statebox{background:var(--zone);border-radius:8px;padding:8px 10px;font-size:14px}
+#scrim{position:fixed;inset:0;background:rgba(5,10,30,.35);z-index:19}
 @media(prefers-reduced-motion:reduce){.pulse{animation:none!important}}
 @keyframes pulse{0%{r:30}70%{r:44;opacity:0}100%{r:44;opacity:0}}
 .pulse{animation:pulse 1.6s ease-out infinite}
@@ -83,6 +106,10 @@ svg text{paint-order:stroke;stroke:var(--zone);stroke-width:4px;font-family:Inte
   </div>
 </div></section>
 
+<section class="band" style="padding-top:0"><div class="wrap">
+  <div class="panel"><h2>Skills <small>click any skill (or a station on the map) to open it</small></h2><div class="skills" id="skills"></div></div>
+</div></section>
+
 <section class="band" style="padding-top:0"><div class="wrap grid2">
   <div class="panel"><h2>Problems found <small id="pCount"></small></h2><ul class="list" id="probs"></ul></div>
   <div class="panel"><h2>Activity <small>latest first</small></h2><div class="log" id="log"></div></div>
@@ -92,6 +119,15 @@ svg text{paint-order:stroke;stroke:var(--zone);stroke-width:4px;font-family:Inte
   <div class="panel"><h2>Today's videos by stage <small id="vCount"></small></h2><div class="lanes" id="lanes"></div></div>
 </div></section>
 </main>
+<div id="scrim" hidden></div>
+<aside id="drawer" hidden aria-label="Skill details">
+  <header><div style="display:flex;justify-content:space-between;gap:12px;align-items:start"><h2 id="dTitle">Skill</h2><button class="btn" id="dClose" aria-label="Close">Close</button></div>
+    <div id="dWhere" style="color:var(--mute);font-size:14px"></div>
+    <div class="statebox" id="dState"></div>
+    <div class="acts"><a class="btn pri" id="dRun" href="#" target="_blank" rel="noopener">Run in Claude</a><a class="btn" id="dGh" href="#" target="_blank" rel="noopener">Open on GitHub</a><button class="btn" id="dCopy">Copy run instruction</button></div>
+  </header>
+  <div class="body" id="dBody"></div>
+</aside>
 
 <script>
 {
@@ -123,18 +159,20 @@ function draw(){
   // signal box (chief of staff) with spokes
   pos.forEach(p=>{h+=`<line x1="${cx}" y1="${cy}" x2="${p[0]}" y2="${p[1]}" stroke="var(--line)" stroke-width="1.5" stroke-dasharray="4 5"/>`});
   const cos=S.stages&&S.run&&S.run.finished?"done":"running";
-  h+=`<rect x="${cx-(narrow?78:104)}" y="${cy-38}" width="${narrow?156:208}" height="76" rx="12" fill="var(--bg)" stroke="var(--cobalt)" stroke-width="2"/>`;
+  h+=`<g class="stn" data-k="chief" tabindex="0" role="button" aria-label="Open Chief of staff"><rect x="${cx-(narrow?78:104)}" y="${cy-38}" width="${narrow?156:208}" height="76" rx="12" fill="var(--bg)" stroke="var(--cobalt)" stroke-width="2"/>`;
   h+=`<text x="${cx}" y="${cy-8}" text-anchor="middle" font-size="15" font-weight="600" fill="var(--ink)" style="stroke:var(--bg)">8 Chief of staff</text>`;
-  h+=`<text x="${cx}" y="${cy+14}" text-anchor="middle" font-size="13" fill="${openP.length?"var(--red)":"var(--wealth)"}" style="stroke:var(--bg)">${openP.length} open problem${openP.length==1?"":"s"}</text>`;
+  h+=`<text x="${cx}" y="${cy+14}" text-anchor="middle" font-size="13" fill="${openP.length?"var(--red)":"var(--wealth)"}" style="stroke:var(--bg)">${openP.length} open problem${openP.length==1?"":"s"}</text></g>`;
   STAGES.forEach(([k,label,sub],i)=>{
     const [x,y]=pos[i],st=(S.stages[k]||{}).state||"waiting",c=stateCol(st),isTop=i<4;
+    h+=`<g class="stn" data-k="${k}" tabindex="0" role="button" aria-label="Open ${esc(label)}">`;
     if(st==="running")h+=`<circle class="pulse" cx="${x}" cy="${y}" r="30" fill="none" stroke="var(--cobalt)" stroke-width="3"/>`;
-    h+=`<circle cx="${x}" cy="${y}" r="24" fill="var(--bg)" stroke="${c}" stroke-width="5"/>`;
+    h+=`<circle class="ring" cx="${x}" cy="${y}" r="24" fill="var(--bg)" stroke="${c}" stroke-width="5"/>`;
     const hasP=openP.some(p=>p.skill===k||(k==="edit"&&p.skill==="review"&&false));
     h+=`<text x="${x}" y="${y+5}" text-anchor="middle" font-size="14" font-weight="700" fill="${c}" style="stroke:var(--bg)">${st==="done"?"✓":st==="error"?"!":st==="running"?"●":"–"}</text>`;
     const ly=isTop?y-36:y+44;
     h+=`<text x="${x}" y="${ly}" text-anchor="middle" font-size="${narrow?12:14}" font-weight="600" fill="var(--ink)">${esc(narrow?label.replace(/^\d /,""):label)}</text>`;
     if((x1-x0)/4>=200)h+=`<text x="${x}" y="${ly+(isTop?-17:17)}" text-anchor="middle" font-size="12" fill="var(--mute)">${esc(sub)}</text>`;
+    h+=`</g>`;
     const vs=counts[k]||[];
     if(vs.length){ // queued video tokens beside the station
       const per=narrow?5:10;vs.forEach((v,j)=>{const col=j%per,row=Math.floor(j/per);const tx=x-((Math.min(vs.length,per)-1)*9)/2+col*9,ty=(isTop?y+40:y-40)+(isTop?row*9:-row*9);
@@ -192,14 +230,53 @@ function render(){
   document.getElementById("day").textContent="Run day: "+(S.day||"–");
   document.getElementById("upd").textContent="Updated "+fmt(S.updated);
   document.getElementById("run").textContent=S.run&&S.run.summary?S.run.summary:"";
-  draw();ring();lists();lanes();
+  draw();ring();lists();lanes();if(K.length)cards();
 }
+let K=[];
+const SKEY={analytics:"hw-7-analytics",research:"hw-1-research",create:"hw-2-create",review:"hw-3-review",edit:"hw-4-edit",package:"hw-5-package",publish:"hw-6-publish",collect:"hw-7-analytics",chief:"hw-8-chief-of-staff"};
+function md(t){
+  const lines=esc(t).split("\n");let o="",inCode=false,inList=false,inTab=false;
+  const inl=x=>x.replace(/`([^`]+)`/g,"<code>$1</code>").replace(/\*\*([^*]+)\*\*/g,"<strong>$1</strong>").replace(/(https:\/\/[^\s)<]+)/g,'<a href="$1" target="_blank" rel="noopener">$1</a>');
+  const close=()=>{if(inList){o+="</ul>";inList=false}if(inTab){o+="</table>";inTab=false}};
+  for(const l of lines){
+    if(l.startsWith("```")){close();o+=inCode?"</pre>":"<pre>";inCode=!inCode;continue}
+    if(inCode){o+=l+"\n";continue}
+    if(/^#{1,3} /.test(l)){close();o+=`<h3>${inl(l.replace(/^#+ /,""))}</h3>`;continue}
+    if(/^\s*([-*]|\d+\.) /.test(l)){if(inTab)close();if(!inList){o+="<ul>";inList=true}o+=`<li>${inl(l.replace(/^\s*([-*]|\d+\.) /,""))}</li>`;continue}
+    if(/^\|/.test(l)){if(/^\|[-| ]+\|$/.test(l))continue;if(inList)close();if(!inTab){o+="<table>";inTab=true}o+="<tr>"+l.split("|").slice(1,-1).map(c=>`<td>${inl(c.trim())}</td>`).join("")+"</tr>";continue}
+    close();if(l.trim())o+=`<p>${inl(l)}</p>`;
+  }
+  close();if(inCode)o+="</pre>";return o;
+}
+function skState(k){if(!S)return{state:"waiting",summary:""};if(k.stage==="chief")return S.run&&S.run.finished?{state:"done",summary:S.run.summary}:{state:S.run?"running":"waiting",summary:"Supervising today's run"};return S.stages[k.stage]||{state:"waiting",summary:""}}
+function cards(){
+  document.getElementById("skills").innerHTML=K.map(k=>{const st=skState(k);return`<button class="sk" data-id="${esc(k.id)}"><div class="no" style="border-color:${stateCol(st.state)}">${k.n}</div><div><b>${esc(k.title.replace(/^Skill \d+:\s*/,""))}</b><span>${esc(st.summary||k.where)}</span><em>${k.kind==="chrome"?"Chromebook":"Cloud"} · ${esc(st.state)}</em></div></button>`}).join("");
+}
+function openSkill(id){
+  const k=K.find(x=>x.id===id);if(!k)return;const st=skState(k);
+  document.getElementById("dTitle").textContent=k.title;
+  document.getElementById("dWhere").textContent=k.where+" · "+k.description;
+  document.getElementById("dState").innerHTML=`<b style="color:${stateCol(st.state)}">${esc(st.state)}</b> ${esc(st.summary||"")}${st.updated?` <span style="color:var(--mute)">· ${fmt(st.updated)}</span>`:""}`;
+  const run=document.getElementById("dRun");run.href="https://claude.ai/new?q="+encodeURIComponent(k.run);run.textContent=k.kind==="chrome"?"Run in Claude (Chrome)":"Run now in Claude";
+  document.getElementById("dGh").href=k.url;
+  document.getElementById("dCopy").onclick=async e=>{try{await navigator.clipboard.writeText(k.run);e.target.textContent="Copied"}catch(_){e.target.textContent="Copy failed"}setTimeout(()=>e.target.textContent="Copy run instruction",1600)};
+  document.getElementById("dBody").innerHTML=md(k.body);
+  document.getElementById("drawer").hidden=false;document.getElementById("scrim").hidden=false;
+  try{history.replaceState(null,"","#"+id)}catch(_){}
+}
+function closeSkill(){document.getElementById("drawer").hidden=true;document.getElementById("scrim").hidden=true;try{history.replaceState(null,"",location.pathname+location.search)}catch(_){}}
+document.getElementById("dClose").onclick=closeSkill;document.getElementById("scrim").onclick=closeSkill;
+document.addEventListener("keydown",e=>{if(e.key==="Escape")closeSkill()});
+document.getElementById("skills").addEventListener("click",e=>{const b=e.target.closest(".sk");if(b)openSkill(b.dataset.id)});
+svg.addEventListener("click",e=>{const g=e.target.closest(".stn");if(g)openSkill(SKEY[g.dataset.k])});
+svg.addEventListener("keydown",e=>{const g=e.target.closest(".stn");if(g&&(e.key==="Enter"||e.key===" ")){e.preventDefault();openSkill(SKEY[g.dataset.k])}});
+async function loadSkills(){try{const r=await fetch("skills.json",{cache:"no-store"});if(r.ok){K=await r.json();cards();const h=location.hash.slice(1);if(h&&K.some(k=>k.id===h))openSkill(h)}}catch(e){}}
 async function load(){
   try{const r=await fetch("status.json?ts="+Date.now(),{cache:"no-store"});if(r.ok){S=await r.json();render();return}}catch(e){}
   if(!S){document.getElementById("flowNote").textContent="Status file not found yet"}
 }
 const ro=new ResizeObserver(()=>draw());ro.observe(box);
 matchMedia("(prefers-color-scheme: dark)").addEventListener?.("change",()=>draw());
-load();setInterval(load,60000);
+loadSkills();load();setInterval(load,60000);
 }
 </script>

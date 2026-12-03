@@ -37,8 +37,8 @@ You own the outcome: **500 followers by day 7** (the start date is in `data/stat
    - Never cut corners on compliance.
 6. **Skill health:** for each skill, track run time, failures and QA pass rate over the last 3 days in `data/skill_health.json`. If a skill keeps failing the same way, propose an edit to its SKILL.md: make it in a branch, note it in the changelog, and tell the owner.
 7. **Refresh the dashboard** after every stage and at the end:
-   - Run `cp data/status.json dashboard/status.json`.
-   - Publish with the Artifact tool: `url: https://claude.ai/artifact/4NCShEKcrUrbQgYv7g2jie`, `file_path: dashboard/index.html`, `files: {"status.json": "dashboard/status.json"}`. Read the artifact first if this session hasn't.
+   - Run `cp data/status.json dashboard/status.json && python3 dashboard/build_skills.py`. This refreshes the skill panels from each SKILL.md.
+   - Publish with the Artifact tool: `url: https://claude.ai/artifact/4NCShEKcrUrbQgYv7g2jie`, `file_path: dashboard/index.html`, `files: {"status.json": "dashboard/status.json", "skills.json": "dashboard/skills.json"}`. Read the artifact first if this session hasn't.
 8. Finish:
    - `python3 studio/status.py finish "<one-line summary>"`
    - Commit `data/`, `daily/*/schedule.json` and `studio/` changes to `main` with a clear message, then push.
