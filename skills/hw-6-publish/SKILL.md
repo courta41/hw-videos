@@ -14,20 +14,22 @@ Use the **Google Drive connector tools** in this chat. Do not use the Drive webs
 3. Optional local copy: open the folder link in Chrome and choose ⋮ → Download. It isn't needed for posting.
 
 ## B. Let TikTok's page pull each video from your Drive
-The connector reads files for Claude, but it can't hand a video to TikTok's upload page; the page has to fetch the video itself. TikTok's page is allowed to fetch from Google's Drive servers, so the snippet below fetches the file using the Google login already in this Chrome browser. There's no token and no developer sign-up.
+The connector reads files for Claude, but it can't hand a video to TikTok's upload page; the page has to fetch the video itself. The snippet below fetches the file from Google's Drive servers. Method 1 tries the Google login already in this browser; on TikTok Studio this is usually blocked (`FETCH_BLOCKED`), so go straight to method 2 if it fails once.
 - **Method 1 (default):** browser Google login. Leave the snippet's third value empty.
-- **Method 2 (only if method 1 returns `FETCH_BLOCKED` or `FETCH_HTTP_4xx` for every video):** a 1-hour read-only access token from https://developers.google.com/oauthplayground.
-  1. Step 1 scope: `https://www.googleapis.com/auth/drive.readonly`.
-  2. Click **Authorize APIs**, then **Exchange authorization code for tokens**.
-  3. Copy the access token.
-  4. Ignore any "Google Developer Program" sign-up banner. It isn't needed; close it.
-  5. Put the token in the snippet's third value.
-  6. Never paste the token into chat or files.
+- **Method 2 (use this if method 1 returns `FETCH_BLOCKED` or `FETCH_HTTP_4xx`; TikTok's page only allows `www.googleapis.com`):** a 1-hour read-only access token. The owner gets it and puts it into the TikTok tab themselves, so it never goes into the chat.
+  1. In a new tab open https://developers.google.com/oauthplayground. Ignore or close any "Google Developer Program" sign-up banner.
+  2. Step 1: in the box "Input your own scopes" type `https://www.googleapis.com/auth/drive.readonly`, click **Authorize APIs** and sign in with the Google account that owns H&W Daily.
+  3. Step 2: click **Exchange authorization code for tokens**, then copy the **Access token** (starts `ya29.`).
+  4. Go to the TikTok Studio upload tab, press **Ctrl+Shift+J** (Console). If Chrome asks, type `allow pasting` and press Enter first.
+  5. Type `sessionStorage.hw_token='` then paste the token, then type `'` and press Enter. Close the console.
+  6. Tell Claude "token is in the tab". Claude leaves the snippet's third value empty; the snippet reads the token from the tab.
+  7. Never paste the token into chat or files. It expires after 1 hour: if the snippet says `token expired`, repeat steps 1-6.
 
 ## C. Upload and schedule each video in TikTok Studio (https://www.tiktok.com/tiktokstudio/upload)
-For each video, in order, run this in the upload page with the JavaScript tool. Put in the `drive_id` and the file name. Leave the third value empty for method 1.
+For each video, in order, run this in the upload page with the JavaScript tool. Put in the `drive_id` and the file name. Leave the third value empty (method 1, or method 2 with the token already put in the tab).
 ```js
 (async (id, name, token) => {
+  token = token || sessionStorage.getItem('hw_token') || '';
   let blob;
   try {
     const r = token
@@ -36,7 +38,7 @@ For each video, in order, run this in the upload page with the JavaScript tool. 
     if (!r.ok) return 'FETCH_HTTP_' + r.status + (token && r.status === 401 ? ' (token expired - get a new one)' : '');
     blob = await r.blob();
     if (blob.size < 100000 || !/video|octet/.test(blob.type)) return 'NOT_A_VIDEO (' + blob.type + ', ' + blob.size + ' bytes) - switch to method 2';
-  } catch (e) { return 'FETCH_BLOCKED: ' + e.message; }
+  } catch (e) { return 'FETCH_BLOCKED: ' + e.message + (token ? ' (token method)' : ' (method 1 - switch to method 2)'); }
   const file = new File([blob], name, { type: 'video/mp4', lastModified: Date.now() });
   const docs = [document];
   document.querySelectorAll('iframe').forEach(f => { try { if (f.contentDocument) docs.push(f.contentDocument); } catch (e) {} });
