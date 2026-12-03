@@ -1,0 +1,276 @@
+{
+ "date": "2026-12-04",
+ "batch_note": "Second batch made on 2026-12-03 for posting on 2026-12-04; not a redo of the 2026-12-03 set",
+ "products": [
+  {
+   "name": "electric heated throw",
+   "category": "Home",
+   "price_gbp": "25-60",
+   "commission_pct": "10-15",
+   "trend": "#1 UK TikTok Shop product ~£4.41m in 30 days to 20 Nov 2026",
+   "score": 22,
+   "sources": [
+    "https://cruva.com/blog/viral-tiktok-shop-products"
+   ]
+  },
+  {
+   "name": "heated clothes airer",
+   "category": "Home",
+   "price_gbp": "30-70",
+   "commission_pct": "5-15",
+   "trend": "seasonal (winter energy costs; Jan 2027 cap +26%)",
+   "score": 19,
+   "sources": [
+    "https://www.ofgem.gov.uk/press-release/energy-price-cap-rise-26-january-2027",
+    "https://selectra.co.uk/energy/news/energy-price-cap-january-2027-typical-household-bill"
+   ]
+  },
+  {
+   "name": "lumbar support cushion",
+   "category": "Home/Office",
+   "price_gbp": "20-40",
+   "commission_pct": "10-15",
+   "trend": "evergreen desk-life; no ranking data today",
+   "score": 17,
+   "sources": []
+  },
+  {
+   "name": "vitamins & supplements",
+   "category": "Health",
+   "price_gbp": "10-30",
+   "commission_pct": "10-20",
+   "trend": "health & wellness top UK seller by median units in a 2026 US/UK product analysis",
+   "score": 15,
+   "sources": [
+    "https://sociavault.com/blog/tiktok-shop-statistics-2026"
+   ]
+  },
+  {
+   "name": "savings jar / challenge book",
+   "category": "Home",
+   "price_gbp": "8-20",
+   "commission_pct": "10-15",
+   "trend": "seasonal (January saving); no ranking data today",
+   "score": 14,
+   "sources": []
+  },
+  {
+   "name": "meal-prep containers",
+   "category": "Kitchen",
+   "price_gbp": "15-30",
+   "commission_pct": "10-15",
+   "trend": "evergreen; no ranking data today",
+   "score": 14,
+   "sources": []
+  }
+ ],
+ "insights": [
+  "No H&W analytics yet (no files in Drive H&W Analytics) - mix follows the 60/25/15 default",
+  "Ofgem: Jan-Mar 2027 cap +26% for a typical dual-fuel bill; electricity unit rate 26.32p -> 32.69p/kWh (Selectra/Enerdata). Wealth maths uses the current 26.32p rate.",
+  "Research gap: no December 2026 UK TikTok Shop ranking found; heated throw ranking is from 20 Nov (Cruva)",
+  "Series continued: Winter Body Fix Part 3 (health), Christmas on a budget Part 2 (wealth)",
+  "Product-type picks in 3/10 (heated throw, lumbar cushion, heated airer); rest pure value"
+ ],
+ "briefs": [
+  {
+   "slot": 1,
+   "id": "2026-12-04_h1",
+   "theme": "health",
+   "series": "Winter Body Fix: Part 3",
+   "product": "electric heated throw",
+   "title": "Winter Body Fix: Part 3",
+   "stopper": "Is your home too cold? 🥶",
+   "beats": [
+    "Cold house? Your body feels it.",
+    "The NHS says heat the rooms you use to at least 18 degrees.",
+    "Wear thin layers. They trap warm air better than one thick jumper.",
+    "Tip 3 is the cheap one everyone's buying...",
+    "A heated throw on the sofa. Warm you, not the whole house."
+   ],
+   "payoff": "A heated throw on the sofa. Warm you, not the whole house.",
+   "caption": "Winter Body Fix, Part 3 🔥 What temperature is your living room right now? 👇 #winterhealth #keepwarm #heatedthrow #ukwinter #healthtips",
+   "post_time": "07:00",
+   "why": "Series follow-driver; heated throw was #1 UK TikTok Shop product (Cruva, Nov 2026); NHS keep-warm advice"
+  },
+  {
+   "slot": 2,
+   "id": "2026-12-04_w1",
+   "theme": "wealth",
+   "series": "Christmas on a budget: Part 2",
+   "product": "(value) savings jar / money box",
+   "title": "Christmas on a budget: Part 2",
+   "stopper": "The reverse advent 🎄",
+   "beats": [
+    "Try a reverse advent calendar this year.",
+    "Day one, put £1 in a jar.",
+    "Day two, £2. Keep going up by one pound.",
+    "By day 24, the jar holds...",
+    "£300. Ready for next Christmas."
+   ],
+   "payoff": "£300. Ready for next Christmas.",
+   "caption": "Christmas on a budget, Part 2 🎄 Could you do all 24 days? 👇 #christmasonabudget #savingchallenge #moneytips #ukmoney #savingmoney",
+   "post_time": "08:15",
+   "why": "Series follow-driver (Part 2 of Christmas on a budget); save/share maths, sum 1..24 = 300 checked"
+  },
+  {
+   "slot": 3,
+   "id": "2026-12-04_h2",
+   "theme": "health",
+   "series": null,
+   "product": "lumbar support cushion",
+   "title": "The lower back desk fix",
+   "stopper": "Lower back aching? 🪑",
+   "beats": [
+    "Achy lower back after a day at your desk?",
+    "Sit right back in your chair, feet flat on the floor.",
+    "Screen at eye level, so you're not leaning forward.",
+    "But fix 3 is the one most people skip...",
+    "A small cushion that supports your lower back curve."
+   ],
+   "payoff": "A small cushion that supports your lower back curve.",
+   "caption": "The lower back desk fix 🪑 Which one do you skip? 👇 #backpain #deskjob #wfh #posture #healthtips",
+   "post_time": "09:30",
+   "why": "Problem-first desk pain; lumbar cushion product-type pick, safe wording"
+  },
+  {
+   "slot": 4,
+   "id": "2026-12-04_w2",
+   "theme": "wealth",
+   "series": null,
+   "product": "heated clothes airer",
+   "title": "Tumble dryer vs heated airer",
+   "stopper": "Your dryer eats money 🌀",
+   "beats": [
+    "Your tumble dryer could cost about 66p a load.",
+    "Three loads a week is about £103 a year.",
+    "A heated airer uses about 24p a load.",
+    "That's about £37 a year.",
+    "About £66 back in your pocket."
+   ],
+   "payoff": "About £66 back in your pocket.",
+   "caption": "Tumble dryer vs heated airer 🌀 Which one do you use? 👇 (Assumes 2.5kWh dryer, 300W airer for 3 hrs, 26.32p/kWh cap rate) #energysaving #moneytips #ukmoney #savingmoney #heatedairer",
+   "post_time": "11:00",
+   "why": "Energy prices: cap 26.32p/kWh now, rising ~24% on unit rate in Jan 2027 (Ofgem/Selectra); heated airer is a winter home seller"
+  },
+  {
+   "slot": 5,
+   "id": "2026-12-04_h3",
+   "theme": "health",
+   "series": null,
+   "product": "(value) gut health",
+   "title": "The 30g fibre gap",
+   "stopper": "Are you eating enough? 🥣",
+   "beats": [
+    "Most UK adults miss this daily target.",
+    "The NHS says aim for 30 grams of fibre a day.",
+    "Most of us only get about 20.",
+    "So how do you close the gap?",
+    "Swap to wholegrain bread and keep the skins on potatoes."
+   ],
+   "payoff": "Swap to wholegrain bread and keep the skins on potatoes.",
+   "caption": "The 30g fibre gap 🥣 What's your go-to high-fibre food? 👇 #guthealth #fibre #nhs #healthyeating #healthtips",
+   "post_time": "12:30",
+   "why": "Pure value, myth-bust style; NHS 30g fibre target"
+  },
+  {
+   "slot": 6,
+   "id": "2026-12-04_w3",
+   "theme": "wealth",
+   "series": null,
+   "product": "(value) savings challenge book",
+   "title": "The 52-week challenge",
+   "stopper": "£1 a week? Easy 💷",
+   "beats": [
+    "Start in January and save £1,378 by next Christmas.",
+    "Week one, save £1. Week two, £2.",
+    "Add one pound every week.",
+    "Too much at the end? Do it backwards, £52 first.",
+    "After 52 weeks? £1,378."
+   ],
+   "payoff": "After 52 weeks? £1,378.",
+   "caption": "The 52-week challenge 💷 Forwards or backwards? 👇 #savingchallenge #52weekchallenge #moneytips #ukmoney #savingmoney",
+   "post_time": "14:00",
+   "why": "Saving-challenge content is save-bait; sum 1..52 = 1378 checked"
+  },
+  {
+   "slot": 7,
+   "id": "2026-12-04_h4",
+   "theme": "health",
+   "series": null,
+   "product": "(value) cold season",
+   "title": "Catch it. Bin it. Kill it.",
+   "stopper": "Colds everywhere? 🤧",
+   "beats": [
+    "Cold season is here. Three steps from the NHS.",
+    "Catch it. Sneeze into a tissue.",
+    "Bin it. Throw the tissue away straight away.",
+    "And step 3 is the one people rush...",
+    "Kill it. Wash your hands with soap and water."
+   ],
+   "payoff": "Kill it. Wash your hands with soap and water.",
+   "caption": "Catch it. Bin it. Kill it. 🤧 Who's got a cold in your house right now? 👇 #coldseason #nhs #winterhealth #handwashing #healthtips",
+   "post_time": "15:30",
+   "why": "Seasonal cold season; NHS campaign wording"
+  },
+  {
+   "slot": 8,
+   "id": "2026-12-04_w4",
+   "theme": "wealth",
+   "series": null,
+   "product": "(value) meal-prep containers",
+   "title": "The batch-cook maths",
+   "stopper": "Ready meals add up 🍲",
+   "beats": [
+    "One ready meal a night adds up fast.",
+    "Four ready meals at £4 each is £16.",
+    "Batch cook four portions for about £8.",
+    "That's £8 saved every week...",
+    "£416 a year. Same dinners."
+   ],
+   "payoff": "£416 a year. Same dinners.",
+   "caption": "The batch-cook maths 🍲 What's your best batch-cook dinner? 👇 #batchcooking #mealprep #moneytips #ukmoney #savingmoney",
+   "post_time": "17:00",
+   "why": "Pure value maths; £8×52 = £416 checked"
+  },
+  {
+   "slot": 9,
+   "id": "2026-12-04_h5",
+   "theme": "health",
+   "series": null,
+   "product": "(value) sleep",
+   "title": "The weekend sleep mistake",
+   "stopper": "Your lie-in backfires 😴",
+   "beats": [
+    "Stop doing this every weekend.",
+    "Keep your bedroom dark, quiet and cool.",
+    "Put your phone away an hour before bed.",
+    "Tip 3 is the one people hate...",
+    "Wake up at the same time every day. Even weekends."
+   ],
+   "payoff": "Wake up at the same time every day. Even weekends.",
+   "caption": "The weekend sleep mistake 😴 Are you a weekend lie-in person? 👇 #sleeptips #sleep #nhs #winterhealth #healthtips",
+   "post_time": "18:30",
+   "why": "Sleep pillar; NHS sleep hygiene"
+  },
+  {
+   "slot": 10,
+   "id": "2026-12-04_w5",
+   "theme": "wealth",
+   "series": null,
+   "product": "(value) energy myths",
+   "title": "What your Christmas lights cost",
+   "stopper": "Christmas lights = £££? 🎄",
+   "beats": [
+    "Worried your Christmas lights cost a fortune?",
+    "A typical LED string uses about 5 watts.",
+    "Six hours a night, for all of December.",
+    "So the whole month costs about...",
+    "24p. Leave them on and enjoy it."
+   ],
+   "payoff": "24p. Leave them on and enjoy it.",
+   "caption": "What your Christmas lights really cost 🎄 Guess before the end! 👇 (5W LED, 26.32p/kWh cap rate) #christmaslights #energysaving #moneytips #ukmoney #savingmoney",
+   "post_time": "20:00",
+   "why": "Seasonal myth-bust; 5W×6h×31d = 0.93kWh × 26.32p ≈ 24p checked"
+  }
+ ]
+}

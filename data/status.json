@@ -11,33 +11,33 @@
  "stages": {
   "analytics": {
    "state": "done",
-   "summary": "No posts live yet - nothing to analyse",
-   "updated": "2026-12-03T10:34:24Z"
+   "summary": "No analytics files in Drive yet - nothing to analyse",
+   "updated": "2026-12-03T11:17:37Z"
   },
   "research": {
    "state": "done",
-   "summary": "10 briefs · top product: heated throw (#1 UK, £4.41m/30d) · series: Winter Body Fix, Christmas on a budget",
-   "updated": "2026-12-03T10:34:24Z"
+   "summary": "10 briefs · top product: heated throw · series: Winter Body Fix P3, Christmas on a budget P2",
+   "updated": "2026-12-03T11:19:32Z"
   },
   "create": {
-   "state": "done",
-   "summary": "10 videos rendered (Kokoro voice; ElevenLabs pending reconnect)",
-   "updated": "2026-12-03T11:01:20Z"
+   "state": "running",
+   "summary": "ElevenLabs voiceover: 60 lines (voices designed + saved)",
+   "updated": "2026-12-03T11:20:21Z"
   },
   "review": {
-   "state": "done",
-   "summary": "10/10 pass after 1 fix loop: stopper clear of face, title fit, £ cards on-screen, subtitles match",
-   "updated": "2026-12-03T11:01:20Z"
+   "state": "waiting",
+   "summary": "",
+   "updated": "2026-12-03T11:17:30Z"
   },
   "edit": {
-   "state": "done",
-   "summary": "Fixed: w2 kW wording, w2 big card vs figure, stick title wrap, glide speed, mascot drop",
-   "updated": "2026-12-03T11:01:20Z"
+   "state": "waiting",
+   "summary": "",
+   "updated": "2026-12-03T11:17:30Z"
   },
   "package": {
-   "state": "done",
-   "summary": "Drive: H&W Daily/2026-12-03 (10 videos + schedule)",
-   "updated": "2026-12-03T11:01:21Z"
+   "state": "waiting",
+   "summary": "",
+   "updated": "2026-12-03T11:17:30Z"
   },
   "publish": {
    "state": "waiting",
@@ -50,78 +50,7 @@
    "updated": "2026-12-03T09:53:26Z"
   }
  },
- "videos": [
-  {
-   "id": "2026-12-03_h1",
-   "theme": "health",
-   "stage": "packaged",
-   "updated": "2026-12-03T11:01:20Z",
-   "verdict": "pass"
-  },
-  {
-   "id": "2026-12-03_w1",
-   "theme": "wealth",
-   "stage": "packaged",
-   "updated": "2026-12-03T11:01:21Z",
-   "verdict": "pass"
-  },
-  {
-   "id": "2026-12-03_h2",
-   "theme": "health",
-   "stage": "packaged",
-   "updated": "2026-12-03T11:01:20Z",
-   "verdict": "pass"
-  },
-  {
-   "id": "2026-12-03_w2",
-   "theme": "wealth",
-   "stage": "packaged",
-   "updated": "2026-12-03T11:01:21Z",
-   "verdict": "pass"
-  },
-  {
-   "id": "2026-12-03_h3",
-   "theme": "health",
-   "stage": "packaged",
-   "updated": "2026-12-03T11:01:21Z",
-   "verdict": "pass"
-  },
-  {
-   "id": "2026-12-03_w3",
-   "theme": "wealth",
-   "stage": "packaged",
-   "updated": "2026-12-03T11:01:21Z",
-   "verdict": "pass"
-  },
-  {
-   "id": "2026-12-03_h4",
-   "theme": "health",
-   "stage": "packaged",
-   "updated": "2026-12-03T11:01:21Z",
-   "verdict": "pass"
-  },
-  {
-   "id": "2026-12-03_w4",
-   "theme": "wealth",
-   "stage": "packaged",
-   "updated": "2026-12-03T11:01:21Z",
-   "verdict": "pass"
-  },
-  {
-   "id": "2026-12-03_h5",
-   "theme": "health",
-   "stage": "packaged",
-   "updated": "2026-12-03T11:01:21Z",
-   "verdict": "pass"
-  },
-  {
-   "id": "2026-12-03_w5",
-   "theme": "wealth",
-   "stage": "packaged",
-   "updated": "2026-12-03T11:01:21Z",
-   "verdict": "pass"
-  }
- ],
+ "videos": [],
  "problems": [
   {
    "text": "ElevenLabs connector needs reconnecting with full access (voiceover tools unavailable) - Kokoro voice used until then",
@@ -230,6 +159,36 @@
   }
  ],
  "log": [
+  {
+   "t": "2026-12-03T11:20:21Z",
+   "skill": "create",
+   "text": "running: ElevenLabs voiceover: 60 lines (voices designed + saved)"
+  },
+  {
+   "t": "2026-12-03T11:19:32Z",
+   "skill": "research",
+   "text": "done: 10 briefs · top product: heated throw · series: Winter Body Fix P3, Christmas on a budget P2"
+  },
+  {
+   "t": "2026-12-03T11:17:41Z",
+   "skill": "research",
+   "text": "running: Trends + 10 briefs for 2026-12-04"
+  },
+  {
+   "t": "2026-12-03T11:17:37Z",
+   "skill": "analytics",
+   "text": "done: No analytics files in Drive yet - nothing to analyse"
+  },
+  {
+   "t": "2026-12-03T11:17:30Z",
+   "skill": "analytics",
+   "text": "running: Checking H&W Analytics in Drive"
+  },
+  {
+   "t": "2026-12-03T11:17:30Z",
+   "skill": "chief",
+   "text": "Daily run started for 2026-12-04"
+  },
   {
    "t": "2026-12-03T11:01:26Z",
    "skill": "chief",
@@ -391,11 +350,11 @@
    "text": "Daily run started for 2026-12-03"
   }
  ],
- "day": "2026-12-03",
+ "day": "2026-12-04",
  "run": {
-  "started": "2026-12-03T10:34:24Z",
+  "started": "2026-12-03T11:17:30Z",
   "finished": null,
   "summary": ""
  },
- "updated": "2026-12-03T11:01:26Z"
+ "updated": "2026-12-03T11:20:21Z"
 }

@@ -1,0 +1,15 @@
+{
+ "voices": {
+  "health": "kJHPBaweVpSJiD8OuOZY",
+  "health_name": "H&W Health (peach mascot)",
+  "wealth": "hDAJxS2FDzEX6OyHXWol",
+  "wealth_name": "H&W Wealth (stick man)",
+  "model_id": "eleven_v4",
+  "how": "Designed with creative_design_voice on 2026-12-03 (creative_list_voices not available) from the skill-2 descriptions; fastest-paced of 3 previews saved with creative_save_designed_voice. Do not change without the owner's OK."
+ },
+ "do": [],
+ "avoid": [],
+ "slots": ["07:00","08:15","09:30","11:00","12:30","14:00","15:30","17:00","18:30","20:00"],
+ "mix": {"value": 0.6, "product": 0.25, "series": 0.15},
+ "experiments": []
+}
