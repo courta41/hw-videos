@@ -15,6 +15,8 @@ Goal: **500 TikTok followers in the first 7 days**, building an audience for UK 
 
 Daily order (cloud): 8 starts → 7 (analyse) → 1 → 2 → 3 → 4 → 5 → 8 finishes. Then on the Chromebook: 6, and 7 (collect) in the evening.
 
+Owner's set-up: claude.ai in a Chromebook browser plus Claude in Chrome (see `CLAUDE.md`). Skills 6 and 7 run from a claude.ai Project called **H&W Publisher**, which opens the SKILL.md from GitHub. There are no skill uploads, no desktop app and no file picker.
+
 Shared files
 - `data/status.json` — live state for the dashboard (write it with `python3 studio/status.py`).
 - `data/playbook.json` — what's working (hooks, topics, products, times). Skill 8 updates it; skills 1–2 obey it.
