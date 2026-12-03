@@ -7,3 +7,5 @@ daily/*/*.zip
 __pycache__/
 studio/voices/
 daily/*/voice/
+daily/*/*.log
+daily/*/renders/*.log
