@@ -1,6 +1,6 @@
 {
- "date": "2026-12-04",
- "batch_note": "Second batch made on 2026-12-03 for posting on 2026-12-04; not a redo of the 2026-12-03 set",
+ "date": "2026-12-03b",
+ "batch_note": "Second batch made on 2026-12-03 (video ids keep the 2026-12-04_ prefix); retimed to post on 2026-12-03 from 13:00. Renamed from 2026-12-04 so the 4 Dec automatic run does not collide.",
  "products": [
   {
    "name": "electric heated throw",

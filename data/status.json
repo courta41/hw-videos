@@ -36,13 +36,13 @@
   },
   "package": {
    "state": "done",
-   "summary": "Drive: H&W Daily/2026-12-04 (10 videos + schedule; zip too big to upload - download folder as zip)",
+   "summary": "Drive: H&W Daily/2026-12-03b (10 videos + schedule_today.json, posting today from 13:00)",
    "updated": "2026-12-03T11:39:11Z"
   },
   "publish": {
-   "state": "waiting",
-   "summary": "Waiting for owner review",
-   "updated": "2026-12-03T11:01:21Z"
+   "state": "done",
+   "summary": "2026-12-03b: 6-10 posted, 1-5 scheduled 17:35-21:15 (token method)",
+   "updated": "2026-12-03T15:50:00Z"
   },
   "collect": {
    "state": "waiting",
@@ -54,70 +54,70 @@
   {
    "id": "2026-12-04_h1",
    "theme": "health",
-   "stage": "packaged",
+   "stage": "scheduled",
    "updated": "2026-12-03T11:39:11Z",
    "verdict": "pass"
   },
   {
    "id": "2026-12-04_h2",
    "theme": "health",
-   "stage": "packaged",
+   "stage": "scheduled",
    "updated": "2026-12-03T11:39:11Z",
    "verdict": "pass"
   },
   {
    "id": "2026-12-04_h3",
    "theme": "health",
-   "stage": "packaged",
+   "stage": "scheduled",
    "updated": "2026-12-03T11:39:11Z",
    "verdict": "pass"
   },
   {
    "id": "2026-12-04_h4",
    "theme": "health",
-   "stage": "packaged",
+   "stage": "posted",
    "updated": "2026-12-03T11:39:11Z",
    "verdict": "pass"
   },
   {
    "id": "2026-12-04_h5",
    "theme": "health",
-   "stage": "packaged",
+   "stage": "posted",
    "updated": "2026-12-03T11:39:11Z",
    "verdict": "pass"
   },
   {
    "id": "2026-12-04_w1",
    "theme": "wealth",
-   "stage": "packaged",
+   "stage": "scheduled",
    "updated": "2026-12-03T11:39:11Z",
    "verdict": "pass"
   },
   {
    "id": "2026-12-04_w2",
    "theme": "wealth",
-   "stage": "packaged",
+   "stage": "scheduled",
    "updated": "2026-12-03T11:39:11Z",
    "verdict": "pass"
   },
   {
    "id": "2026-12-04_w3",
    "theme": "wealth",
-   "stage": "packaged",
+   "stage": "posted",
    "updated": "2026-12-03T11:39:11Z",
    "verdict": "pass"
   },
   {
    "id": "2026-12-04_w4",
    "theme": "wealth",
-   "stage": "packaged",
+   "stage": "posted",
    "updated": "2026-12-03T11:39:11Z",
    "verdict": "pass"
   },
   {
    "id": "2026-12-04_w5",
    "theme": "wealth",
-   "stage": "packaged",
+   "stage": "posted",
    "updated": "2026-12-03T11:39:11Z",
    "verdict": "pass"
   }
@@ -212,6 +212,12 @@
  ],
  "notifications": [
   {
+   "t": "2026-12-03T15:50:00Z",
+   "text": "One-time: save the Drive key (skill 6, section 0) so publishing needs no daily token",
+   "severity": "action",
+   "link": "https://github.com/courta41/hw-videos/blob/main/skills/hw-6-publish/SKILL.md"
+  },
+  {
    "t": "2026-12-03T11:39:11Z",
    "text": "ElevenLabs credits: about 7,000 of 10,000 left this month (approx. 2,580 used on this batch's 60 lines; voice design cost not shown)",
    "severity": "warn",
@@ -225,21 +231,9 @@
   },
   {
    "t": "2026-12-03T11:39:11Z",
-   "text": "Tomorrow's 10 videos (2026-12-04) are ready in Drive → H&W Daily/2026-12-04",
+   "text": "Batch 2026-12-03b (10 videos) is in Drive → H&W Daily/2026-12-03b",
    "severity": "info",
    "link": "https://drive.google.com/drive/folders/1DUNIlAXvoAsMJnOs-ILSX9ckNA49heuC"
-  },
-  {
-   "t": "2026-12-03T11:01:21Z",
-   "text": "Today's 10 videos are ready to review in Drive → H&W Daily/2026-12-03",
-   "severity": "action",
-   "link": "https://drive.google.com/drive/folders/174Gp0k4sb5FnAZ0gsPkMXZ2Pznxp_KUW"
-  },
-  {
-   "t": "2026-12-03T10:30:33Z",
-   "text": "Reconnect ElevenLabs at claude.ai/customize/connectors (it says it needs more permissions) so voiceovers can use it",
-   "severity": "action",
-   "link": "https://claude.ai/customize/connectors"
   },
   {
    "t": "2026-12-03T09:56:38Z",
@@ -252,21 +246,14 @@
    "text": "Add the Google Drive connector to the 'H&W daily content run' scheduled task at claude.ai (Routines), or the 05:10 run can't save videos to Drive",
    "severity": "action",
    "link": null
-  },
-  {
-   "t": "2026-12-03T09:53:26Z",
-   "text": "Upload the 8 skills to claude.ai (Settings → Capabilities → Skills) so the Chromebook can use skills 6 & 7",
-   "severity": "action",
-   "link": null
-  },
-  {
-   "t": "2026-12-03T09:53:26Z",
-   "text": "Skill 6 must be tested on the Chromebook: 1 video first, report the snippet result",
-   "severity": "action",
-   "link": null
   }
  ],
  "log": [
+  {
+   "t": "2026-12-03T15:45:00Z",
+   "skill": "chief",
+   "text": "Publish switched to Mode 1 (owner attaches files); content usefulness test added to research; batch renamed 2026-12-03b"
+  },
   {
    "t": "2026-12-03T11:39:27Z",
    "skill": "chief",
@@ -513,11 +500,11 @@
    "text": "Daily run started for 2026-12-03"
   }
  ],
- "day": "2026-12-04",
+ "day": "2026-12-03b",
  "run": {
   "started": "2026-12-03T11:17:30Z",
   "finished": "2026-12-03T11:39:11Z",
-  "summary": "Batch 2026-12-04: 10/10 pass, ElevenLabs voices, in Drive H&W Daily/2026-12-04"
+  "summary": "Batch 2026-12-03b: 10/10 pass, ElevenLabs voices · 5 posted, 5 scheduled tonight"
  },
- "updated": "2026-12-03T11:39:27Z"
+ "updated": "2026-12-03T15:45:00Z"
 }

@@ -79,6 +79,29 @@ svg text{paint-order:stroke;stroke:var(--zone);stroke-width:4px;font-family:Inte
 #drawer .body td,#drawer .body th{border:1px solid var(--line);padding:4px 6px;text-align:left;vertical-align:top}
 .statebox{background:var(--zone);border-radius:8px;padding:8px 10px;font-size:14px}
 #scrim{position:fixed;inset:0;background:rgba(5,10,30,.35);z-index:19}
+.day{display:grid;gap:0}
+.step{display:grid;grid-template-columns:max-content 18px minmax(0,1fr);gap:0 14px}
+.step .t{font:700 clamp(24px,3vw,32px)/1 "Space Grotesk",sans-serif;white-space:nowrap;padding-top:2px;font-variant-numeric:tabular-nums}
+.step .rail{position:relative}
+.step .rail::before{content:"";position:absolute;left:8px;top:12px;bottom:-4px;width:2px;background:var(--line)}
+.step:last-child .rail::before{display:none}
+.step .rail i{position:absolute;left:1px;top:6px;width:16px;height:16px;border-radius:50%;background:var(--cobalt)}
+.step.you .rail i{background:var(--health)}
+.step .bd{padding-bottom:22px}
+.step h3{margin:0;font:600 18px/1.25 "Space Grotesk",sans-serif}
+.step .who{font-size:13px;color:var(--mute);margin:2px 0 6px}
+.step .who b{color:var(--ink);font-weight:600}
+.step p{margin:0 0 8px;font-size:15px}
+.step .note{font-size:13px;color:var(--mute)}
+.prompt{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:start;background:var(--zone);border-radius:8px;padding:10px;margin-top:6px}
+.prompt code{font-size:13px;line-height:1.45;overflow-wrap:anywhere;background:none;padding:0}
+.chip{display:inline-block;font:600 12px Inter,sans-serif;padding:1px 8px;border-radius:9px;margin-left:6px;vertical-align:2px;color:#fff;background:var(--cobalt)}
+.step.you .chip{background:var(--health);color:#2a1200}
+.dayhead{display:flex;flex-wrap:wrap;gap:6px 18px;justify-content:space-between;align-items:baseline;margin-bottom:14px}
+.dayhead p{margin:0;color:var(--mute);font-size:14px}
+@media(min-width:1000px){.daygrid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:18px}}
+.today{border-left:4px solid var(--health)}
+.today ol{margin:6px 0 0;padding-left:20px;font-size:14px}
 @media(prefers-reduced-motion:reduce){.pulse{animation:none!important}}
 @keyframes pulse{0%{r:30}70%{r:44;opacity:0}100%{r:44;opacity:0}}
 .pulse{animation:pulse 1.6s ease-out infinite}
@@ -90,6 +113,29 @@ svg text{paint-order:stroke;stroke:var(--zone);stroke-width:4px;font-family:Inte
 </div></header>
 
 <main>
+<section class="band" style="padding-bottom:0"><div class="wrap daygrid">
+  <div class="panel">
+    <div class="dayhead"><h2 style="font-size:24px;margin:0">Your day: 3 check-ins, about 10 minutes of your time</h2><p><span class="chip" style="margin:0">Automatic</span> <span class="chip" style="margin:0;background:var(--health);color:#2a1200">You</span></p></div>
+    <div class="day" id="dayplan"><p style="color:var(--mute)">Loading the daily plan…</p></div>
+  </div>
+  <div class="side">
+    <div class="panel today">
+      <h2>Tonight <small>3 Dec</small></h2>
+      <p style="margin:0;font-size:14px">Batch <a href="https://drive.google.com/drive/folders/1DUNIlAXvoAsMJnOs-ILSX9ckNA49heuC" target="_blank" rel="noopener">2026-12-03b</a> is all handled. Videos 6–10 went out this afternoon and 1–5 are scheduled:</p>
+      <ol style="list-style:none;padding-left:0"><li><b>17:35</b> The 30g fibre gap</li><li><b>18:30</b> Tumble dryer vs heated airer</li><li><b>19:25</b> The lower back desk fix</li><li><b>20:20</b> Christmas on a budget: Part 2</li><li><b>21:15</b> Winter Body Fix: Part 3</li></ol>
+      <p class="note" style="font-size:13px;color:var(--mute);margin:8px 0 0">Nothing to do. The first batch (2026-12-03) hasn't been posted.</p>
+    </div>
+    <div class="panel">
+      <h2>One-time set-up <small>about 5 min</small></h2>
+      <p style="margin:0;font-size:14px">Save the Drive key once so the 06:40 step runs without a daily token: follow <a href="https://github.com/courta41/hw-videos/blob/main/skills/hw-6-publish/SKILL.md#0-one-time-set-up-owner-once-the-drive-key" target="_blank" rel="noopener">skill 6, section 0</a>. Until then, Claude falls back to the 1-hour token each morning.</p>
+    </div>
+    <div class="panel">
+      <h2>Content rule <small>from 4 Dec</small></h2>
+      <p style="margin:0;font-size:14px">Every video must teach one thing you can do today, with a real number from NHS, GOV.UK, Ofgem or MoneyHelper, named in the caption. New series: <b>NHS services you're not using</b>, <b>Money you might be missing</b>, <b>7 nights to better sleep</b>, <b>January bill audit</b>.</p>
+    </div>
+  </div>
+</div></section>
+
 <section class="band"><div class="wrap top">
   <div class="panel">
     <h2>Pipeline <small id="flowNote">Skills as stations · videos as tokens</small></h2>
@@ -270,6 +316,18 @@ document.addEventListener("keydown",e=>{if(e.key==="Escape")closeSkill()});
 document.getElementById("skills").addEventListener("click",e=>{const b=e.target.closest(".sk");if(b)openSkill(b.dataset.id)});
 svg.addEventListener("click",e=>{const g=e.target.closest(".stn");if(g)openSkill(SKEY[g.dataset.k])});
 svg.addEventListener("keydown",e=>{const g=e.target.closest(".stn");if(g&&(e.key==="Enter"||e.key===" ")){e.preventDefault();openSkill(SKEY[g.dataset.k])}});
+async function copyFrom(btn,text){try{await navigator.clipboard.writeText(text);btn.textContent="Copied"}catch(_){btn.textContent="Select and copy"}setTimeout(()=>btn.textContent="Copy",1600)}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-copy]");if(!b)return;const el=document.getElementById(b.dataset.copy);if(el)copyFrom(b,el.textContent)});
+async function loadDay(){
+  try{const r=await fetch("day.json",{cache:"no-store"});if(!r.ok)return;const D=await r.json();
+    document.getElementById("dayplan").innerHTML=D.map((d,i)=>`<div class="step ${d.who==="you"?"you":""}"><div class="t">${esc(d.t)}</div><div class="rail"><i></i></div><div class="bd">
+      <h3>${esc(d.title)}<span class="chip">${d.who==="you"?"You · "+esc(d.mins):"Automatic"}</span></h3>
+      <div class="who"><b>Where:</b> ${esc(d.where)}</div><p>${esc(d.what)}</p>
+      ${d.note?`<div class="note">${esc(d.note)}</div>`:""}
+      ${d.prompt?`<div class="prompt"><code id="dp${i}">${esc(d.prompt)}</code><button class="btn" data-copy="dp${i}">Copy</button></div>`:""}
+    </div></div>`).join("")}catch(e){}
+}
+loadDay();
 async function loadSkills(){try{const r=await fetch("skills.json",{cache:"no-store"});if(r.ok){K=await r.json();cards();const h=location.hash.slice(1);if(h&&K.some(k=>k.id===h))openSkill(h)}}catch(e){}}
 async function load(){
   try{const r=await fetch("status.json?ts="+Date.now(),{cache:"no-store"});if(r.ok){S=await r.json();render();return}}catch(e){}

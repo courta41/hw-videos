@@ -26,13 +26,53 @@ description: H&W research director. Each morning, researches the top trending UK
    - About 25% problem → product-type ("H&W PICK ⭐").
    - About 15% series hooks that make people follow ("Day 3 of saving £1,000 by Christmas", "Part 2 tomorrow"). A series is the strongest follow driver; always run at least 1 health and 1 wealth series.
 4. **Learn from analytics:** for each past post compute `follow_rate = follows/views` and `completion`. Topics or hooks in the top quartile get a follow-up or "part 2". Anything in the bottom quartile for 2 posts gets dropped. Record the reasons.
-5. **Write 10 briefs.** Each brief must include: theme, series (if any), target product category, hook pattern, a 3–6 word stopper, 4–5 beat outline, payoff, caption question, 3–6 hashtags, suggested posting slot and why (evidence).
+5. **Write 10 briefs** that pass the usefulness test below. Each brief must include: one-line takeaway, value_score, official sources, theme, series (if any), target product category, hook pattern, a 3–6 word stopper, 4–5 beat outline, payoff, caption question, 3–6 hashtags, suggested posting slot and why (evidence).
+
+## Usefulness test (every brief must pass all 5, or it is replaced)
+Followers come from videos people **save and share** because they learned something they can use today. Score each brief 0/1 on:
+1. **One concrete takeaway** the viewer can do today (a number, a setting, a swap, a phone call, a form). "Drink more water" fails; "aim for 6–8 drinks a day; tea and coffee count" passes.
+2. **A checkable fact from an official UK source**, cited in the brief's `sources`: NHS (nhs.uk), GOV.UK / HMRC, Ofgem, MoneyHelper, Citizens Advice, Energy Saving Trust, Which?, WRAP, BHF, Sleep Charity. Copy the number exactly from the page and note the page date.
+3. **Specific to the UK viewer right now** (season, price cap, school holidays, tax year, NHS service).
+4. **Save-worthy:** would someone screenshot it or send it to a friend? Lists, checklists, "the number to know", "most people don't know they can…".
+5. **Payoff is the most useful item**, not a product. Product picks only where the product genuinely solves the problem in the video.
+
+Put the score in each brief as `"value_score": 5` and a one-line `"takeaway"`. Anything under 5 → rewrite or swap for a topic from the bank below.
+
+## Value-first topic bank (verify each fact on the source page before scripting; figures change)
+**Health — "the NHS service most people don't use"**
+- Pharmacy First (England): pharmacists can assess and supply medicine for 7 common conditions without a GP appointment (sinusitis, sore throat, earache, infected insect bite, impetigo, shingles, uncomplicated UTI in women 16–64). Source: nhs.uk Pharmacy First.
+- Free NHS Health Check every 5 years for 40–74s in England. Source: nhs.uk NHS Health Check.
+- Free winter flu vaccine: who qualifies this season. Source: nhs.uk flu vaccine.
+- NHS 111 online: what it can do (and when to call 999). Source: nhs.uk 111.
+- Self-referral: you can refer yourself to NHS physio / talking therapies in many areas. Source: nhs.uk.
+**Health — "do this tonight"**
+- Sleep: NHS sleep tips (regular wake time, dark and cool room, wind-down routine). Series: "7 nights to better sleep".
+- Movement: NHS 150 minutes a week = about 22 minutes a day; brisk-walk test (can talk, can't sing).
+- Food: 30 g fibre a day; 5 A Day portion sizes (80 g; 30 g dried fruit; 150 ml juice counts once). Source: nhs.uk.
+- Winter: vitamin D 10 micrograms Oct–Mar; keep rooms you use at 18 °C or above. Source: nhs.uk.
+- Hydration: 6–8 drinks a day; tea, coffee, milk count. Source: nhs.uk / NHS Eatwell Guide.
+- Alcohol: 14 units a week guideline, spread over 3+ days; what a unit looks like. Source: nhs.uk.
+**Wealth — "money you might be missing"** (saving and entitlements only; no investing, credit or loans)
+- Council tax single-person discount (25%) if you're the only adult. Source: GOV.UK.
+- Marriage Allowance: transfer part of the personal allowance; can be backdated 4 years. Source: GOV.UK (check this tax year's figure).
+- Working-from-home tax relief: who still qualifies. Source: GOV.UK.
+- Broadband and mobile social tariffs for people on certain benefits. Source: Ofcom.
+- Warm Home Discount; Priority Services Register. Source: GOV.UK / Ofgem.
+- Energy price cap: what changes on 1 January and how to read your unit rate and standing charge. Source: Ofgem.
+- Check your tax code (a wrong code can mean overpaying). Source: GOV.UK.
+**Wealth — "the maths"** (always show the sum on screen and check it in python)
+- Appliance running costs at the current cap rate (kettle overfilling, washing at 30 °C, tumble dryer, standby). Source: Energy Saving Trust + Ofgem rate.
+- Food waste: what the average household throws away a year. Source: WRAP.
+- Saving challenges (52-week, reverse advent, £1 a day) with the exact total.
+- January bill audit: subscriptions, phone contract out of term, insurance auto-renewal ("ask for the loyalty price"). Source: Citizens Advice / Which?.
+
+**Series that drive follows:** "NHS services you're not using (Part N)", "Money you might be missing (Part N)", "7 nights to better sleep (Night N)", "January bill audit (Day N)". Always end the caption with what's coming next ("Part 3 tomorrow").
 
 ## Output: `data/research/<YYYY-MM-DD>.json`
 ```json
 {"date":"2026-12-04","products":[{"name":"sunrise alarm clock","category":"Home/Sleep","price_gbp":"30-45","commission_pct":"10-15","trend":"rising (winter)","score":21,"sources":["…url…"]}],
  "insights":["Series posts got 2.1x follow rate", "…"],
- "briefs":[{"slot":1,"theme":"health","series":"Winter Sleep Fix (Part 2)","product":"sunrise alarm clock","hook":"symptom question","stopper":"Still exhausted at 7am?","beats":["…"],"payoff":"…","caption":"… 👇 #… #…","post_time":"07:00","why":"…"}]}
+ "briefs":[{"slot":1,"theme":"health","series":"Winter Sleep Fix (Part 2)","product":"sunrise alarm clock","hook":"symptom question","stopper":"Still exhausted at 7am?","beats":["…"],"payoff":"…","caption":"… 👇 #… #…","post_time":"07:00","why":"…","takeaway":"…","value_score":5,"sources":["…url…"]}]}
 ```
 Then run `python3 studio/status.py stage research done "10 briefs · top product: <name>"` and add a notification for any product you dropped for compliance reasons.
 

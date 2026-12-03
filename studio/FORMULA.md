@@ -18,6 +18,12 @@ Every video must hit three targets. No intros, no "Hi, I'm…". Open on the hook
 - **`tease`** pill on screen the whole time: "#3 fools everyone 👀". This is an open loop that makes people wait.
 - Numbered **labels** (SIGN 1 / FIX 2…) so viewers know how far through they are.
 
+## 2b. Be genuinely useful (this is what earns the follow)
+- Every video teaches **one thing the viewer can do today**, with a **real number from an official UK source** (NHS, GOV.UK, Ofgem, MoneyHelper, Citizens Advice, Energy Saving Trust). The source goes in the caption as "Source: NHS" etc.
+- Prefer "most people don't know they can…" (free NHS services, discounts, entitlements) and "the number to know" over generic advice.
+- No padding lines: if a scene doesn't add a fact or a step, cut it.
+- Products only when they truly solve the problem shown; the useful tip always comes first.
+
 ## 3. Retain attention (to the end)
 - **Re-hook** about 60% of the way through: "But #3 is the one everyone misses…"
 - Something changes on screen every 2–3s, which the renderer handles: new card, whoosh, camera punch, caption pop.

@@ -33,20 +33,14 @@ One file holding `{"videos":[…10…]}`. Ids are `<date>_h1…h5` and `<date>_w
 
 ## Voiceover: ElevenLabs connector (default)
 Voiceovers come from the **ElevenLabs connector**. The offline Kokoro voice is only a fallback.
-1. **Voices** are kept in `data/playbook.json` → `voices`: `{"health": "<voice_id>", "wealth": "<voice_id>", "model_id": "…"}`.
-   - If either is missing, call `creative_list_voices` and pick:
-     - health (peach mascot): a warm, upbeat young **British female** voice
-     - wealth (stick man): a friendly, punchy **British** voice
-   - Save the ids to the playbook and never change them without the owner's OK, so the characters always sound the same.
-   - Voice ids come only from `creative_list_voices`.
-2. **One flow per day.** Run `creative_create_flow` with the name `H&W DATE` and reuse its flow_id for every line.
+1. **Voices** are kept in `data/playbook.json` → `voices` (health `kJHPBaweVpSJiD8OuOZY`, wealth `hDAJxS2FDzEX6OyHXWol`, model `eleven_v4`). Always use these; never change them without the owner's OK. (They were designed with `creative_design_voice` + `creative_save_designed_voice` because this connector has no voice-list tool.)
+2. **One flow per day.** If `creative_create_flow` isn't available, make the first `creative_generate_speech` call without a flow_id and reuse the flow_id it returns for every other line.
 3. **Price check.** Call `creative_generate_speech` once with `estimate_only: true` for a typical line. If the estimate × number of lines today would use more than the credits left, use ElevenLabs for the **first 2 scenes** of each video (the hook) and Kokoro for the rest. Add a `notify` warning about credits.
-4. **For every scene line, plus the follow line at the end:**
+4. **For every scene line** (generate each character's follow line once per day and copy it to every video of that character):
    - Call `creative_generate_speech` with the voice_id, `prompt` = the line's `say` (or `text` without `*`), the model_id and the flow_id.
    - Leave `generations_count` at its default. **Never re-call to retry**, because each call is charged.
-   - Poll `creative_get_flow_run_status` until it's done, waiting `poll_after_seconds` between polls.
-   - Take the **first take**. QA (skill 3) checks it.
-   - Get its URL with `creative_get_generations`, then download it: `curl -sL "<full_res_url>" -o daily/DATE/voice/<video id>/NN.mp3`. NN = scene index from 00; the follow line is last.
+   - The call returns `credit_costs` keyed by generation id; the first key is the **first take**. QA (skill 3) checks it.
+   - Get its URL with `creative_get_generations` (up to 4 ids per call; use `preview_url`), then download it: `curl -sL "<full_res_url>" -o daily/DATE/voice/<video id>/NN.mp3`. NN = scene index from 00; the follow line is last.
 5. Render with `--voice-dir ../daily/DATE/voice`. Any missing clip falls back to Kokoro automatically, and the log says so.
 6. **If the ElevenLabs tools are missing or refuse** (for example "requires additional permissions"):
    - Render with Kokoro.

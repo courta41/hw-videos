@@ -1,0 +1,42 @@
+[
+ {
+  "t": "05:10",
+  "who": "auto",
+  "title": "Videos are made for you",
+  "where": "Cloud · scheduled task",
+  "mins": "0 min",
+  "what": "Chief of staff runs analytics → research → create → review → edit → package. 10 videos land in Drive → H&W Daily/<today>.",
+  "note": "Only if the dashboard shows an error after 06:30: start a Claude Code session on claude.ai/code and paste this.",
+  "prompt": "Open https://github.com/courta41/hw-videos/blob/main/skills/hw-8-chief-of-staff/SKILL.md, read it fully and run today's H&W pipeline now (repo courta41/hw-videos). Report what you did and any problems."
+ },
+ {
+  "t": "06:30",
+  "who": "you",
+  "title": "Check the day's videos",
+  "where": "Phone or Chromebook",
+  "mins": "2 min",
+  "what": "Open this dashboard: everything should be green. Watch one or two videos in Drive → H&W Daily/<today>. If one looks wrong, say so before 06:40.",
+  "note": "",
+  "prompt": ""
+ },
+ {
+  "t": "06:40",
+  "who": "you",
+  "title": "Schedule the posts on TikTok",
+  "where": "Chromebook · Claude in Chrome side panel, on tiktok.com",
+  "mins": "1 message",
+  "what": "Paste the prompt and leave the tab open. Claude checks the account is hw4213, skips anything already posted, attaches each video from Drive with your saved key, adds the caption, AI label and time, and schedules it. TikTok posts them on its own from 07:00. About 30 minutes; it reports a time → video table at the end.",
+  "note": "Needs the one-time Drive key (skill 6, section 0). If the key is missing, Claude stops and asks you to put it back.",
+  "prompt": "Open https://github.com/courta41/hw-videos/blob/main/skills/hw-6-publish/SKILL.md, read it fully and follow it: post today's H&W videos."
+ },
+ {
+  "t": "21:00",
+  "who": "you",
+  "title": "Collect today's stats",
+  "where": "Chromebook · H&W Publisher project · Claude in Chrome",
+  "mins": "~5 min",
+  "what": "Claude reads TikTok Studio analytics and saves them to Drive → H&W Analytics. Tomorrow's 05:10 run uses them to choose topics.",
+  "note": "",
+  "prompt": "Using Claude in Chrome on the H&W TikTok account, open https://github.com/courta41/hw-videos/blob/main/skills/hw-7-analytics/SKILL.md, read it fully and do Part A (collect) for today."
+ }
+]
