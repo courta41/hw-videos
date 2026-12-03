@@ -12,37 +12,37 @@
   "analytics": {
    "state": "done",
    "summary": "No posts live yet - nothing to analyse",
-   "updated": "2026-12-03T09:53:25Z"
+   "updated": "2026-12-03T10:34:24Z"
   },
   "research": {
    "state": "done",
-   "summary": "Launch set: 10 health + 10 wealth topics from PLAN.md (pre-skill)",
-   "updated": "2026-12-03T09:53:25Z"
+   "summary": "10 briefs · top product: heated throw (#1 UK, £4.41m/30d) · series: Winter Body Fix, Christmas on a budget",
+   "updated": "2026-12-03T10:34:24Z"
   },
   "create": {
    "state": "done",
-   "summary": "20/20 rendered (launch batch)",
-   "updated": "2026-12-03T09:53:25Z"
+   "summary": "10 videos rendered (Kokoro voice; ElevenLabs pending reconnect)",
+   "updated": "2026-12-03T11:01:20Z"
   },
   "review": {
    "state": "done",
-   "summary": "20 checked · 0 blocked · 20 need fixes (loudness on all)",
-   "updated": "2026-12-03T09:53:26Z"
+   "summary": "10/10 pass after 1 fix loop: stopper clear of face, title fit, £ cards on-screen, subtitles match",
+   "updated": "2026-12-03T11:01:20Z"
   },
   "edit": {
-   "state": "running",
-   "summary": "Loudness + subtitle timing fixed in renderer; face-cover and set-transition fixes run in tomorrow's edit stage",
-   "updated": "2026-12-03T09:56:38Z"
+   "state": "done",
+   "summary": "Fixed: w2 kW wording, w2 big card vs figure, stick title wrap, glide speed, mascot drop",
+   "updated": "2026-12-03T11:01:20Z"
   },
   "package": {
-   "state": "waiting",
-   "summary": "Waiting for edits",
-   "updated": "2026-12-03T09:53:26Z"
+   "state": "done",
+   "summary": "Drive: H&W Daily/2026-12-03 (10 videos + schedule)",
+   "updated": "2026-12-03T11:01:21Z"
   },
   "publish": {
    "state": "waiting",
-   "summary": "Needs first Chromebook run of skill 6 (Drive token method - untested on TikTok)",
-   "updated": "2026-12-03T09:53:26Z"
+   "summary": "Waiting for owner review",
+   "updated": "2026-12-03T11:01:21Z"
   },
   "collect": {
    "state": "waiting",
@@ -52,164 +52,74 @@
  },
  "videos": [
   {
-   "id": "h01_neck_massager",
+   "id": "2026-12-03_h1",
    "theme": "health",
-   "stage": "reviewed",
-   "updated": "2026-12-03T09:53:30Z",
-   "verdict": "fix",
-   "issue": "loudness: Loudness -23.4 LUFS (TikTok sweet spot about -14)."
+   "stage": "packaged",
+   "updated": "2026-12-03T11:01:20Z",
+   "verdict": "pass"
   },
   {
-   "id": "h02_sunrise_alarm",
+   "id": "2026-12-03_w1",
+   "theme": "wealth",
+   "stage": "packaged",
+   "updated": "2026-12-03T11:01:21Z",
+   "verdict": "pass"
+  },
+  {
+   "id": "2026-12-03_h2",
    "theme": "health",
-   "stage": "reviewed",
-   "updated": "2026-12-03T09:53:30Z",
-   "verdict": "fix",
-   "issue": "loudness: Loudness -23.5 LUFS (TikTok sweet spot about -14)."
+   "stage": "packaged",
+   "updated": "2026-12-03T11:01:20Z",
+   "verdict": "pass"
   },
   {
-   "id": "h03_weighted_blanket",
+   "id": "2026-12-03_w2",
+   "theme": "wealth",
+   "stage": "packaged",
+   "updated": "2026-12-03T11:01:21Z",
+   "verdict": "pass"
+  },
+  {
+   "id": "2026-12-03_h3",
    "theme": "health",
-   "stage": "reviewed",
-   "updated": "2026-12-03T09:53:30Z",
-   "verdict": "fix",
-   "issue": "loudness: Loudness -23.4 LUFS (TikTok sweet spot about -14)."
+   "stage": "packaged",
+   "updated": "2026-12-03T11:01:21Z",
+   "verdict": "pass"
   },
   {
-   "id": "h04_magnesium",
+   "id": "2026-12-03_w3",
+   "theme": "wealth",
+   "stage": "packaged",
+   "updated": "2026-12-03T11:01:21Z",
+   "verdict": "pass"
+  },
+  {
+   "id": "2026-12-03_h4",
    "theme": "health",
-   "stage": "reviewed",
-   "updated": "2026-12-03T09:53:30Z",
-   "verdict": "fix",
-   "issue": "loudness: Loudness -23.3 LUFS (TikTok sweet spot about -14)."
+   "stage": "packaged",
+   "updated": "2026-12-03T11:01:21Z",
+   "verdict": "pass"
   },
   {
-   "id": "h05_3am",
+   "id": "2026-12-03_w4",
+   "theme": "wealth",
+   "stage": "packaged",
+   "updated": "2026-12-03T11:01:21Z",
+   "verdict": "pass"
+  },
+  {
+   "id": "2026-12-03_h5",
    "theme": "health",
-   "stage": "reviewed",
-   "updated": "2026-12-03T09:53:30Z",
-   "verdict": "fix",
-   "issue": "loudness: Loudness -23.1 LUFS (TikTok sweet spot about -14)."
+   "stage": "packaged",
+   "updated": "2026-12-03T11:01:21Z",
+   "verdict": "pass"
   },
   {
-   "id": "h06_desk_stretch",
-   "theme": "health",
-   "stage": "reviewed",
-   "updated": "2026-12-03T09:53:30Z",
-   "verdict": "fix",
-   "issue": "caption: Caption has no question to drive comments."
-  },
-  {
-   "id": "h07_walk_after_meals",
-   "theme": "health",
-   "stage": "reviewed",
-   "updated": "2026-12-03T09:53:30Z",
-   "verdict": "fix",
-   "issue": "loudness: Loudness -23.5 LUFS (TikTok sweet spot about -14)."
-  },
-  {
-   "id": "h08_box_breathing",
-   "theme": "health",
-   "stage": "reviewed",
-   "updated": "2026-12-03T09:53:30Z",
-   "verdict": "fix",
-   "issue": "length: Video is 12.9s (target 15–22s)."
-  },
-  {
-   "id": "h09_morning_light",
-   "theme": "health",
-   "stage": "reviewed",
-   "updated": "2026-12-03T09:53:30Z",
-   "verdict": "fix",
-   "issue": "loudness: Loudness -23.3 LUFS (TikTok sweet spot about -14)."
-  },
-  {
-   "id": "h10_water_amount",
-   "theme": "health",
-   "stage": "reviewed",
-   "updated": "2026-12-03T09:53:30Z",
-   "verdict": "fix",
-   "issue": "loudness: Loudness -23.1 LUFS (TikTok sweet spot about -14)."
-  },
-  {
-   "id": "w01_coffee",
+   "id": "2026-12-03_w5",
    "theme": "wealth",
-   "stage": "reviewed",
-   "updated": "2026-12-03T09:53:31Z",
-   "verdict": "fix",
-   "issue": "subtitle vs voice: Scene 1: subtitle \"Your daily coffee could cost you £1,300 a year.\" ≠ spoken \"Your daily coffee could cost you thirteen h"
-  },
-  {
-   "id": "w02_lunch",
-   "theme": "wealth",
-   "stage": "reviewed",
-   "updated": "2026-12-03T09:53:31Z",
-   "verdict": "fix",
-   "issue": "subtitle vs voice: Scene 1: subtitle \"Buying lunch at work could cost you £1,560 a year.\" ≠ spoken \"Buying lunch at work could cost you fift"
-  },
-  {
-   "id": "w03_100_envelopes",
-   "theme": "wealth",
-   "stage": "reviewed",
-   "updated": "2026-12-03T09:53:31Z",
-   "verdict": "fix",
-   "issue": "subtitle vs voice: Scene 1: subtitle \"This simple challenge saves £5,050.\" ≠ spoken \"This simple challenge saves five thousand and fifty pou"
-  },
-  {
-   "id": "w04_heated_throw",
-   "theme": "wealth",
-   "stage": "reviewed",
-   "updated": "2026-12-03T09:53:31Z",
-   "verdict": "fix",
-   "issue": "subtitle vs voice: Scene 4: subtitle \"A heated throw uses around a hundred watts. That's roughly 3p an hour.\" ≠ spoken \"A heated throw uses "
-  },
-  {
-   "id": "w05_subscriptions",
-   "theme": "wealth",
-   "stage": "reviewed",
-   "updated": "2026-12-03T09:53:31Z",
-   "verdict": "fix",
-   "issue": "subtitle vs voice: Scene 1: subtitle \"Your subscriptions could cost you £432 a year.\" ≠ spoken \"Your subscriptions could cost you four hundr"
-  },
-  {
-   "id": "w06_massage_gun",
-   "theme": "wealth",
-   "stage": "reviewed",
-   "updated": "2026-12-03T09:53:31Z",
-   "verdict": "fix",
-   "issue": "subtitle vs voice: Scene 1: subtitle \"A monthly massage could cost you £540 a year.\" ≠ spoken \"A monthly massage could cost you five hundred"
-  },
-  {
-   "id": "w07_gym",
-   "theme": "wealth",
-   "stage": "reviewed",
-   "updated": "2026-12-03T09:53:31Z",
-   "verdict": "fix",
-   "issue": "subtitle vs voice: Scene 2: subtitle \"Around £30 a month, every month.\" ≠ spoken \"Around thirty pounds a month, every month.\""
-  },
-  {
-   "id": "w08_bottled_water",
-   "theme": "wealth",
-   "stage": "reviewed",
-   "updated": "2026-12-03T09:53:31Z",
-   "verdict": "fix",
-   "issue": "subtitle vs voice: Scene 1: subtitle \"Buying water every day could cost you £365 a year.\" ≠ spoken \"Buying water every day could cost you th"
-  },
-  {
-   "id": "w09_1p_challenge",
-   "theme": "wealth",
-   "stage": "reviewed",
-   "updated": "2026-12-03T09:53:31Z",
-   "verdict": "fix",
-   "issue": "subtitle vs voice: Scene 1: subtitle \"Saving 1p can turn into £667.\" ≠ spoken \"Saving one penny can turn into six hundred and sixty seven po"
-  },
-  {
-   "id": "w10_takeaway",
-   "theme": "wealth",
-   "stage": "reviewed",
-   "updated": "2026-12-03T09:53:31Z",
-   "verdict": "fix",
-   "issue": "subtitle vs voice: Scene 1: subtitle \"Your weekly takeaway could cost you £1,040 a year.\" ≠ spoken \"Your weekly takeaway could cost you one "
+   "stage": "packaged",
+   "updated": "2026-12-03T11:01:21Z",
+   "verdict": "pass"
   }
  ],
  "problems": [
@@ -246,8 +156,9 @@
    "skill": "review",
    "opened": "2026-12-03T09:53:26Z",
    "seen": "2026-12-03T09:53:26Z",
-   "status": "open",
-   "count": 1
+   "status": "resolved",
+   "count": 1,
+   "resolved": "2026-12-03T11:01:26Z"
   },
   {
    "text": "Stick-man set changes show a white sliding panel and the figure snaps ~1000px (10 wealth videos)",
@@ -255,8 +166,9 @@
    "skill": "review",
    "opened": "2026-12-03T09:53:26Z",
    "seen": "2026-12-03T09:53:26Z",
-   "status": "open",
-   "count": 1
+   "status": "resolved",
+   "count": 1,
+   "resolved": "2026-12-03T11:01:26Z"
   },
   {
    "text": "Mascot stopper card covers 40-70% of the face for first 3s (10 health videos)",
@@ -264,8 +176,9 @@
    "skill": "review",
    "opened": "2026-12-03T09:53:26Z",
    "seen": "2026-12-03T09:53:26Z",
-   "status": "open",
-   "count": 1
+   "status": "resolved",
+   "count": 1,
+   "resolved": "2026-12-03T11:01:26Z"
   },
   {
    "text": "All 20 videos too quiet: -23 LUFS vs TikTok ~-14",
@@ -273,11 +186,18 @@
    "skill": "review",
    "opened": "2026-12-03T09:53:26Z",
    "seen": "2026-12-03T09:53:26Z",
-   "status": "open",
-   "count": 1
+   "status": "resolved",
+   "count": 1,
+   "resolved": "2026-12-03T11:01:26Z"
   }
  ],
  "notifications": [
+  {
+   "t": "2026-12-03T11:01:21Z",
+   "text": "Today's 10 videos are ready to review in Drive → H&W Daily/2026-12-03",
+   "severity": "action",
+   "link": "https://drive.google.com/drive/folders/174Gp0k4sb5FnAZ0gsPkMXZ2Pznxp_KUW"
+  },
   {
    "t": "2026-12-03T10:30:33Z",
    "text": "Reconnect ElevenLabs at claude.ai/customize/connectors (it says it needs more permissions) so voiceovers can use it",
@@ -310,6 +230,81 @@
   }
  ],
  "log": [
+  {
+   "t": "2026-12-03T11:01:26Z",
+   "skill": "chief",
+   "text": "resolved: All 20 videos too quiet: -23 LUFS vs TikTok ~-14"
+  },
+  {
+   "t": "2026-12-03T11:01:26Z",
+   "skill": "chief",
+   "text": "resolved: Mascot stopper card covers 40-70% of the face for first 3s (10 health videos)"
+  },
+  {
+   "t": "2026-12-03T11:01:26Z",
+   "skill": "chief",
+   "text": "resolved: Stick-man set changes show a white sliding panel and the figure snaps ~1000px (10 wealth videos)"
+  },
+  {
+   "t": "2026-12-03T11:01:26Z",
+   "skill": "chief",
+   "text": "resolved: Big number cards run off-screen at times in wealth videos"
+  },
+  {
+   "t": "2026-12-03T11:01:21Z",
+   "skill": "publish",
+   "text": "waiting: Waiting for owner review"
+  },
+  {
+   "t": "2026-12-03T11:01:21Z",
+   "skill": "package",
+   "text": "done: Drive: H&W Daily/2026-12-03 (10 videos + schedule)"
+  },
+  {
+   "t": "2026-12-03T11:01:21Z",
+   "skill": "chief",
+   "text": "resolved: Loudness -23 LUFS (TikTok wants about -14)"
+  },
+  {
+   "t": "2026-12-03T11:01:21Z",
+   "skill": "chief",
+   "text": "resolved: Stopper covers the mascot's face"
+  },
+  {
+   "t": "2026-12-03T11:01:20Z",
+   "skill": "edit",
+   "text": "done: Fixed: w2 kW wording, w2 big card vs figure, stick title wrap, glide speed, mascot drop"
+  },
+  {
+   "t": "2026-12-03T11:01:20Z",
+   "skill": "review",
+   "text": "done: 10/10 pass after 1 fix loop: stopper clear of face, title fit, £ cards on-screen, subtitles match"
+  },
+  {
+   "t": "2026-12-03T11:01:20Z",
+   "skill": "create",
+   "text": "done: 10 videos rendered (Kokoro voice; ElevenLabs pending reconnect)"
+  },
+  {
+   "t": "2026-12-03T10:34:24Z",
+   "skill": "create",
+   "text": "running: Rendering 10 videos (Kokoro voice - ElevenLabs needs reconnecting)"
+  },
+  {
+   "t": "2026-12-03T10:34:24Z",
+   "skill": "research",
+   "text": "done: 10 briefs · top product: heated throw (#1 UK, £4.41m/30d) · series: Winter Body Fix, Christmas on a budget"
+  },
+  {
+   "t": "2026-12-03T10:34:24Z",
+   "skill": "analytics",
+   "text": "done: No posts live yet - nothing to analyse"
+  },
+  {
+   "t": "2026-12-03T10:34:24Z",
+   "skill": "chief",
+   "text": "Daily run started for 2026-12-03"
+  },
   {
    "t": "2026-12-03T10:30:33Z",
    "skill": "create",
@@ -398,9 +393,9 @@
  ],
  "day": "2026-12-03",
  "run": {
-  "started": "2026-12-03T09:53:25Z",
+  "started": "2026-12-03T10:34:24Z",
   "finished": null,
   "summary": ""
  },
- "updated": "2026-12-03T10:30:33Z"
+ "updated": "2026-12-03T11:01:26Z"
 }

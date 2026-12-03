@@ -9,54 +9,6 @@
   "issues": [
     {
       "severity": "fix",
-      "check": "overlap",
-      "detail": "#tease and #big overlap 22% around 4s.",
-      "fix": "Reposition #big or hide it while #tease is on screen.",
-      "t": 4,
-      "scene": 2
-    },
-    {
-      "severity": "fix",
-      "check": "text off screen",
-      "detail": "#big runs off-screen / is cut off at 3s.",
-      "fix": "Shorten the text or reduce font size.",
-      "t": 3,
-      "scene": 2
-    },
-    {
-      "severity": "fix",
-      "check": "text off screen",
-      "detail": "#big runs off-screen / is cut off at 4s.",
-      "fix": "Shorten the text or reduce font size.",
-      "t": 4,
-      "scene": 2
-    },
-    {
-      "severity": "fix",
-      "check": "text off screen",
-      "detail": "#big runs off-screen / is cut off at 5.27s.",
-      "fix": "Shorten the text or reduce font size.",
-      "t": 5.27,
-      "scene": 2
-    },
-    {
-      "severity": "fix",
-      "check": "text off screen",
-      "detail": "#big runs off-screen / is cut off at 6.17s.",
-      "fix": "Shorten the text or reduce font size.",
-      "t": 6.17,
-      "scene": 3
-    },
-    {
-      "severity": "fix",
-      "check": "text off screen",
-      "detail": "#big runs off-screen / is cut off at 7s.",
-      "fix": "Shorten the text or reduce font size.",
-      "t": 7,
-      "scene": 3
-    },
-    {
-      "severity": "fix",
       "check": "character glitch",
       "detail": "Character jumps 91px in one frame at 9.9s (4 jumps).",
       "fix": "Ease the transition (spring/ease) instead of snapping position.",

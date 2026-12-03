@@ -1,60 +1,12 @@
 {
   "id": "2026-12-03_w5",
   "theme": "wealth",
-  "verdict": "fix",
+  "verdict": "pass",
   "duration": 17.4,
   "lufs": -15.0,
   "peak": -1.4,
   "sync_pct": 100,
   "issues": [
-    {
-      "severity": "fix",
-      "check": "overlap",
-      "detail": "#tease and #big overlap 22% around 7s.",
-      "fix": "Reposition #big or hide it while #tease is on screen.",
-      "t": 7,
-      "scene": 3
-    },
-    {
-      "severity": "fix",
-      "check": "text off screen",
-      "detail": "#big runs off-screen / is cut off at 6.13s.",
-      "fix": "Shorten the text or reduce font size.",
-      "t": 6.13,
-      "scene": 3
-    },
-    {
-      "severity": "fix",
-      "check": "text off screen",
-      "detail": "#big runs off-screen / is cut off at 7s.",
-      "fix": "Shorten the text or reduce font size.",
-      "t": 7,
-      "scene": 3
-    },
-    {
-      "severity": "fix",
-      "check": "text off screen",
-      "detail": "#big runs off-screen / is cut off at 8.27s.",
-      "fix": "Shorten the text or reduce font size.",
-      "t": 8.27,
-      "scene": 3
-    },
-    {
-      "severity": "fix",
-      "check": "text off screen",
-      "detail": "#big runs off-screen / is cut off at 9s.",
-      "fix": "Shorten the text or reduce font size.",
-      "t": 9,
-      "scene": 3
-    },
-    {
-      "severity": "fix",
-      "check": "text off screen",
-      "detail": "#big runs off-screen / is cut off at 10s.",
-      "fix": "Shorten the text or reduce font size.",
-      "t": 10,
-      "scene": 4
-    },
     {
       "severity": "note",
       "check": "character glitch",

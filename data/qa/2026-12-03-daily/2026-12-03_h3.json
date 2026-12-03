@@ -6,15 +6,6 @@
   "lufs": -15.1,
   "peak": -1.4,
   "sync_pct": 100,
-  "issues": [
-    {
-      "severity": "note",
-      "check": "character glitch",
-      "detail": "Character jumps 94px in one frame at 2.5s (2 jumps).",
-      "fix": "Ease the transition (spring/ease) instead of snapping position.",
-      "t": 2.5,
-      "scene": 1
-    }
-  ],
+  "issues": [],
   "sheet": "2026-12-03_h3_sheet.jpg"
 }

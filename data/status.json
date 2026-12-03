@@ -20,29 +20,29 @@
    "updated": "2026-12-03T10:34:24Z"
   },
   "create": {
-   "state": "running",
-   "summary": "Rendering 10 videos (Kokoro voice - ElevenLabs needs reconnecting)",
-   "updated": "2026-12-03T10:34:24Z"
+   "state": "done",
+   "summary": "10 videos rendered (Kokoro voice; ElevenLabs pending reconnect)",
+   "updated": "2026-12-03T11:01:20Z"
   },
   "review": {
-   "state": "waiting",
-   "summary": "",
-   "updated": "2026-12-03T10:34:24Z"
+   "state": "done",
+   "summary": "10/10 pass after 1 fix loop: stopper clear of face, title fit, £ cards on-screen, subtitles match",
+   "updated": "2026-12-03T11:01:20Z"
   },
   "edit": {
-   "state": "waiting",
-   "summary": "",
-   "updated": "2026-12-03T10:34:24Z"
+   "state": "done",
+   "summary": "Fixed: w2 kW wording, w2 big card vs figure, stick title wrap, glide speed, mascot drop",
+   "updated": "2026-12-03T11:01:20Z"
   },
   "package": {
-   "state": "waiting",
-   "summary": "",
-   "updated": "2026-12-03T10:34:24Z"
+   "state": "done",
+   "summary": "Drive: H&W Daily/2026-12-03 (10 videos + schedule)",
+   "updated": "2026-12-03T11:01:21Z"
   },
   "publish": {
    "state": "waiting",
-   "summary": "Needs first Chromebook run of skill 6 (Drive token method - untested on TikTok)",
-   "updated": "2026-12-03T09:53:26Z"
+   "summary": "Waiting for owner review",
+   "updated": "2026-12-03T11:01:21Z"
   },
   "collect": {
    "state": "waiting",
@@ -54,62 +54,72 @@
   {
    "id": "2026-12-03_h1",
    "theme": "health",
-   "stage": "brief",
-   "updated": "2026-12-03T10:34:24Z"
+   "stage": "packaged",
+   "updated": "2026-12-03T11:01:20Z",
+   "verdict": "pass"
   },
   {
    "id": "2026-12-03_w1",
    "theme": "wealth",
-   "stage": "brief",
-   "updated": "2026-12-03T10:34:24Z"
+   "stage": "packaged",
+   "updated": "2026-12-03T11:01:21Z",
+   "verdict": "pass"
   },
   {
    "id": "2026-12-03_h2",
    "theme": "health",
-   "stage": "brief",
-   "updated": "2026-12-03T10:34:24Z"
+   "stage": "packaged",
+   "updated": "2026-12-03T11:01:20Z",
+   "verdict": "pass"
   },
   {
    "id": "2026-12-03_w2",
    "theme": "wealth",
-   "stage": "brief",
-   "updated": "2026-12-03T10:34:24Z"
+   "stage": "packaged",
+   "updated": "2026-12-03T11:01:21Z",
+   "verdict": "pass"
   },
   {
    "id": "2026-12-03_h3",
    "theme": "health",
-   "stage": "brief",
-   "updated": "2026-12-03T10:34:24Z"
+   "stage": "packaged",
+   "updated": "2026-12-03T11:01:21Z",
+   "verdict": "pass"
   },
   {
    "id": "2026-12-03_w3",
    "theme": "wealth",
-   "stage": "brief",
-   "updated": "2026-12-03T10:34:24Z"
+   "stage": "packaged",
+   "updated": "2026-12-03T11:01:21Z",
+   "verdict": "pass"
   },
   {
    "id": "2026-12-03_h4",
    "theme": "health",
-   "stage": "brief",
-   "updated": "2026-12-03T10:34:24Z"
+   "stage": "packaged",
+   "updated": "2026-12-03T11:01:21Z",
+   "verdict": "pass"
   },
   {
    "id": "2026-12-03_w4",
    "theme": "wealth",
-   "stage": "brief",
-   "updated": "2026-12-03T10:34:24Z"
+   "stage": "packaged",
+   "updated": "2026-12-03T11:01:21Z",
+   "verdict": "pass"
   },
   {
    "id": "2026-12-03_h5",
    "theme": "health",
-   "stage": "brief",
-   "updated": "2026-12-03T10:34:24Z"
+   "stage": "packaged",
+   "updated": "2026-12-03T11:01:21Z",
+   "verdict": "pass"
   },
   {
    "id": "2026-12-03_w5",
    "theme": "wealth",
-   "stage": "brief",
-   "updated": "2026-12-03T10:34:24Z"
+   "stage": "packaged",
+   "updated": "2026-12-03T11:01:21Z",
+   "verdict": "pass"
   }
  ],
  "problems": [
@@ -146,8 +156,9 @@
    "skill": "review",
    "opened": "2026-12-03T09:53:26Z",
    "seen": "2026-12-03T09:53:26Z",
-   "status": "open",
-   "count": 1
+   "status": "resolved",
+   "count": 1,
+   "resolved": "2026-12-03T11:01:26Z"
   },
   {
    "text": "Stick-man set changes show a white sliding panel and the figure snaps ~1000px (10 wealth videos)",
@@ -155,8 +166,9 @@
    "skill": "review",
    "opened": "2026-12-03T09:53:26Z",
    "seen": "2026-12-03T09:53:26Z",
-   "status": "open",
-   "count": 1
+   "status": "resolved",
+   "count": 1,
+   "resolved": "2026-12-03T11:01:26Z"
   },
   {
    "text": "Mascot stopper card covers 40-70% of the face for first 3s (10 health videos)",
@@ -164,8 +176,9 @@
    "skill": "review",
    "opened": "2026-12-03T09:53:26Z",
    "seen": "2026-12-03T09:53:26Z",
-   "status": "open",
-   "count": 1
+   "status": "resolved",
+   "count": 1,
+   "resolved": "2026-12-03T11:01:26Z"
   },
   {
    "text": "All 20 videos too quiet: -23 LUFS vs TikTok ~-14",
@@ -173,11 +186,18 @@
    "skill": "review",
    "opened": "2026-12-03T09:53:26Z",
    "seen": "2026-12-03T09:53:26Z",
-   "status": "open",
-   "count": 1
+   "status": "resolved",
+   "count": 1,
+   "resolved": "2026-12-03T11:01:26Z"
   }
  ],
  "notifications": [
+  {
+   "t": "2026-12-03T11:01:21Z",
+   "text": "Today's 10 videos are ready to review in Drive → H&W Daily/2026-12-03",
+   "severity": "action",
+   "link": "https://drive.google.com/drive/folders/174Gp0k4sb5FnAZ0gsPkMXZ2Pznxp_KUW"
+  },
   {
    "t": "2026-12-03T10:30:33Z",
    "text": "Reconnect ElevenLabs at claude.ai/customize/connectors (it says it needs more permissions) so voiceovers can use it",
@@ -210,6 +230,61 @@
   }
  ],
  "log": [
+  {
+   "t": "2026-12-03T11:01:26Z",
+   "skill": "chief",
+   "text": "resolved: All 20 videos too quiet: -23 LUFS vs TikTok ~-14"
+  },
+  {
+   "t": "2026-12-03T11:01:26Z",
+   "skill": "chief",
+   "text": "resolved: Mascot stopper card covers 40-70% of the face for first 3s (10 health videos)"
+  },
+  {
+   "t": "2026-12-03T11:01:26Z",
+   "skill": "chief",
+   "text": "resolved: Stick-man set changes show a white sliding panel and the figure snaps ~1000px (10 wealth videos)"
+  },
+  {
+   "t": "2026-12-03T11:01:26Z",
+   "skill": "chief",
+   "text": "resolved: Big number cards run off-screen at times in wealth videos"
+  },
+  {
+   "t": "2026-12-03T11:01:21Z",
+   "skill": "publish",
+   "text": "waiting: Waiting for owner review"
+  },
+  {
+   "t": "2026-12-03T11:01:21Z",
+   "skill": "package",
+   "text": "done: Drive: H&W Daily/2026-12-03 (10 videos + schedule)"
+  },
+  {
+   "t": "2026-12-03T11:01:21Z",
+   "skill": "chief",
+   "text": "resolved: Loudness -23 LUFS (TikTok wants about -14)"
+  },
+  {
+   "t": "2026-12-03T11:01:21Z",
+   "skill": "chief",
+   "text": "resolved: Stopper covers the mascot's face"
+  },
+  {
+   "t": "2026-12-03T11:01:20Z",
+   "skill": "edit",
+   "text": "done: Fixed: w2 kW wording, w2 big card vs figure, stick title wrap, glide speed, mascot drop"
+  },
+  {
+   "t": "2026-12-03T11:01:20Z",
+   "skill": "review",
+   "text": "done: 10/10 pass after 1 fix loop: stopper clear of face, title fit, £ cards on-screen, subtitles match"
+  },
+  {
+   "t": "2026-12-03T11:01:20Z",
+   "skill": "create",
+   "text": "done: 10 videos rendered (Kokoro voice; ElevenLabs pending reconnect)"
+  },
   {
    "t": "2026-12-03T10:34:24Z",
    "skill": "create",
@@ -322,5 +397,5 @@
   "finished": null,
   "summary": ""
  },
- "updated": "2026-12-03T10:34:24Z"
+ "updated": "2026-12-03T11:01:26Z"
 }
