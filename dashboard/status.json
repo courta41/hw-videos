@@ -31,8 +31,8 @@
   },
   "edit": {
    "state": "running",
-   "summary": "Loudness fixed in renderer · stage fixes for face cover + set transitions queued",
-   "updated": "2026-12-03T09:53:26Z"
+   "summary": "Loudness + subtitle timing fixed in renderer; face-cover and set-transition fixes run in tomorrow's edit stage",
+   "updated": "2026-12-03T09:56:38Z"
   },
   "package": {
    "state": "waiting",
@@ -270,8 +270,14 @@
  ],
  "notifications": [
   {
-   "t": "2026-12-03T09:53:26Z",
-   "text": "Daily 05:10 run needs your OK for a scheduled task + environment setup script",
+   "t": "2026-12-03T09:56:38Z",
+   "text": "Daily 05:10 UK run scheduled - first run 4 Dec",
+   "severity": "info",
+   "link": null
+  },
+  {
+   "t": "2026-12-03T09:56:38Z",
+   "text": "Add the Google Drive connector to the 'H&W daily content run' scheduled task at claude.ai (Routines), or the 05:10 run can't save videos to Drive",
    "severity": "action",
    "link": null
   },
@@ -289,6 +295,11 @@
   }
  ],
  "log": [
+  {
+   "t": "2026-12-03T09:56:38Z",
+   "skill": "edit",
+   "text": "running: Loudness + subtitle timing fixed in renderer; face-cover and set-transition fixes run in tomorrow's edit stage"
+  },
   {
    "t": "2026-12-03T09:53:26Z",
    "skill": "collect",
@@ -371,5 +382,5 @@
   "finished": null,
   "summary": ""
  },
- "updated": "2026-12-03T09:53:31Z"
+ "updated": "2026-12-03T09:56:38Z"
 }
