@@ -12,6 +12,7 @@ cd studio && python3 qa.py scripts/DATE.json ../daily/DATE/renders ../data/qa/DA
 `qa.py` writes `data/qa/DATE/<id>.json` and `<id>_sheet.jpg`. It checks:
 - **Compliance words.** Banned health and wealth wording → `block`.
 - **Subtitles vs voice.** On-screen text must say the same as the spoken words (numbers may be written as digits).
+- **Voice.** ElevenLabs takes can mispronounce £ amounts, NHS or GP, so listen-check by comparing the clip length to the word count; a clip more than 40% longer or shorter than expected → `fix` (regenerate that line in skill 4).
 - **Subtitle sync.** Caption words must start while the voice is speaking (target 85% or more).
 - **Layout.** Any overlay (stopper, label, note, pick tag, big number, captions) covering more than 25% of the character's face; overlays overlapping each other; text cut off or off-screen.
 - **Character glitches.** The head moving more than 45px in one frame (snapping or teleporting), and frozen picture for 1.2s or more.

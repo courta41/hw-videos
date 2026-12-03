@@ -6,3 +6,4 @@ daily/*/*.zip
 *.wav
 __pycache__/
 studio/voices/
+daily/*/voice/

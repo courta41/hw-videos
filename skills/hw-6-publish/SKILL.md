@@ -15,13 +15,13 @@ Use the **Google Drive connector tools** in this chat. Do not use the Drive webs
 
 ## B. Let TikTok's page pull each video from your Drive
 The connector reads files for Claude, but it can't hand a video to TikTok's upload page; the page has to fetch the video itself. TikTok's page is allowed to fetch from Google's Drive servers, so the snippet below fetches the file using the Google login already in this Chrome browser. There's no token and no developer sign-up.
-- **Method 1 (default):** browser Google login, `MODE = 'cookie'`.
+- **Method 1 (default):** browser Google login. Leave the snippet's third value empty.
 - **Method 2 (only if method 1 returns `FETCH_BLOCKED` or `FETCH_HTTP_4xx` for every video):** a 1-hour read-only access token from https://developers.google.com/oauthplayground.
   1. Step 1 scope: `https://www.googleapis.com/auth/drive.readonly`.
   2. Click **Authorize APIs**, then **Exchange authorization code for tokens**.
   3. Copy the access token.
   4. Ignore any "Google Developer Program" sign-up banner. It isn't needed; close it.
-  5. Set `MODE = 'token'`.
+  5. Put the token in the snippet's third value.
   6. Never paste the token into chat or files.
 
 ## C. Upload and schedule each video in TikTok Studio (https://www.tiktok.com/tiktokstudio/upload)

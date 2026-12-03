@@ -27,6 +27,32 @@ def tts(text, voice, speed):
     s, sr = _K.create(text, voice=voice, speed=speed, lang="en-gb" if voice.startswith("b") else "en-us")
     return s.astype(np.float32), sr
 
+VOICE_DIR_ARG = sys.argv[sys.argv.index("--voice-dir") + 1] if "--voice-dir" in sys.argv else None
+
+
+def load_audio(path, sr=24000):
+    """Decode any audio file (mp3/wav from ElevenLabs) to mono float32 at sr, trimming edge silence."""
+    raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", path, "-ac", "1", "-ar", str(sr), "-f", "f32le", "-"],
+                         capture_output=True, check=True).stdout
+    a = np.frombuffer(raw, np.float32).copy()
+    nz = np.where(np.abs(a) > 0.01)[0]
+    if len(nz): a = a[max(0, nz[0] - int(0.03 * sr)): nz[-1] + int(0.08 * sr)]
+    return a, sr
+
+
+def voice_clip(script, i, sc, voice, speed):
+    """ElevenLabs first: use <voice-dir>/<id>/NN.(mp3|wav|m4a) if present (NN = scene index, the follow line is last).
+    Falls back to the offline Kokoro voice so a video is never lost."""
+    vd = VOICE_DIR_ARG or script.get("voice_dir")
+    if vd:
+        for ext in ("mp3", "wav", "m4a"):
+            f = os.path.join(vd, script["id"], f"{i:02d}.{ext}")
+            if os.path.exists(f):
+                return load_audio(f)
+        print(f"  [voice] no ElevenLabs clip for scene {i} of {script['id']} - using Kokoro fallback", flush=True)
+    return tts(sc.get("say", sc["text"]).replace("*", ""), voice, speed)
+
+
 def align_words(words, a, sr):
     """Place caption words on the *voiced* parts of the clip (skips pauses at commas/full stops),
     weighted by letters, so subtitles track the voice instead of drifting through silences."""
@@ -56,7 +82,7 @@ def render(script, out_dir):
     cta = script.get("cta", "Follow for a daily health tip!")
     if cta: items.append({"text": cta, "icon": script.get("ctaIcon", "heart"), "mood": "excited", "gesture": "wave", "action": "celebrate", "isCta": True})
     for i, sc in enumerate(items):
-        a, sr = tts(sc.get("say", sc["text"]).replace("*", ""), voice, speed); d = len(a) / sr
+        a, sr = voice_clip(script, i, sc, voice, speed); d = len(a) / sr
         sc = {**sc, "start": t, "end": t + d}
         sc.setdefault("mood", "happy"); sc.setdefault("gesture", GEST[i % len(GEST)])
         words = sc["text"].split()

@@ -214,6 +214,15 @@
  ],
  "problems": [
   {
+   "text": "ElevenLabs connector needs reconnecting with full access (voiceover tools unavailable) - Kokoro voice used until then",
+   "severity": "fix",
+   "skill": "create",
+   "opened": "2026-12-03T10:30:33Z",
+   "seen": "2026-12-03T10:30:33Z",
+   "status": "open",
+   "count": 1
+  },
+  {
    "text": "Canva route dropped: TikTok scheduling needs a TikTok Business account",
    "severity": "note",
    "skill": "publish",
@@ -270,6 +279,12 @@
  ],
  "notifications": [
   {
+   "t": "2026-12-03T10:30:33Z",
+   "text": "Reconnect ElevenLabs at claude.ai/customize/connectors (it says it needs more permissions) so voiceovers can use it",
+   "severity": "action",
+   "link": "https://claude.ai/customize/connectors"
+  },
+  {
    "t": "2026-12-03T09:56:38Z",
    "text": "Daily 05:10 UK run scheduled - first run 4 Dec",
    "severity": "info",
@@ -295,6 +310,11 @@
   }
  ],
  "log": [
+  {
+   "t": "2026-12-03T10:30:33Z",
+   "skill": "create",
+   "text": "problem (fix): ElevenLabs connector needs reconnecting with full access (voiceover tools unavailable) - Kokoro voice used until then"
+  },
   {
    "t": "2026-12-03T09:56:38Z",
    "skill": "edit",
@@ -382,5 +402,5 @@
   "finished": null,
   "summary": ""
  },
- "updated": "2026-12-03T09:56:38Z"
+ "updated": "2026-12-03T10:30:33Z"
 }
