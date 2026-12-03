@@ -1,0 +1,116 @@
+{
+  "id": "w01_coffee",
+  "theme": "wealth",
+  "verdict": "fix",
+  "duration": 20.7,
+  "lufs": -23.3,
+  "peak": -0.6,
+  "sync_pct": 100,
+  "issues": [
+    {
+      "severity": "fix",
+      "check": "subtitle vs voice",
+      "detail": "Scene 1: subtitle \"Your daily coffee could cost you £1,300 a year.\" ≠ spoken \"Your daily coffee could cost you thirteen hundred pounds a year.\"",
+      "fix": "Make the on-screen text and the spoken 'say' text the same words.",
+      "scene": 1
+    },
+    {
+      "severity": "fix",
+      "check": "subtitle vs voice",
+      "detail": "Scene 2: subtitle \"Around £5 a cup, five days a week.\" ≠ spoken \"Around five pounds a cup, five days a week.\"",
+      "fix": "Make the on-screen text and the spoken 'say' text the same words.",
+      "scene": 2
+    },
+    {
+      "severity": "fix",
+      "check": "subtitle vs voice",
+      "detail": "Scene 4: subtitle \"£1,300. Gone.\" ≠ spoken \"Thirteen hundred pounds. Gone.\"",
+      "fix": "Make the on-screen text and the spoken 'say' text the same words.",
+      "scene": 4
+    },
+    {
+      "severity": "fix",
+      "check": "subtitle vs voice",
+      "detail": "Scene 6: subtitle \"And drop the £5 in a jar instead.\" ≠ spoken \"And drop the five pounds in a jar instead.\"",
+      "fix": "Make the on-screen text and the spoken 'say' text the same words.",
+      "scene": 6
+    },
+    {
+      "severity": "fix",
+      "check": "subtitle vs voice",
+      "detail": "Scene 7: subtitle \"One year later? £1,300 saved.\" ≠ spoken \"One year later? Thirteen hundred pounds saved.\"",
+      "fix": "Make the on-screen text and the spoken 'say' text the same words.",
+      "scene": 7
+    },
+    {
+      "severity": "fix",
+      "check": "loudness",
+      "detail": "Loudness -23.3 LUFS (TikTok sweet spot about -14).",
+      "fix": "Normalise audio to -14 LUFS."
+    },
+    {
+      "severity": "fix",
+      "check": "overlap",
+      "detail": "#tease and #big overlap 25% around 18s.",
+      "fix": "Reposition #big or hide it while #tease is on screen.",
+      "t": 18,
+      "scene": 7
+    },
+    {
+      "severity": "fix",
+      "check": "text off screen",
+      "detail": "#big runs off-screen / is cut off at 3.37s.",
+      "fix": "Shorten the text or reduce font size.",
+      "t": 3.37,
+      "scene": 2
+    },
+    {
+      "severity": "fix",
+      "check": "text off screen",
+      "detail": "#big runs off-screen / is cut off at 4s.",
+      "fix": "Shorten the text or reduce font size.",
+      "t": 4,
+      "scene": 2
+    },
+    {
+      "severity": "fix",
+      "check": "text off screen",
+      "detail": "#big runs off-screen / is cut off at 5.13s.",
+      "fix": "Shorten the text or reduce font size.",
+      "t": 5.13,
+      "scene": 2
+    },
+    {
+      "severity": "fix",
+      "check": "text off screen",
+      "detail": "#big runs off-screen / is cut off at 6.07s.",
+      "fix": "Shorten the text or reduce font size.",
+      "t": 6.07,
+      "scene": 3
+    },
+    {
+      "severity": "fix",
+      "check": "text off screen",
+      "detail": "#big runs off-screen / is cut off at 8.47s.",
+      "fix": "Shorten the text or reduce font size.",
+      "t": 8.47,
+      "scene": 4
+    },
+    {
+      "severity": "fix",
+      "check": "character glitch",
+      "detail": "Character jumps 1006px in one frame at 3.17s (23 jumps).",
+      "fix": "Ease the transition (spring/ease) instead of snapping position.",
+      "t": 3.17,
+      "scene": 1
+    },
+    {
+      "severity": "note",
+      "check": "emphasis",
+      "detail": "Scene 3 has no *highlighted* word.",
+      "fix": "Mark one key word with *word*.",
+      "scene": 3
+    }
+  ],
+  "sheet": "w01_coffee_sheet.jpg"
+}

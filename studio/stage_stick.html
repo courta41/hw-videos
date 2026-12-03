@@ -1,0 +1,277 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+  html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#fbf8f1}
+  #root{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:"Inter","Inter Display",sans-serif;--ink:#1d1d1f}
+  svg{position:absolute;inset:0}
+  #title{position:absolute;left:60px;right:60px;top:120px;padding:30px 40px;border-radius:28px;background:#fff;border:6px solid var(--ink);
+    box-shadow:10px 10px 0 var(--ink);text-align:center;font-weight:900;font-size:64px;line-height:1.12;color:var(--ink);letter-spacing:-1px}
+  #title b{background:linear-gradient(transparent 55%,var(--hi) 55%);color:var(--ink)}
+  #caps{position:absolute;left:50px;right:50px;top:1470px;text-align:center;font-weight:900;font-size:90px;line-height:1.12;letter-spacing:-1px}
+  #caps span{display:inline-block;margin:0 20px;color:#fff;transform-origin:center bottom;
+    text-shadow:0 6px 0 rgba(0,0,0,.35),3px 3px 0 #1a1d2b,-3px -3px 0 #1a1d2b,3px -3px 0 #1a1d2b,-3px 3px 0 #1a1d2b,0 4px 0 #1a1d2b,4px 0 0 #1a1d2b,-4px 0 0 #1a1d2b,0 -4px 0 #1a1d2b}
+  #caps span.on{color:var(--hi)}
+  #foot{position:absolute;bottom:70px;width:100%;text-align:center;font-weight:700;font-size:32px;color:rgba(30,30,45,.5)}
+  #prog{position:absolute;left:0;top:0;height:14px;background:var(--acc)}
+  #label{position:absolute;left:600px;top:470px;font-weight:900;font-size:44px;letter-spacing:3px;color:#fff;background:var(--ink);padding:12px 28px;border-radius:14px;box-shadow:6px 6px 0 var(--acc)}
+  #stop{position:absolute;left:60px;right:60px;top:110px;padding:34px 30px;border-radius:28px;background:var(--hi);color:var(--ink);text-align:center;
+    font-weight:900;font-size:116px;line-height:1.0;letter-spacing:-2px;text-transform:uppercase;border:8px solid var(--ink);box-shadow:14px 14px 0 var(--ink)}
+  #stop em{font-style:normal;color:var(--acc)}
+  #tease{position:absolute;right:60px;top:385px;z-index:2;font-weight:900;font-size:40px;color:var(--ink);background:#fff;border:5px solid var(--ink);padding:10px 24px;border-radius:999px;box-shadow:5px 5px 0 var(--ink)}
+  #big{position:absolute;left:0;right:0;text-align:center;white-space:nowrap;font-weight:900;color:var(--ink);letter-spacing:-4px}
+  #big span{display:inline-block;background:#fff;border:8px solid var(--ink);border-radius:30px;box-shadow:12px 12px 0 var(--ink);padding:6px 34px}
+  #big span b{color:var(--acc)}
+  #note{position:absolute;left:80px;right:80px;top:1360px;text-align:center;font-weight:800;font-size:36px;color:var(--ink)}
+  #pickTag{position:absolute;white-space:nowrap;font-weight:900;font-size:40px;color:#fff;background:linear-gradient(90deg,#ffb800,#ff7a00);padding:10px 26px;border-radius:999px;border:5px solid var(--ink);box-shadow:5px 5px 0 var(--ink)}
+</style></head>
+<body><div id="root">
+<svg width="1080" height="1920" viewBox="0 0 1080 1920">
+  <defs>
+    <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse"><path d="M60,0 L0,0 0,60" fill="none" stroke="#e9e3d6" stroke-width="2"/></pattern>
+  </defs>
+  <rect width="1080" height="1920" fill="#fbf8f1"/>
+  <rect width="1080" height="1920" fill="url(#grid)"/>
+  <g id="world">
+    <g id="set"></g>
+    <g id="coinsBack"></g><ellipse id="figShadow" cx="0" cy="1336" rx="110" ry="18" fill="#000" opacity=".22"/>
+    <g id="fig" stroke="#1d1d1f" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <path id="legL" stroke-width="15"/><path id="legR" stroke-width="15"/>
+      <path id="torso" stroke-width="16"/>
+      <path id="armL" stroke-width="14"/><path id="armR" stroke-width="14"/>
+      <circle id="handL" r="9" fill="#1d1d1f" stroke="none"/><circle id="handR" r="9" fill="#1d1d1f" stroke="none"/><g id="prop"></g>
+      <g id="headG"><circle r="46" fill="#fff" stroke-width="11"/><g id="face"></g></g>
+    </g>
+    <g id="coins"></g>
+  </g>
+</svg>
+<div id="prog"></div>
+<div id="title"></div>
+<div id="big"></div>
+<div id="label"></div>
+<div id="note"></div>
+<div id="pickTag">H&amp;W PICK ⭐</div>
+<div id="caps"></div>
+<div id="stop"></div>
+<div id="tease"></div>
+<div id="foot">Educational only · not financial advice</div>
+</div>
+<script>
+const INK='#1d1d1f', FLOOR=1330;
+let T=null; const $=id=>document.getElementById(id);
+const ease=t=>t<0?0:t>1?1:1-Math.pow(1-t,3);
+const spring=t=>{if(t<=0)return 0;if(t>=1.6)return 1;return 1-Math.exp(-6*t)*Math.cos(10*t)};
+const lerp=(a,b,k)=>a+(b-a)*k, hash=n=>{const x=Math.sin(n*127.1)*43758.5453;return x-Math.floor(x)};
+// ---------- sets (line-art scenes)
+const S=`stroke="${INK}" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"`;
+const O=`stroke="${INK}" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"`;
+const cloud=(x,y,k)=>`<g class="cloud" data-x="${x}" data-s="${k}"><g transform="translate(${x} ${y}) scale(${k})"><ellipse cx="0" cy="0" rx="70" ry="38" fill="#fff"/><ellipse cx="-50" cy="12" rx="45" ry="28" fill="#fff"/><ellipse cx="55" cy="10" rx="50" ry="30" fill="#fff"/></g></g>`;
+const plant=(x,y,k)=>`<g transform="translate(${x} ${y}) scale(${k})"><g class="sway"><path d="M0,0 C-40,-60 -90,-80 -110,-150 C-60,-140 -20,-90 0,0Z" fill="#3fae5a" ${O}/><path d="M0,0 C30,-80 80,-110 90,-190 C40,-160 10,-100 0,0Z" fill="#55c070" ${O}/><path d="M0,0 C-10,-90 -10,-150 10,-220 C40,-160 30,-90 0,0Z" fill="#2f9a4c" ${O}/></g><path d="M-60,0 L60,0 L45,110 L-45,110Z" fill="#e07a4f" ${O}/><rect x="-68" y="-10" width="136" height="26" rx="8" fill="#f09a6c" ${O}/></g>`;
+const steam=(x,y)=>`<g class="steam" transform="translate(${x} ${y})"><path d="M-14,0 C-30,-25 2,-40 -14,-65 M14,-5 C-2,-30 30,-45 14,-70" stroke="#fff" stroke-width="9" fill="none" stroke-linecap="round" opacity=".85"/></g>`;
+const floorPlanks=(c1,c2)=>`<rect x="0" y="${FLOOR}" width="1080" height="600" fill="${c1}"/>${[0,1,2,3,4,5,6,7,8].map(i=>`<line x1="0" y1="${FLOOR+20+i*i*9+i*18}" x2="1080" y2="${FLOOR+20+i*i*9+i*18}" stroke="${c2}" stroke-width="4"/>`).join('')}<line x1="0" y1="${FLOOR}" x2="1080" y2="${FLOOR}" stroke="${INK}" stroke-width="8"/>`;
+const SETS={
+ cafe:()=>`<defs><linearGradient id="cw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d9775a"/><stop offset="1" stop-color="#b4553d"/></linearGradient>
+   <pattern id="brick" width="120" height="60" patternUnits="userSpaceOnUse"><rect width="120" height="60" fill="none" stroke="#8f3f2c" stroke-width="4" opacity=".35"/><line x1="60" y1="30" x2="60" y2="60" stroke="#8f3f2c" stroke-width="4" opacity=".35"/><line x1="0" y1="30" x2="120" y2="30" stroke="#8f3f2c" stroke-width="4" opacity=".35"/></pattern>
+   <linearGradient id="sky1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8fd0ff"/><stop offset="1" stop-color="#e3f4ff"/></linearGradient>
+   <linearGradient id="chrome" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9aa3b2"/><stop offset=".45" stop-color="#f3f6fa"/><stop offset="1" stop-color="#8a93a3"/></linearGradient>
+   <radialGradient id="glow"><stop offset="0" stop-color="#fff3b0" stop-opacity=".9"/><stop offset="1" stop-color="#fff3b0" stop-opacity="0"/></radialGradient></defs>
+  <rect width="1080" height="${FLOOR}" fill="url(#cw)"/><rect width="1080" height="1050" fill="url(#brick)"/>
+  <rect y="1050" width="1080" height="${FLOOR-1050}" fill="#6b3e26"/>${[0,1,2,3,4,5,6,7].map(i=>`<rect x="${20+i*135}" y="1075" width="105" height="225" rx="8" fill="none" stroke="#4e2b19" stroke-width="5"/>`).join('')}
+  <rect x="40" y="480" width="300" height="420" rx="10" fill="url(#sky1)" ${O}/>${cloud(120,560,0.7)}${cloud(280,640,0.5)}
+  <g class="walker"><circle cx="0" cy="770" r="16" fill="#5a6b8c"/><rect x="-14" y="786" width="28" height="70" rx="12" fill="#5a6b8c"/></g>
+  <rect x="40" y="840" width="300" height="60" fill="#b9c2cf" stroke="none"/><line x1="190" y1="480" x2="190" y2="900" ${O}/><line x1="40" y1="690" x2="340" y2="690" ${O}/><rect x="40" y="480" width="300" height="420" rx="10" fill="none" stroke="#3b2a20" stroke-width="18"/>
+  <rect x="25" y="900" width="330" height="22" rx="6" fill="#8b5a3c" ${O}/>
+  ${[620,880].map(x=>`<line x1="${x}" y1="380" x2="${x}" y2="470" stroke="${INK}" stroke-width="5"/><circle class="glow" cx="${x}" cy="520" r="120" fill="url(#glow)"/><path d="M${x-55},515 C${x-55},470 ${x+55},470 ${x+55},515Z" fill="#2f6b4f" ${O}/><circle cx="${x}" cy="522" r="14" fill="#fff3b0" stroke="none"/>`).join('')}
+  <rect x="595" y="590" width="440" height="300" rx="14" fill="#2d3330" stroke="#8b5a3c" stroke-width="16"/>
+  <text x="815" y="655" text-anchor="middle" font-size="46" font-weight="900" fill="#fff" font-family="Inter">☕ MENU</text>
+  ${[['Latte','£4.80'],['Flat white','£4.60'],['Cappuccino','£5.10']].map((m,i)=>`<text x="625" y="${725+i*58}" font-size="38" font-weight="700" fill="#fff" font-family="Inter">${m[0]}</text><text x="1005" y="${725+i*58}" text-anchor="end" font-size="40" font-weight="900" fill="#ffd84a" font-family="Inter">${m[1]}</text>`).join('')}
+  <rect x="560" y="1030" width="560" height="36" rx="6" fill="#a8703f" ${O}/><rect x="575" y="1066" width="520" height="264" fill="#3a2a22" ${O}/>${[0,1,2].map(i=>`<rect x="${600+i*160}" y="1095" width="130" height="200" rx="8" fill="none" stroke="#5a4236" stroke-width="6"/>`).join('')}
+  <rect x="600" y="930" width="190" height="100" rx="10" fill="#e9f6ff" fill-opacity=".7" ${O}/>${[0,1,2].map(i=>`<path d="M${625+i*55},1010 C${615+i*55},975 ${665+i*55},965 ${675+i*55},1005Z" fill="#f2a541" stroke="${INK}" stroke-width="5"/>`).join('')}
+  <rect x="830" y="880" width="190" height="150" rx="16" fill="url(#chrome)" ${O}/><rect x="850" y="900" width="150" height="34" rx="8" fill="#2b2b2b" stroke="none"/><circle cx="880" cy="917" r="8" fill="#ff5a5a"/><circle cx="910" cy="917" r="8" fill="#5ad16b"/>
+  <rect x="890" y="945" width="70" height="22" rx="6" fill="#3a3a3a" stroke="none"/><path d="M905,985 L910,1028 L940,1028 L945,985Z" fill="#fff" stroke="${INK}" stroke-width="5"/>${steam(925,975)}
+  ${plant(90,1220,0.75)}${floorPlanks('#c98b55','#a8703f')}`,
+ kitchen:()=>`<defs><linearGradient id="kw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fdf3dc"/><stop offset="1" stop-color="#f6e3bd"/></linearGradient>
+   <pattern id="tile" width="70" height="70" patternUnits="userSpaceOnUse"><rect width="70" height="70" fill="#dff3ec"/><rect x="3" y="3" width="64" height="64" rx="6" fill="#f4fbf8"/></pattern>
+   <pattern id="chk" width="120" height="120" patternUnits="userSpaceOnUse"><rect width="120" height="120" fill="#efe4cf"/><rect width="60" height="60" fill="#e0cfae"/><rect x="60" y="60" width="60" height="60" fill="#e0cfae"/></pattern>
+   <linearGradient id="sky2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7cc8ff"/><stop offset="1" stop-color="#d7f0ff"/></linearGradient></defs>
+  <rect width="1080" height="${FLOOR}" fill="url(#kw)"/>
+  <rect x="520" y="860" width="560" height="190" fill="url(#tile)"/>
+  <rect x="540" y="450" width="520" height="260" rx="10" fill="#7fb69a" ${O}/>${[0,1,2].map(i=>`<rect x="${560+i*168}" y="470" width="150" height="220" rx="8" fill="#93c8ad" stroke="${INK}" stroke-width="5"/><circle cx="${i==1?700:i==0?690:860}" cy="640" r="0"/><rect x="${620+i*168}" y="650" width="30" height="10" rx="5" fill="${INK}"/>`).join('')}
+  <rect x="60" y="520" width="320" height="380" rx="12" fill="url(#sky2)" ${O}/><circle class="sun" cx="300" cy="610" r="45" fill="#ffd84a"/>${cloud(150,640,0.6)}${cloud(300,760,0.45)}
+  <path d="M60,860 C120,800 200,830 250,800 C300,780 340,820 380,800 L380,900 L60,900Z" fill="#7ccf8a" stroke="none"/>
+  <line x1="220" y1="520" x2="220" y2="900" ${O}/><line x1="60" y1="710" x2="380" y2="710" ${O}/><rect x="60" y="520" width="320" height="380" rx="12" fill="none" stroke="#fff" stroke-width="16"/><rect x="60" y="520" width="320" height="380" rx="12" fill="none" ${O}/>
+  <path d="M45,500 C120,560 140,640 130,700 L60,700 L60,520Z" fill="#ff9e8a" ${O}/><path d="M395,500 C320,560 300,640 310,700 L380,700 L380,520Z" fill="#ff9e8a" ${O}/>
+  <rect x="40" y="900" width="360" height="24" rx="6" fill="#c8915c" ${O}/>${plant(150,880,0.35)}
+  <rect x="520" y="1040" width="560" height="34" rx="6" fill="#c8915c" ${O}/><rect x="535" y="1074" width="530" height="256" fill="#5e9c7d" ${O}/>${[0,1,2].map(i=>`<rect x="${555+i*172}" y="1095" width="150" height="215" rx="8" fill="#6fae8e" stroke="${INK}" stroke-width="5"/><rect x="${555+i*172+60}" y="1110" width="30" height="10" rx="5" fill="${INK}"/>`).join('')}
+  <path d="M575,1040 L582,950 C595,915 680,915 692,950 L700,1040Z" fill="#ff6f61" ${O}/><path d="M695,965 C735,965 738,1018 700,1022" ${O} fill="none"/><path d="M570,962 L548,935" ${O}/><rect x="615" y="905" width="44" height="18" rx="6" fill="${INK}"/>${steam(560,925)}
+  ${plant(770,1000,0.3)}
+  <g id="jar"><path d="M860,880 L860,1028 C860,1038 870,1040 880,1040 L1000,1040 C1010,1040 1020,1038 1020,1028 L1020,880" fill="#e9f7ff" fill-opacity=".75" ${O}/>
+   <rect id="jarFill" x="866" y="1034" width="148" height="0" fill="#f5c542" stroke="none"/>
+   <rect x="850" y="855" width="180" height="30" rx="8" fill="#9aa1b3" ${O}/><rect x="915" y="862" width="50" height="10" rx="4" fill="${INK}"/>
+   <rect x="890" y="925" width="100" height="50" rx="8" fill="#fff" stroke="${INK}" stroke-width="4"/><text x="940" y="962" text-anchor="middle" font-size="32" font-weight="900" fill="${INK}" font-family="Inter">SAVE</text></g>
+  <rect x="0" y="${FLOOR}" width="1080" height="600" fill="url(#chk)"/><line x1="0" y1="${FLOOR}" x2="1080" y2="${FLOOR}" stroke="${INK}" stroke-width="8"/>`,
+ stage:()=>`<defs><radialGradient id="sg" cx=".5" cy=".45" r=".75"><stop offset="0" stop-color="#fff1a8"/><stop offset=".55" stop-color="#ffc94a"/><stop offset="1" stop-color="#ff9a3c"/></radialGradient>
+   <radialGradient id="spot" cx=".5" cy="0" r="1"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+   <linearGradient id="plat" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7a4fd6"/><stop offset="1" stop-color="#4b2c99"/></linearGradient></defs>
+  <rect width="1080" height="1920" fill="url(#sg)"/>
+  <g class="rays" transform="translate(540 760)">${Array.from({length:16},(_,i)=>`<path d="M0,0 L${1600*Math.cos(i*Math.PI/8)},${1600*Math.sin(i*Math.PI/8)} L${1600*Math.cos(i*Math.PI/8+0.16)},${1600*Math.sin(i*Math.PI/8+0.16)}Z" fill="#fff" opacity=".18"/>`).join('')}</g>
+  <path d="M80,380 L380,${FLOOR} L-180,${FLOOR}Z" fill="url(#spot)"/><path d="M1000,380 L1260,${FLOOR} L700,${FLOOR}Z" fill="url(#spot)"/>
+  ${[0,1,2,3,4,5,6,7,8,9].map(i=>`<circle class="spark" data-i="${i}" r="${6+i%3*4}" fill="#fff"/>`).join('')}
+  <rect x="0" y="${FLOOR}" width="1080" height="600" fill="#5b36b5"/><ellipse cx="540" cy="${FLOOR}" rx="560" ry="70" fill="url(#plat)" ${O}/>
+  <ellipse cx="540" cy="${FLOOR-8}" rx="470" ry="44" fill="none" stroke="#ffd84a" stroke-width="6" stroke-dasharray="4 26"/>`,
+ street:()=>`<defs><linearGradient id="sky3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7cc8ff"/><stop offset="1" stop-color="#e6f6ff"/></linearGradient></defs>
+  <rect width="1080" height="${FLOOR}" fill="url(#sky3)"/>${cloud(200,480,0.9)}${cloud(780,560,0.7)}
+  ${[['#ff8a65',40,640,'BAKERY'],['#4fc3a1',300,600,'CAFÉ'],['#7e8bff',560,660,'BOOKS'],['#ffb74d',820,620,'SHOP']].map(([c,x,y,n])=>`<rect x="${x}" y="${y}" width="250" height="${FLOOR-y}" fill="${c}" ${O}/><rect x="${x+20}" y="${y+30}" width="210" height="60" rx="8" fill="#fff" ${O}/><text x="${x+125}" y="${y+73}" text-anchor="middle" font-size="36" font-weight="900" fill="${INK}" font-family="Inter">${n}</text>
+   <path d="M${x+10},${y+120} L${x+240},${y+120} L${x+250},${y+175} L${x},${y+175}Z" fill="#fff" ${O}/>${[0,1,2,3,4].map(k=>`<path d="M${x+k*50},${y+175} L${x+25+k*50},${y+175} L${x+20+k*50},${y+120} L${x+5+k*50},${y+120}Z" fill="${c}" stroke="none"/>`).join('')}
+   <rect x="${x+30}" y="${y+210}" width="190" height="200" rx="6" fill="#d7f0ff" ${O}/><rect x="${x+90}" y="${FLOOR-200}" width="70" height="200" fill="#5a4236" ${O}/>`).join('')}
+  <rect x="0" y="${FLOOR}" width="1080" height="70" fill="#cfc8bb" stroke="${INK}" stroke-width="7"/><rect x="0" y="${FLOOR+70}" width="1080" height="600" fill="#5c6370"/>${[0,1,2,3,4].map(i=>`<rect x="${i*240+40}" y="${FLOOR+170}" width="140" height="18" fill="#fff"/>`).join('')}
+  <g class="car"><rect x="-120" y="${FLOOR+90}" width="240" height="70" rx="24" fill="#ff5a5a" ${O}/><path d="M-70,${FLOOR+90} L-40,${FLOOR+50} L50,${FLOOR+50} L80,${FLOOR+90}Z" fill="#bfe6ff" ${O}/><circle cx="-65" cy="${FLOOR+162}" r="24" fill="${INK}"/><circle cx="65" cy="${FLOOR+162}" r="24" fill="${INK}"/></g>`,
+ sofa:()=>`<defs><linearGradient id="lw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4b4a7a"/><stop offset="1" stop-color="#36355c"/></linearGradient><radialGradient id="lg"><stop offset="0" stop-color="#ffe3a0" stop-opacity=".8"/><stop offset="1" stop-color="#ffe3a0" stop-opacity="0"/></radialGradient></defs>
+  <rect width="1080" height="${FLOOR}" fill="url(#lw)"/>${Array.from({length:30},(_,i)=>`<circle cx="${(i*137)%1080}" cy="${420+(i*89)%880}" r="5" fill="#fff" opacity=".07"/>`).join('')}
+  <rect x="80" y="500" width="280" height="340" rx="10" fill="#1d2550" ${O}/><circle cx="290" cy="580" r="32" fill="#fff6d0"/>${[0,1,2,3,4,5].map(i=>`<circle class="star" cx="${110+i*45}" cy="${640+(i%3)*50}" r="4" fill="#fff"/>`).join('')}<line x1="220" y1="500" x2="220" y2="840" ${O}/>
+  <circle class="glow" cx="980" cy="850" r="220" fill="url(#lg)"/><path d="M930,800 L1030,800 L1010,720 L950,720Z" fill="#ffd27a" ${O}/><line x1="980" y1="800" x2="980" y2="1100" ${O}/>
+  <path d="M560,1330 L560,1090 C560,1040 600,1020 650,1020 L960,1020 C1010,1020 1040,1050 1040,1100 L1040,1330Z" fill="#ff8a65" ${O}/><rect x="590" y="1150" width="420" height="80" rx="20" fill="#ff7043" ${O}/>
+  ${floorPlanks('#8a6a4f','#6f533c')}<ellipse cx="540" cy="${FLOOR+120}" rx="420" ry="70" fill="#e5735b" opacity=".8"/>`
+};
+SETS.board=SETS.stage;
+function ambient(t){
+  document.querySelectorAll('#set .cloud').forEach(c=>{const x=+c.dataset.x;c.setAttribute('transform',`translate(${((t*25*(+c.dataset.s))%400)-60} 0)`)});
+  document.querySelectorAll('#set .steam').forEach(g=>{g.setAttribute('opacity',.5+.5*Math.sin(t*3)); g.firstElementChild&&g.firstElementChild.setAttribute('transform',`translate(0 ${-10*((t*1.2)%1)})`)});
+  document.querySelectorAll('#set .sway').forEach(g=>g.setAttribute('transform',`rotate(${4*Math.sin(t*1.8)})`));
+  document.querySelectorAll('#set .glow').forEach(g=>g.setAttribute('opacity',.75+.25*Math.sin(t*2.5)));
+  document.querySelectorAll('#set .rays').forEach(g=>g.setAttribute('transform',`translate(540 760) rotate(${t*12})`));
+  document.querySelectorAll('#set .spark').forEach(g=>{const i=+g.dataset.i;g.setAttribute('cx',(i*211+60*Math.sin(t+i))%1080);g.setAttribute('cy',450+((i*173+t*80)%800));g.setAttribute('opacity',.4+.4*Math.sin(t*4+i))});
+  document.querySelectorAll('#set .walker').forEach(g=>g.setAttribute('transform',`translate(${((t*90)%420)+10} ${-Math.abs(Math.sin(t*8))*6})`));
+  document.querySelectorAll('#set .car').forEach(g=>g.setAttribute('transform',`translate(${((t*320)%1500)-200} 0)`));
+  document.querySelectorAll('#set .star').forEach((g,i)=>g.setAttribute('opacity',.4+.6*Math.abs(Math.sin(t*2+i))));
+}
+// ---------- props in right hand
+const PROPS={
+ lunchbox:`<rect x="-40" y="-50" width="80" height="55" rx="10" fill="#4fc3a1" stroke="${INK}" stroke-width="6"/><rect x="-40" y="-50" width="80" height="16" rx="8" fill="#2f9a7c" stroke="${INK}" stroke-width="5"/>`,
+ envelope:`<rect x="-36" y="-50" width="72" height="48" rx="4" fill="#fff" stroke="${INK}" stroke-width="6"/><path d="M-36,-50 L0,-22 L36,-50" stroke="${INK}" stroke-width="5" fill="none"/><text y="-8" text-anchor="middle" font-size="18" font-weight="900" fill="var(--acc)" stroke="none">£</text>`,
+ bottle:`<rect x="-16" y="-85" width="32" height="95" rx="12" fill="#7cc4ff" stroke="${INK}" stroke-width="6"/><rect x="-10" y="-100" width="20" height="18" rx="4" fill="var(--acc)" stroke="${INK}" stroke-width="5"/>`,
+ dumbbell:`<rect x="-45" y="-22" width="90" height="12" rx="6" fill="#9aa1b3" stroke="${INK}" stroke-width="5"/><rect x="-60" y="-40" width="22" height="48" rx="6" fill="${INK}"/><rect x="38" y="-40" width="22" height="48" rx="6" fill="${INK}"/>`,
+ bag:`<path d="M-34,-60 L34,-60 L40,10 L-40,10Z" fill="#c8915c" stroke="${INK}" stroke-width="6"/><path d="M-15,-60 C-15,-80 15,-80 15,-60" stroke="${INK}" stroke-width="5" fill="none"/>`,
+ remote:`<rect x="-12" y="-60" width="24" height="70" rx="8" fill="#2b2b2b" stroke="${INK}" stroke-width="4"/><circle cy="-45" r="5" fill="#ff5a5a" stroke="none"/>`,
+
+ cup:`<path d="M-22,-50 L-16,10 L16,10 L22,-50Z" fill="#fff" stroke="${INK}" stroke-width="7"/><rect x="-24" y="-60" width="48" height="12" rx="4" fill="${INK}" stroke="none"/><rect x="-19" y="-30" width="38" height="18" fill="#a0714f" stroke="none"/>`,
+ flask:`<rect x="-20" y="-80" width="40" height="95" rx="12" fill="#cfd6e0" stroke="${INK}" stroke-width="7"/><rect x="-16" y="-96" width="32" height="18" rx="5" fill="var(--acc)" stroke="${INK}" stroke-width="6"/>`,
+ coin:`<circle cy="-10" r="22" fill="#f5c542" stroke="${INK}" stroke-width="6"/><text y="2" text-anchor="middle" font-size="26" font-weight="900" fill="${INK}" stroke="none">£</text>`,
+ phone:`<rect x="-20" y="-55" width="40" height="70" rx="8" fill="#2b2b2b" stroke="${INK}" stroke-width="5"/><rect x="-14" y="-47" width="28" height="50" fill="#7cc4ff" stroke="none"/>`,
+ card:`<rect x="-34" y="-40" width="68" height="44" rx="6" fill="var(--acc)" stroke="${INK}" stroke-width="6"/><rect x="-34" y="-30" width="68" height="9" fill="${INK}" stroke="none"/>`
+};
+// ---------- poses: hand targets relative to shoulder (x right, y down), per action
+function pose(action, lt, t){
+  const sw=Math.sin(t*2.2), wv=Math.sin(t*10);
+  let R=[45,130+4*sw], L=[-45,130-4*sw], head=0, jump=0, legs='stand', prop=null, x=null;
+  switch(action){
+    case 'walk': { const ph=t*7; R=[45+18*Math.sin(ph),128]; L=[-45-18*Math.sin(ph),128]; legs='walk'; break; }
+    case 'buy': if(lt<1.1){R=[150,30];prop='card'} else {R=[70,55];prop='cup'} break;
+    case 'hold': R=[70,55]; break;
+    case 'sip': R=[22,-30]; head=-8; break;
+    case 'shock': R=[95,-115+6*wv]; L=[-95,-115-6*wv]; jump=lt<0.5?Math.sin(lt/0.5*Math.PI)*70:0; break;
+    case 'celebrate': R=[85+15*wv,-120]; L=[-85-15*wv,-120]; jump=Math.abs(Math.sin(lt*7))*45; break;
+    case 'think': R=[14,-28]; L=[-40,132]; head=10; break;
+    case 'point': R=[148,-35+5*Math.sin(t*4)]; L=[-40,132]; break;
+    case 'drop': R=[150,-10]; prop='coin'; break;
+    case 'pour': R=[80,40]; prop='flask'; break;
+    case 'sad': R=[22,140]; L=[-22,140]; head=18; break;
+    case 'shrug': R=[105,-25]; L=[-105,-25]; head=6*Math.sin(t*3); break;
+    case 'cosy': R=[30,30]; L=[-30,30]; head=8*Math.sin(t*1.2); break;
+    case 'count': R=[60,40]; L=[-60,40]; prop='coin'; head=6; break;
+  }
+  return {R,L,head,jump,legs,prop};
+}
+function ik(sx,sy,tx,ty,a,b,side){
+  let dx=tx-sx, dy=ty-sy, d=Math.hypot(dx,dy); d=Math.min(d,a+b-0.5); const base=Math.atan2(dy,dx);
+  const off=Math.acos(Math.max(-1,Math.min(1,(a*a+d*d-b*b)/(2*a*d))));
+  const e1=[sx+a*Math.cos(base+off), sy+a*Math.sin(base+off)], e2=[sx+a*Math.cos(base-off), sy+a*Math.sin(base-off)];
+  const e=(side*e1[0]>side*e2[0])?e1:e2; const k=d/Math.hypot(dx,dy)||1;
+  return `M${sx},${sy} L${e[0]},${e[1]} L${sx+dx*k},${sy+dy*k}`;
+}
+function face(mood,t,amp){
+  const bl=(t%3.3)<0.12;
+  const eye=(x,y,r)=>bl?`<line x1="${x-8}" y1="${y}" x2="${x+8}" y2="${y}" stroke-width="6"/>`:`<circle cx="${x}" cy="${y}" r="${r}" fill="${INK}" stroke="none"/>`;
+  switch(mood){
+    case 'shock': return eye(-16,-8,10)+eye(16,-8,10)+`<ellipse cx="0" cy="22" rx="11" ry="15" fill="${INK}" stroke="none"/><path d="M-26,-30 L-8,-26 M26,-30 L8,-26" stroke-width="5"/>`;
+    case 'sad': return eye(-16,-6,6)+eye(16,-6,6)+`<path d="M-15,26 Q0,14 15,26" stroke-width="6"/><path d="M-26,-22 L-8,-28 M26,-22 L8,-28" stroke-width="5"/>`;
+    case 'think': return eye(-12,-12,6)+eye(20,-12,6)+`<path d="M-6,22 L14,18" stroke-width="6"/><path d="M-26,-30 L-6,-28 M8,-34 L26,-28" stroke-width="5"/>`;
+    case 'money': return `<text x="-17" y="2" text-anchor="middle" font-size="34" font-weight="900" fill="var(--acc)" stroke="none">£</text><text x="17" y="2" text-anchor="middle" font-size="34" font-weight="900" fill="var(--acc)" stroke="none">£</text><path d="M-20,16 Q0,40 20,16Z" fill="${INK}" stroke-width="5"/>`;
+    default: return eye(-16,-8,6)+eye(16,-8,6)+`<path d="M-18,16 Q0,${34+amp*4} 18,16" stroke-width="6"/>`;
+  }
+}
+function setup(tl){
+  T=tl; const p=tl.palette, r=document.documentElement.style;
+  r.setProperty('--acc',p.acc); r.setProperty('--hi',p.hi);
+  $('title').innerHTML=tl.titleHtml;
+}
+function sceneAt(t){let s=T.scenes[0];for(const x of T.scenes){if(t>=x.start-0.15)s=x}return s}
+let curSet=null;
+function render(t){
+  const s=sceneAt(t), idx=T.scenes.indexOf(s), ls=t-s.start, prev=T.scenes[idx-1];
+  const set=s.set||(prev&&prev.set)||'board';
+  if(curSet!==set){ $('set').innerHTML=SETS[set](); curSet=set; }
+  // slide transition when the set changes
+  const prevSet=idx>0?(T.scenes.slice(0,idx).reverse().find(x=>x.set)||{}).set:null;
+  const slide=(idx>0 && s.set && s.set!==prevSet)?(1-ease((ls+0.15)/0.4))*1080:0;
+  let lc=0; for(const c of s.chunks){ if(t>=c[0][1]) lc=t-c[0][1] }
+  const z=1+0.03*Math.exp(-Math.max(0,ls)*6)+0.01*Math.exp(-lc*8);
+  $('world').setAttribute('transform',`translate(${slide} 0) translate(540 1000) scale(${z}) translate(-540 -1000)`);
+  ambient(t); $('prog').style.width=(1080*t/T.total)+'px';
+  // stopper / title / tease
+  const isStop=!!s.stopper, ST=$('stop');
+  if(isStop){ST.style.display='block';ST.innerHTML=s.stopper;$('title').style.visibility='hidden';
+    const sh=14*Math.exp(-t*4)*Math.sin(t*55), pk=1+0.22*Math.exp(-t*7)*Math.cos(t*22)+0.02*Math.sin(t*6);
+    ST.style.transform=`translateX(${sh}px) rotate(${-2+2*Math.exp(-t*4)*Math.sin(t*40)}deg) scale(${pk})`;}
+  else {ST.style.display='none';$('title').style.visibility='visible';}
+  $('title').style.transform=`scale(${1+0.05*Math.exp(-t*6)})`;
+  const TZ=$('tease'); if(T.tease&&!isStop&&!s.isCta){TZ.style.display='block';TZ.textContent=T.tease;TZ.style.transform=`scale(${1+0.05*Math.sin(t*6)}) rotate(3deg)`}else TZ.style.display='none';
+  // big number / text
+  const B=$('big'); if(s.big){B.style.display='block'; const bk=spring(ls/0.5);
+    let txt=s.big.text||''; if(s.big.count){const v=Math.round(lerp(s.big.count[0],s.big.count[1],ease(ls/1.3))); txt=(s.big.prefix||'')+v.toLocaleString('en-GB')+(s.big.suffix||'')}
+    B.innerHTML=`<span>${txt}</span>`+(s.big.sub?`<br><div style="display:inline-block;margin-top:22px;font-size:48px;letter-spacing:0;background:var(--ink);color:#fff;padding:8px 26px;border-radius:14px">${s.big.sub}</div>`:'');
+    B.style.top=(s.big.y||((set==='board'||set==='stage')?470:470))+'px'; B.style.fontSize=(s.big.size||128)+'px'; B.style.transform=`scale(${0.6+0.4*bk}) rotate(${-2*Math.sin(t*2)}deg)`;}
+  else B.style.display='none';
+  // label, note, pick
+  const L=$('label'); if(s.label){L.style.display='block';L.textContent=s.label;L.style.transform=`scale(${Math.max(0,spring((ls-0.1)/0.5))}) rotate(-3deg)`}else L.style.display='none';
+  const NT=$('note'); if(s.note){NT.style.display='block';NT.textContent=s.note}else NT.style.display='none';
+  const PT=$('pickTag'); if(s.pick){PT.style.display='block';PT.style.left='600px';PT.style.top='1160px';PT.style.transform=`rotate(-6deg) scale(${Math.max(0,spring((ls-0.3)/0.5))*(1+0.05*Math.sin(t*6))})`}else PT.style.display='none';
+  // jar fill
+  const jf=$('jarFill'); if(jf){const j=s.jar||[0,0], v=lerp(j[0],j[1],ease(ls/(s.end-s.start)))*190; jf.setAttribute('y',1054-v); jf.setAttribute('height',v)}
+  // ---- figure
+  const act=s.action||'stand', P=pose(act,ls,t), i=Math.min(T.env.length-1,Math.floor(t*T.fps)), amp=T.env[i]||0;
+  const tx0=s.x||(set==='board'||set==='stage'?540:400);
+  let fx=tx0; if(act==='walk'){fx=lerp(s.fromX??-150,tx0,ease(ls/1.6))}
+  const sc=(set==='stage'||set==='board')?1.05:1.25, hipH=170, bob=act==='walk'?Math.abs(Math.sin(t*7))*8:3*Math.sin(t*2.4);
+  const hipY=FLOOR-(hipH+3)*sc-P.jump-bob;
+  $('fig').setAttribute('transform',`translate(${fx} ${hipY}) scale(${sc})`);
+  const tor=act==='walk'?3:act==='sad'?4:1.5*Math.sin(t*1.7);
+  const nx=150*Math.sin(tor*Math.PI/180), ny=-150*Math.cos(tor*Math.PI/180);
+  $('torso').setAttribute('d',`M0,0 L${nx},${ny}`);
+  const hx=nx+66*Math.sin((tor+P.head)*Math.PI/180), hy=ny-66*Math.cos((tor+P.head)*Math.PI/180);
+  $('headG').setAttribute('transform',`translate(${hx} ${hy}) rotate(${P.head})`);
+  $('face').innerHTML=face(s.mood||'happy',t,amp);
+  const sx=nx*0.88, sy=ny*0.88;
+  $('armR').setAttribute('d',ik(sx,sy,sx+P.R[0],sy+P.R[1],76,72,1));
+  $('armL').setAttribute('d',ik(sx,sy,sx+P.L[0],sy+P.L[1],76,72,-1));
+  let lgL,lgR;
+  if(P.legs==='walk'){const ph=t*7; lgL=[-20-35*Math.sin(ph),170-12*Math.max(0,Math.cos(ph))]; lgR=[20+35*Math.sin(ph),170-12*Math.max(0,-Math.cos(ph))]}
+  else if(P.jump>5){lgL=[-45,140];lgR=[45,140]} else {lgL=[-36,168];lgR=[36,168]}
+  $('legL').setAttribute('d',ik(0,0,lgL[0],lgL[1],86,86,-1)); $('legR').setAttribute('d',ik(0,0,lgR[0],lgR[1],86,86,1));
+  $('handR').setAttribute('cx',sx+P.R[0]);$('handR').setAttribute('cy',sy+P.R[1]);$('handL').setAttribute('cx',sx+P.L[0]);$('handL').setAttribute('cy',sy+P.L[1]); $('figShadow').setAttribute('cx',fx); $('figShadow').setAttribute('rx',110-P.jump*0.5);
+  if(act==='cosy'){ $('prop').innerHTML=`<path d="M-95,-40 C-60,-70 60,-70 95,-40 L105,150 C40,170 -40,170 -105,150Z" fill="#ff7a8a" stroke="${INK}" stroke-width="7"/><path d="M-80,10 L80,10 M-90,70 L90,70" stroke="#fff" stroke-width="6" opacity=".5"/>`; $('prop').setAttribute('transform',`translate(${sx*0.6} ${sy+30})`);} else {
+  const prop=s.prop||P.prop; if(prop&&PROPS[prop]){ $('prop').innerHTML=PROPS[prop]; $('prop').setAttribute('transform',`translate(${sx+P.R[0]} ${sy+P.R[1]})`)} else $('prop').innerHTML='';}
+  // coins
+  let cs=''; if(s.coins){ const n=s.coins==='rain'?26:12;
+    for(let k=0;k<n;k++){ const r1=hash(k+idx*31), r2=hash(k*7+3), tt=ls-r1*1.4; if(tt<0)continue; let cx,cy,o=1;
+      if(s.coins==='out'){cx=fx+40+tt*(500+300*r2); cy=hipY-60-tt*(300*r1)+tt*tt*500; o=Math.max(0,1-tt/1.4)}
+      else if(s.coins==='in'){cx=940+(r2-0.5)*60; cy=Math.min(1030, 650+tt*tt*900); o=cy>=1030?0:1}
+      else {cx=r2*1080; cy=380+((tt*600+r1*300)%1100)}
+      cs+=`<g transform="translate(${cx} ${cy}) rotate(${tt*300+k*40})" opacity="${o}"><ellipse rx="22" ry="${22*Math.abs(Math.cos(tt*6+k))+4}" fill="#f5c542" stroke="${INK}" stroke-width="5"/></g>`;}}
+  $('coins').innerHTML=cs;
+  // captions
+  let chunk=s.chunks[0]; for(const c of s.chunks){ if(t>=c[0][1]-0.05) chunk=c }
+  const ck2=spring((t-chunk[0][1])/0.35);
+  $('caps').innerHTML=chunk.map(([w,a,b])=>{const on=t>=a&&t<b;return `<span class="${on?'on':''}" style="transform:scale(${on?1.07:1}) translateY(${on?-6:0}px)">${w}</span>`}).join('');
+  $('caps').style.transform=`scale(${0.7+0.3*Math.min(1.1,ck2)})`;
+}
+</script></body></html>

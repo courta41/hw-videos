@@ -1,0 +1,24 @@
+{
+  "id": "h08_box_breathing",
+  "theme": "health",
+  "verdict": "fix",
+  "duration": 12.9,
+  "lufs": -22.7,
+  "peak": -0.6,
+  "sync_pct": 100,
+  "issues": [
+    {
+      "severity": "fix",
+      "check": "length",
+      "detail": "Video is 12.9s (target 15–22s).",
+      "fix": "Trim or add a line."
+    },
+    {
+      "severity": "fix",
+      "check": "loudness",
+      "detail": "Loudness -22.7 LUFS (TikTok sweet spot about -14).",
+      "fix": "Normalise audio to -14 LUFS."
+    }
+  ],
+  "sheet": "h08_box_breathing_sheet.jpg"
+}

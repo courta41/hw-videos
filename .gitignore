@@ -1,0 +1,8 @@
+daily/*/renders/
+daily/*/out/
+daily/*/*.zip
+*.mp4
+!videos/**/*.mp4
+*.wav
+__pycache__/
+studio/voices/

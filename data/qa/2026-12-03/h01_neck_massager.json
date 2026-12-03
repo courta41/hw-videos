@@ -1,0 +1,26 @@
+{
+  "id": "h01_neck_massager",
+  "theme": "health",
+  "verdict": "fix",
+  "duration": 18.0,
+  "lufs": -23.4,
+  "peak": -0.6,
+  "sync_pct": 100,
+  "issues": [
+    {
+      "severity": "fix",
+      "check": "loudness",
+      "detail": "Loudness -23.4 LUFS (TikTok sweet spot about -14).",
+      "fix": "Normalise audio to -14 LUFS."
+    },
+    {
+      "severity": "fix",
+      "check": "covers face",
+      "detail": "#stop covers 43% of the character's face around 0s (3s total).",
+      "fix": "Move #stop up/down or shrink it, or move the character, while it shows.",
+      "t": 0,
+      "scene": 1
+    }
+  ],
+  "sheet": "h01_neck_massager_sheet.jpg"
+}

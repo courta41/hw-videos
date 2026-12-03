@@ -1,0 +1,132 @@
+{"videos":[
+{
+ "id":"h01_neck_massager","palette":0,
+ "title":"Laptop neck? Try this","titleHighlight":["neck"],
+ "tease":"#3 feels amazing 😮‍💨",
+ "scenes":[
+  {"text":"Eight hours at a laptop does *this* to your neck.","stopper":"Your neck after <em>8 hours</em> 😬","icon":"laptop","mood":"surprised","gesture":"up"},
+  {"text":"Tight, stiff, and *aching* by 3pm.","icon":"cross","mood":"worried","gesture":"think"},
+  {"text":"Fix one. Raise your screen to *eye level*.","icon":"stand","label":"FIX 1","mood":"happy","gesture":"point"},
+  {"text":"Fix two. Roll your shoulders back, *ten* times an hour.","icon":"muscle","label":"FIX 2","mood":"happy","gesture":"explain"},
+  {"text":"And fix three? A massage gun helps loosen *tight* muscles after a long desk day.","icon":"massager","label":"FIX 3","pick":true,"note":"Avoid bony areas · not for injuries","mood":"excited","gesture":"point"}
+ ],
+ "caption":"Laptop neck is real 😬 Which fix are you trying? 👇 #neckpain #workfromhome #deskjob #posture #selfcare"
+},
+{
+ "id":"h02_sunrise_alarm","palette":3,
+ "title":"Why dark mornings feel impossible","titleHighlight":["dark mornings"],
+ "tease":"The fix is so simple 🌅",
+ "scenes":[
+  {"text":"Can't get up when it's *still dark*? It's not just you.","stopper":"Dark mornings <em>destroying</em> you?","icon":"moon","mood":"surprised","gesture":"up"},
+  {"text":"Your body clock uses *light* to know it's morning.","icon":"sun","mood":"happy","gesture":"point"},
+  {"text":"In a UK winter, your alarm goes off in *total darkness*.","icon":"zzz","mood":"worried","gesture":"think"},
+  {"text":"So your body still thinks it's the *middle of the night*.","icon":"clock","mood":"worried","gesture":"shrug"},
+  {"text":"The fix? A sunrise alarm wakes you *gradually* with light, not a blaring noise.","icon":"sunrise","label":"THE FIX","pick":true,"mood":"excited","gesture":"point"}
+ ],
+ "caption":"Dark mornings hit different 🌅😴 What time does your alarm go off? 👇 #wintermornings #sleep #morningroutine #uk #wellness"
+},
+{
+ "id":"h03_weighted_blanket","palette":2,
+ "title":"The cosy trick for switching off","titleHighlight":["switching off"],
+ "tease":"Wait for #3 🧸",
+ "scenes":[
+  {"text":"Brain *won't switch off* at night? Try these.","stopper":"Brain <em>won't</em> switch off?","icon":"brain","mood":"surprised","gesture":"up"},
+  {"text":"One. Phone *away* thirty minutes before bed.","icon":"phone","label":"TIP 1","mood":"happy","gesture":"point"},
+  {"text":"Two. A *cooler* bedroom helps you settle.","icon":"bed","label":"TIP 2","mood":"happy","gesture":"explain"},
+  {"text":"And three, the one people *love*...","icon":"star","mood":"surprised","gesture":"shrug"},
+  {"text":"A weighted blanket. That *gentle*, even pressure is something many people find really relaxing.","icon":"blanket","label":"TIP 3","pick":true,"mood":"excited","gesture":"point"}
+ ],
+ "caption":"The cosy switch-off routine 🧸😴 Which one do you do? 👇 #sleeptips #bedtime #selfcare #cosy #wellness"
+},
+{
+ "id":"h04_magnesium","palette":5,
+ "title":"The mineral linked to tiredness","titleHighlight":["tiredness"],
+ "tease":"#3 is the easy one 👀",
+ "scenes":[
+  {"text":"Always tired? Have you heard of *magnesium*?","stopper":"Always <em>tired</em>?","icon":"zzz","mood":"surprised","gesture":"up"},
+  {"text":"Magnesium contributes to a *reduction* of tiredness and fatigue.","icon":"bolt","label":"FACT","mood":"happy","gesture":"point"},
+  {"text":"It also contributes to *normal* muscle function.","icon":"muscle","mood":"happy","gesture":"explain"},
+  {"text":"So where do you *get* it?","icon":"star","mood":"think","gesture":"think"},
+  {"text":"Nuts, seeds, leafy greens and wholegrains. Some people also *top up* with a supplement.","icon":"leaf","label":"FOOD FIRST","pick":true,"note":"Unsure? Speak to your pharmacist or GP","mood":"excited","gesture":"point"}
+ ],
+ "caption":"The mineral nobody talks about 🥬⚡ Did you know this? 👇 #magnesium #tiredness #nutrition #healthtips #wellness"
+},
+{
+ "id":"h05_3am","palette":1,
+ "title":"Why you wake up at 3am","titleHighlight":["3am"],
+ "tease":"#3 surprises people 😳",
+ "scenes":[
+  {"text":"Waking up at *3am* every night? Here's why.","stopper":"Awake at <em>3am</em> again?","icon":"clock","mood":"surprised","gesture":"up"},
+  {"text":"Reason one. A *too-warm* bedroom.","icon":"sun","label":"REASON 1","mood":"worried","gesture":"point"},
+  {"text":"Reason two. *Caffeine* late in the day.","icon":"cup","label":"REASON 2","mood":"worried","gesture":"explain"},
+  {"text":"But reason three is the one people *don't* expect.","icon":"star","mood":"surprised","gesture":"shrug"},
+  {"text":"*Alcohol*. It can make you sleepy, but disturb your sleep later in the night.","icon":"bed","label":"REASON 3","note":"Ongoing sleep problems? Speak to your GP","mood":"think","gesture":"point"}
+ ],
+ "caption":"The 3am wake-up club 😩 Which one is you? 👇 #sleep #insomnia #3am #sleeptips #health"
+},
+{
+ "id":"h06_desk_stretch","palette":4,
+ "title":"The 2-minute desk reset","titleHighlight":["2-minute"],
+ "tease":"Do this right now 👇",
+ "scenes":[
+  {"text":"Been sitting for *hours*? Do this right now.","stopper":"Sitting for <em>hours</em>?","icon":"laptop","mood":"surprised","gesture":"up"},
+  {"text":"One. Shoulder rolls. Ten *backwards*.","icon":"muscle","label":"STEP 1","mood":"happy","gesture":"shrug"},
+  {"text":"Two. Gently tilt your ear to your *shoulder*. Both sides.","icon":"brain","label":"STEP 2","mood":"happy","gesture":"think"},
+  {"text":"Three. Stand up and reach for the *ceiling*.","icon":"walk","label":"STEP 3","mood":"excited","gesture":"up"},
+  {"text":"Two minutes. Your back will *thank* you. Save this for later.","icon":"check","mood":"excited","gesture":"point"}
+ ],
+ "caption":"2-minute desk reset 🙆 Save this and do it every hour! #deskstretch #officelife #workfromhome #posture #stretching"
+},
+{
+ "id":"h07_walk_after_meals","palette":1,
+ "title":"Why you should walk after eating","titleHighlight":["walk"],
+ "tease":"Only takes 10 mins 🚶",
+ "scenes":[
+  {"text":"The *10 minute* habit after meals.","stopper":"Do this <em>after</em> you eat","icon":"apple","mood":"surprised","gesture":"up"},
+  {"text":"After a big meal, most of us *sit* straight down.","icon":"laptop","mood":"worried","gesture":"shrug"},
+  {"text":"But a gentle walk can help your body handle *blood sugar* after eating.","icon":"walk","label":"WHY","mood":"happy","gesture":"point"},
+  {"text":"It doesn't need to be *fast*. Just ten minutes.","icon":"clock","label":"10 MINS","mood":"happy","gesture":"explain"},
+  {"text":"Round the block, round the office, or even round the *house*.","icon":"check","mood":"excited","gesture":"up"}
+ ],
+ "caption":"The 10-minute after-meal walk 🚶‍♀️ Would you try it? 👇 #walking #healthyhabits #bloodsugar #healthtips #wellness"
+},
+{
+ "id":"h08_box_breathing","palette":2,
+ "title":"Box breathing in 30 seconds","titleHighlight":["Box breathing"],
+ "tease":"Try it with me 🫁",
+ "scenes":[
+  {"text":"Stressed *right now*? Try this with me.","stopper":"Stressed <em>right now</em>?","icon":"brain","mood":"surprised","gesture":"up"},
+  {"text":"Breathe *in* for four.","icon":"lungs","label":"IN 4","mood":"happy","gesture":"up"},
+  {"text":"*Hold* for four.","icon":"lungs","label":"HOLD 4","mood":"happy","gesture":"explain"},
+  {"text":"Breathe *out* for four.","icon":"lungs","label":"OUT 4","mood":"happy","gesture":"explain"},
+  {"text":"Hold for four, and *repeat*. Many people find it really calming.","icon":"heart","label":"HOLD 4","mood":"excited","gesture":"point"}
+ ],
+ "caption":"Box breathing: try it with me 🫁 Did it help? 👇 #boxbreathing #stressrelief #breathwork #calm #mentalhealth"
+},
+{
+ "id":"h09_morning_light","palette":3,
+ "title":"The free morning habit","titleHighlight":["free"],
+ "tease":"Costs £0 ☀️",
+ "scenes":[
+  {"text":"The *free* habit that helps you wake up.","stopper":"This costs <em>£0</em> ☀️","icon":"sun","mood":"surprised","gesture":"up"},
+  {"text":"Your body clock runs on *light*.","icon":"clock","mood":"happy","gesture":"point"},
+  {"text":"Morning daylight tells it the day has *started*.","icon":"sun","label":"WHY","mood":"happy","gesture":"explain"},
+  {"text":"Even on a *cloudy* day, outdoor light is much brighter than indoors.","icon":"leaf","mood":"think","gesture":"think"},
+  {"text":"So get outside for ten minutes in the *morning*. Coffee on the doorstep counts.","icon":"walk","label":"THE HABIT","mood":"excited","gesture":"up"}
+ ],
+ "caption":"The free morning habit ☀️ Do you get outside before 10am? 👇 #morningroutine #sleep #bodyclock #healthyhabits #wellness"
+},
+{
+ "id":"h10_water_amount","palette":0,
+ "title":"How much water do you actually need?","titleHighlight":["water"],
+ "tease":"The answer is easy 💧",
+ "scenes":[
+  {"text":"How much water do you *actually* need?","stopper":"How much <em>water</em>? 💧","icon":"water","mood":"surprised","gesture":"up"},
+  {"text":"The NHS says aim for six to *eight* glasses a day.","say":"The N H S says aim for six to eight glasses a day.","icon":"glass","label":"NHS","mood":"happy","gesture":"point"},
+  {"text":"Tea, coffee and milk *count* too.","icon":"tea","mood":"happy","gesture":"explain"},
+  {"text":"But here's the *easiest* check...","icon":"star","mood":"surprised","gesture":"shrug"},
+  {"text":"Look at your pee. *Pale* yellow means you're doing well.","icon":"check","label":"THE CHECK","mood":"excited","gesture":"point"}
+ ],
+ "caption":"How much water do you really need? 💧 How many glasses today? 👇 #hydration #water #healthtips #nhs #wellness"
+}
+]}

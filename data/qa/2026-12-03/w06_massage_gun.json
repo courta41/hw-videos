@@ -1,0 +1,102 @@
+{
+  "id": "w06_massage_gun",
+  "theme": "wealth",
+  "verdict": "fix",
+  "duration": 18.1,
+  "lufs": -23.7,
+  "peak": -0.6,
+  "sync_pct": 100,
+  "issues": [
+    {
+      "severity": "fix",
+      "check": "subtitle vs voice",
+      "detail": "Scene 1: subtitle \"A monthly massage could cost you £540 a year.\" ≠ spoken \"A monthly massage could cost you five hundred and forty pounds a year.\"",
+      "fix": "Make the on-screen text and the spoken 'say' text the same words.",
+      "scene": 1
+    },
+    {
+      "severity": "fix",
+      "check": "subtitle vs voice",
+      "detail": "Scene 2: subtitle \"Around £45 a session, once a month.\" ≠ spoken \"Around forty five pounds a session, once a month.\"",
+      "fix": "Make the on-screen text and the spoken 'say' text the same words.",
+      "scene": 2
+    },
+    {
+      "severity": "fix",
+      "check": "subtitle vs voice",
+      "detail": "Scene 4: subtitle \"Around £50. Once. Use it every day.\" ≠ spoken \"Around fifty pounds. Once. Use it every day.\"",
+      "fix": "Make the on-screen text and the spoken 'say' text the same words.",
+      "scene": 4
+    },
+    {
+      "severity": "fix",
+      "check": "subtitle vs voice",
+      "detail": "Scene 5: subtitle \"That's around £490 back in your pocket in year one.\" ≠ spoken \"That's around four hundred and ninety pounds back in your pocket in year one.\"",
+      "fix": "Make the on-screen text and the spoken 'say' text the same words.",
+      "scene": 5
+    },
+    {
+      "severity": "fix",
+      "check": "loudness",
+      "detail": "Loudness -23.7 LUFS (TikTok sweet spot about -14).",
+      "fix": "Normalise audio to -14 LUFS."
+    },
+    {
+      "severity": "fix",
+      "check": "overlap",
+      "detail": "#tease and #big overlap 27% around 3.8s.",
+      "fix": "Reposition #big or hide it while #tease is on screen.",
+      "t": 3.8,
+      "scene": 2
+    },
+    {
+      "severity": "fix",
+      "check": "text off screen",
+      "detail": "#big runs off-screen / is cut off at 3.8s.",
+      "fix": "Shorten the text or reduce font size.",
+      "t": 3.8,
+      "scene": 2
+    },
+    {
+      "severity": "fix",
+      "check": "text off screen",
+      "detail": "#big runs off-screen / is cut off at 4.1s.",
+      "fix": "Shorten the text or reduce font size.",
+      "t": 4.1,
+      "scene": 2
+    },
+    {
+      "severity": "fix",
+      "check": "text off screen",
+      "detail": "#big runs off-screen / is cut off at 5.13s.",
+      "fix": "Shorten the text or reduce font size.",
+      "t": 5.13,
+      "scene": 2
+    },
+    {
+      "severity": "fix",
+      "check": "text off screen",
+      "detail": "#big runs off-screen / is cut off at 6.6s.",
+      "fix": "Shorten the text or reduce font size.",
+      "t": 6.6,
+      "scene": 3
+    },
+    {
+      "severity": "fix",
+      "check": "text off screen",
+      "detail": "#big runs off-screen / is cut off at 8.93s.",
+      "fix": "Shorten the text or reduce font size.",
+      "t": 8.93,
+      "scene": 4
+    },
+    {
+      "severity": "fix",
+      "check": "character glitch",
+      "detail": "Character jumps 1188px in one frame at 3.57s (8 jumps).",
+      "fix": "Ease the transition (spring/ease) instead of snapping position.",
+      "t": 3.57,
+      "scene": 1
+    }
+  ],
+  "sheet": "w06_massage_gun_sheet.jpg"
+}

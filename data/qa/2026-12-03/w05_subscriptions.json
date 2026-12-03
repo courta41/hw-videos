@@ -1,0 +1,102 @@
+{
+  "id": "w05_subscriptions",
+  "theme": "wealth",
+  "verdict": "fix",
+  "duration": 19.3,
+  "lufs": -23.5,
+  "peak": -0.6,
+  "sync_pct": 100,
+  "issues": [
+    {
+      "severity": "fix",
+      "check": "subtitle vs voice",
+      "detail": "Scene 1: subtitle \"Your subscriptions could cost you £432 a year.\" ≠ spoken \"Your subscriptions could cost you four hundred and thirty two pounds a year.\"",
+      "fix": "Make the on-screen text and the spoken 'say' text the same words.",
+      "scene": 1
+    },
+    {
+      "severity": "fix",
+      "check": "subtitle vs voice",
+      "detail": "Scene 2: subtitle \"Four subscriptions at around £9 each.\" ≠ spoken \"Four subscriptions at around nine pounds each.\"",
+      "fix": "Make the on-screen text and the spoken 'say' text the same words.",
+      "scene": 2
+    },
+    {
+      "severity": "fix",
+      "check": "subtitle vs voice",
+      "detail": "Scene 6: subtitle \"Even one cancelled saves over £100 a year.\" ≠ spoken \"Even one cancelled saves over a hundred pounds a year.\"",
+      "fix": "Make the on-screen text and the spoken 'say' text the same words.",
+      "scene": 6
+    },
+    {
+      "severity": "fix",
+      "check": "loudness",
+      "detail": "Loudness -23.5 LUFS (TikTok sweet spot about -14).",
+      "fix": "Normalise audio to -14 LUFS."
+    },
+    {
+      "severity": "fix",
+      "check": "overlap",
+      "detail": "#tease and #big overlap 36% around 4s.",
+      "fix": "Reposition #big or hide it while #tease is on screen.",
+      "t": 4,
+      "scene": 2
+    },
+    {
+      "severity": "fix",
+      "check": "text off screen",
+      "detail": "#stop runs off-screen / is cut off at 0.63s.",
+      "fix": "Shorten the text or reduce font size.",
+      "t": 0.63,
+      "scene": 1
+    },
+    {
+      "severity": "fix",
+      "check": "text off screen",
+      "detail": "#stop runs off-screen / is cut off at 1s.",
+      "fix": "Shorten the text or reduce font size.",
+      "t": 1,
+      "scene": 1
+    },
+    {
+      "severity": "fix",
+      "check": "text off screen",
+      "detail": "#stop runs off-screen / is cut off at 2s.",
+      "fix": "Shorten the text or reduce font size.",
+      "t": 2,
+      "scene": 1
+    },
+    {
+      "severity": "fix",
+      "check": "text off screen",
+      "detail": "#stop runs off-screen / is cut off at 3s.",
+      "fix": "Shorten the text or reduce font size.",
+      "t": 3,
+      "scene": 1
+    },
+    {
+      "severity": "fix",
+      "check": "text off screen",
+      "detail": "#big runs off-screen / is cut off at 3.97s.",
+      "fix": "Shorten the text or reduce font size.",
+      "t": 3.97,
+      "scene": 2
+    },
+    {
+      "severity": "fix",
+      "check": "character glitch",
+      "detail": "Character jumps 1132px in one frame at 13.5s (23 jumps).",
+      "fix": "Ease the transition (spring/ease) instead of snapping position.",
+      "t": 13.5,
+      "scene": 5
+    },
+    {
+      "severity": "note",
+      "check": "emphasis",
+      "detail": "Scene 3 has no *highlighted* word.",
+      "fix": "Mark one key word with *word*.",
+      "scene": 3
+    }
+  ],
+  "sheet": "w05_subscriptions_sheet.jpg"
+}

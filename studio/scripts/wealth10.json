@@ -1,0 +1,148 @@
+{"videos":[
+{
+ "id":"w01_coffee","style":"stick",
+ "title":"The real cost of your daily coffee","titleHighlight":["daily coffee"],
+ "tease":"Wait for the total 😳",
+ "scenes":[
+  {"text":"Your daily coffee could cost you *£1,300* a year.","say":"Your daily coffee could cost you thirteen hundred pounds a year.","stopper":"Your coffee costs <em>£1,300</em> a year","set":"cafe","action":"buy","mood":"happy"},
+  {"text":"Around *£5* a cup, five days a week.","say":"Around five pounds a cup, five days a week.","set":"stage","action":"count","mood":"think","big":{"text":"£5 × 5 days","sub":"= £25 a week"}},
+  {"text":"Fifty two weeks a year. That's...","action":"think","mood":"think","big":{"text":"× 52 weeks"}},
+  {"text":"*£1,300*. Gone.","say":"Thirteen hundred pounds. Gone.","action":"shock","mood":"shock","coins":"out","big":{"count":[0,1300],"prefix":"£","size":170}},
+  {"text":"The fix? Make it at home in a *flask*.","set":"kitchen","action":"pour","mood":"happy","pick":true,"jar":[0,0.1]},
+  {"text":"And drop the *£5* in a jar instead.","say":"And drop the five pounds in a jar instead.","action":"drop","mood":"happy","coins":"in","jar":[0.1,0.85]},
+  {"text":"One year later? *£1,300* saved.","say":"One year later? Thirteen hundred pounds saved.","set":"stage","action":"celebrate","mood":"money","coins":"rain","big":{"text":"£1,300 SAVED","size":110,"sub":"that's a holiday ✈️"}}
+ ],
+ "cta":"Follow for daily money tips!",
+ "caption":"A £5 coffee every workday = £1,300 a year ☕💸 Would you swap? 👇 #moneytips #savingmoney #budgeting #ukmoney #frugalliving"
+},
+{
+ "id":"w02_lunch","style":"stick",
+ "title":"What buying lunch really costs","titleHighlight":["lunch"],
+ "tease":"The saving is wild 🤯",
+ "scenes":[
+  {"text":"Buying lunch at work could cost you *£1,560* a year.","say":"Buying lunch at work could cost you fifteen hundred and sixty pounds a year.","stopper":"Your lunch costs <em>£1,560</em> a year","set":"street","action":"walk","prop":"bag","mood":"happy"},
+  {"text":"Around *£6* a day, five days a week.","say":"Around six pounds a day, five days a week.","set":"stage","action":"count","mood":"think","big":{"text":"£6 × 5 days","sub":"= £30 a week"}},
+  {"text":"Times fifty two weeks...","action":"think","mood":"think","big":{"text":"× 52 weeks"}},
+  {"text":"*£1,560*. On sandwiches.","say":"Fifteen hundred and sixty pounds. On sandwiches.","action":"shock","mood":"shock","coins":"out","big":{"count":[0,1560],"prefix":"£","size":170}},
+  {"text":"Batch cook on Sunday, and pack it in *meal prep* boxes.","set":"kitchen","action":"hold","prop":"lunchbox","mood":"happy","pick":true},
+  {"text":"Around *£2* a lunch. That's over *£1,000* saved a year.","say":"Around two pounds a lunch. That's over a thousand pounds saved a year.","set":"stage","action":"celebrate","mood":"money","coins":"rain","big":{"text":"£1,040 SAVED","size":110,"sub":"healthier too 🥗"}}
+ ],
+ "cta":"Follow for daily money tips!",
+ "caption":"Meal prep = £1,000+ saved a year 🥗💸 Do you pack lunch? 👇 #mealprep #moneytips #savingmoney #budgeting #ukmoney"
+},
+{
+ "id":"w03_100_envelopes","style":"stick",
+ "title":"The 100 envelope challenge","titleHighlight":["100 envelope"],
+ "tease":"Wait for the total 😳",
+ "scenes":[
+  {"text":"This simple challenge saves *£5,050*.","say":"This simple challenge saves five thousand and fifty pounds.","stopper":"100 envelopes = <em>£5,050</em>","set":"sofa","action":"hold","prop":"envelope","mood":"happy"},
+  {"text":"Number *100* envelopes, one to one hundred.","set":"stage","action":"count","prop":"envelope","mood":"think","big":{"text":"1 → 100"}},
+  {"text":"Each time, pick one at random, and put in *that* many pounds.","action":"drop","prop":"envelope","mood":"happy","big":{"text":"Pick #37 = £37"}},
+  {"text":"Do all one hundred, and you've saved...","action":"think","mood":"think","big":{"text":"1+2+3…+100"}},
+  {"text":"*£5,050*!","say":"Five thousand and fifty pounds!","action":"celebrate","mood":"money","coins":"rain","big":{"count":[0,5050],"prefix":"£","size":170}},
+  {"text":"Go at your *own* pace. A savings challenge book makes it easy to track.","set":"sofa","action":"hold","prop":"envelope","mood":"happy","pick":true}
+ ],
+ "cta":"Follow for daily money tips!",
+ "caption":"The 100 envelope challenge = £5,050 💌💸 Would you try it? 👇 #100envelopechallenge #cashstuffing #savingschallenge #moneytips #ukmoney"
+},
+{
+ "id":"w04_heated_throw","style":"stick",
+ "title":"Heat the person, not the house","titleHighlight":["person"],
+ "tease":"Costs pennies 🔥",
+ "scenes":[
+  {"text":"Cold at home but *scared* of the heating bill?","stopper":"Scared of your <em>heating bill</em>?","set":"sofa","action":"sad","mood":"sad"},
+  {"text":"Heating a *whole* house when you're sat in one spot adds up fast.","set":"stage","action":"shock","mood":"shock","coins":"out","big":{"text":"🏠🔥💸"}},
+  {"text":"Here's the trick. Heat *you*, not the house.","action":"point","mood":"happy","big":{"text":"Heat YOU"}},
+  {"text":"A heated throw uses around a hundred watts. That's roughly *3p* an hour.","say":"A heated throw uses around a hundred watts. That's roughly three p an hour.","action":"count","mood":"think","big":{"text":"≈ 3p an hour","sub":"at ~25p per kWh"}},
+  {"text":"Cosy on the sofa, for *pennies*.","set":"sofa","action":"cosy","mood":"happy","pick":true}
+ ],
+ "cta":"Follow for daily money tips!",
+ "caption":"Heat the person, not the house 🔥🧸 Would you try it? 👇 #heatedthrow #energybills #cosy #moneytips #ukwinter"
+},
+{
+ "id":"w05_subscriptions","style":"stick",
+ "title":"Your subscriptions add up","titleHighlight":["subscriptions"],
+ "tease":"Check yours now 📱",
+ "scenes":[
+  {"text":"Your subscriptions could cost you *£432* a year.","say":"Your subscriptions could cost you four hundred and thirty two pounds a year.","stopper":"Subscriptions = <em>£432</em> a year","set":"sofa","action":"hold","prop":"phone","mood":"happy"},
+  {"text":"Four subscriptions at around *£9* each.","say":"Four subscriptions at around nine pounds each.","set":"stage","action":"count","prop":"phone","mood":"think","big":{"text":"4 × £9","sub":"= £36 a month"}},
+  {"text":"Times twelve months...","action":"think","mood":"think","big":{"count":[0,432],"prefix":"£","size":170}},
+  {"text":"And how many do you *actually* use?","action":"shrug","mood":"think"},
+  {"text":"Check your bank app tonight. *Cancel* one you forgot about.","set":"sofa","action":"point","prop":"phone","mood":"happy"},
+  {"text":"Even one cancelled saves over *£100* a year.","say":"Even one cancelled saves over a hundred pounds a year.","set":"stage","action":"celebrate","mood":"money","coins":"rain","big":{"text":"£108 SAVED","size":130}}
+ ],
+ "cta":"Follow for daily money tips!",
+ "caption":"How many subscriptions do you actually use? 📱💸 Be honest 👇 #subscriptions #moneytips #savingmoney #budgeting #ukmoney"
+},
+{
+ "id":"w06_massage_gun","style":"stick",
+ "title":"Massage gun vs massages: the maths","titleHighlight":["the maths"],
+ "tease":"The maths is wild 🤯",
+ "scenes":[
+  {"text":"A monthly massage could cost you *£540* a year.","say":"A monthly massage could cost you five hundred and forty pounds a year.","stopper":"Massages = <em>£540</em> a year","set":"street","action":"walk","mood":"happy"},
+  {"text":"Around *£45* a session, once a month.","say":"Around forty five pounds a session, once a month.","set":"stage","action":"count","mood":"think","big":{"text":"£45 × 12","sub":"= £540 a year"}},
+  {"text":"Now compare that to a *massage gun*.","action":"think","mood":"think","big":{"text":"VS"}},
+  {"text":"Around *£50*. Once. Use it every day.","say":"Around fifty pounds. Once. Use it every day.","action":"point","mood":"happy","pick":true,"big":{"text":"≈ £50 once"}},
+  {"text":"That's around *£490* back in your pocket in year one.","say":"That's around four hundred and ninety pounds back in your pocket in year one.","action":"celebrate","mood":"money","coins":"rain","big":{"text":"£490 SAVED","size":130}}
+ ],
+ "cta":"Follow for daily money tips!",
+ "caption":"Massage gun vs monthly massages 💆💸 Which would you pick? 👇 #massagegun #moneytips #selfcare #savingmoney #ukmoney"
+},
+{
+ "id":"w07_gym","style":"stick",
+ "title":"Gym vs home workout: the yearly maths","titleHighlight":["yearly maths"],
+ "tease":"Wait for the total 💪",
+ "scenes":[
+  {"text":"Paying for a gym you *never* go to?","stopper":"Paying for a gym you <em>never</em> use?","set":"street","action":"walk","prop":"card","mood":"happy"},
+  {"text":"Around *£30* a month, every month.","say":"Around thirty pounds a month, every month.","set":"stage","action":"count","prop":"card","mood":"think","big":{"text":"£30 × 12"}},
+  {"text":"That's *£360* a year.","say":"That's three hundred and sixty pounds a year.","action":"shock","mood":"shock","coins":"out","big":{"count":[0,360],"prefix":"£","size":170}},
+  {"text":"If you're not using it, try home workouts with *dumbbells* or bands.","set":"sofa","action":"hold","prop":"dumbbell","mood":"happy","pick":true},
+  {"text":"A one-off *£30*, and you could save over *£300* a year.","say":"A one-off thirty pounds, and you could save over three hundred pounds a year.","set":"stage","action":"celebrate","mood":"money","coins":"rain","big":{"text":"£330 SAVED","size":130}}
+ ],
+ "cta":"Follow for daily money tips!",
+ "caption":"Gym vs home workout: the maths 💪💸 Gym or home? 👇 #homeworkout #gym #moneytips #fitness #savingmoney"
+},
+{
+ "id":"w08_bottled_water","style":"stick",
+ "title":"The bottled water habit","titleHighlight":["bottled water"],
+ "tease":"The fix costs £15 💧",
+ "scenes":[
+  {"text":"Buying water every day could cost you *£365* a year.","say":"Buying water every day could cost you three hundred and sixty five pounds a year.","stopper":"Bottled water = <em>£365</em> a year","set":"street","action":"walk","prop":"bottle","mood":"happy"},
+  {"text":"Just *£1* a day...","say":"Just one pound a day...","set":"stage","action":"count","prop":"bottle","mood":"think","big":{"text":"£1 × 365"}},
+  {"text":"Adds up to *£365*.","say":"Adds up to three hundred and sixty five pounds.","action":"shock","mood":"shock","coins":"out","big":{"count":[0,365],"prefix":"£","size":170}},
+  {"text":"The fix? A reusable bottle, filled from the *tap*.","set":"kitchen","action":"hold","prop":"bottle","mood":"happy","pick":true},
+  {"text":"Around *£15* once, and you save around *£350*.","say":"Around fifteen pounds once, and you save around three hundred and fifty pounds.","set":"stage","action":"celebrate","mood":"money","coins":"rain","big":{"text":"£350 SAVED","size":130}}
+ ],
+ "cta":"Follow for daily money tips!",
+ "caption":"Bottled water is costing you £365 a year 💧💸 Tap or bottle? 👇 #moneytips #savingmoney #hydration #budgeting #ukmoney"
+},
+{
+ "id":"w09_1p_challenge","style":"stick",
+ "title":"The 1p savings challenge","titleHighlight":["1p"],
+ "tease":"You won't believe the total 😳",
+ "scenes":[
+  {"text":"Saving *1p* can turn into *£667*.","say":"Saving one penny can turn into six hundred and sixty seven pounds.","stopper":"1p turns into <em>£667</em>","set":"kitchen","action":"drop","mood":"happy","coins":"in","jar":[0,0.05]},
+  {"text":"Day one, save *1p*. Day two, *2p*.","say":"Day one, save one p. Day two, two p.","set":"stage","action":"count","mood":"think","big":{"text":"1p, 2p, 3p…"}},
+  {"text":"Add a penny more every day, for a *whole* year.","action":"think","mood":"think","big":{"text":"Day 365 = £3.65"}},
+  {"text":"By the end of the year, you've saved...","action":"point","mood":"happy","big":{"text":"…"}},
+  {"text":"*£667.95*!","say":"Six hundred and sixty seven pounds and ninety five p!","action":"celebrate","mood":"money","coins":"rain","big":{"text":"£667.95","size":170}},
+  {"text":"Start small. A money box makes it *satisfying*.","set":"kitchen","action":"drop","mood":"happy","coins":"in","pick":true,"jar":[0.3,0.9]}
+ ],
+ "cta":"Follow for daily money tips!",
+ "caption":"The 1p challenge = £667.95 a year 🪙 Would you start today? 👇 #1pchallenge #savingschallenge #moneytips #savingmoney #ukmoney"
+},
+{
+ "id":"w10_takeaway","style":"stick",
+ "title":"Your Friday takeaway habit","titleHighlight":["takeaway"],
+ "tease":"Fakeaway wins 🍛",
+ "scenes":[
+  {"text":"Your weekly takeaway could cost you *£1,040* a year.","say":"Your weekly takeaway could cost you one thousand and forty pounds a year.","stopper":"Takeaways = <em>£1,040</em> a year","set":"sofa","action":"hold","prop":"bag","mood":"happy"},
+  {"text":"Around *£20* every week.","say":"Around twenty pounds every week.","set":"stage","action":"count","prop":"bag","mood":"think","big":{"text":"£20 × 52"}},
+  {"text":"That's *£1,040*.","say":"That's one thousand and forty pounds.","action":"shock","mood":"shock","coins":"out","big":{"count":[0,1040],"prefix":"£","size":170}},
+  {"text":"Swap to a *fakeaway*. Make your favourite at home for around £7.","say":"Swap to a fakeaway. Make your favourite at home for around seven pounds.","set":"kitchen","action":"pour","prop":"lunchbox","mood":"happy"},
+  {"text":"That's around *£676* saved a year.","say":"That's around six hundred and seventy six pounds saved a year.","set":"stage","action":"celebrate","mood":"money","coins":"rain","big":{"text":"£676 SAVED","size":130}}
+ ],
+ "cta":"Follow for daily money tips!",
+ "caption":"Takeaway vs fakeaway 🍛💸 What's your go-to order? 👇 #fakeaway #moneytips #savingmoney #budgeting #ukmoney"
+}
+]}

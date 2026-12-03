@@ -1,0 +1,24 @@
+{
+  "id": "h06_desk_stretch",
+  "theme": "health",
+  "verdict": "fix",
+  "duration": 15.9,
+  "lufs": -23.2,
+  "peak": -0.6,
+  "sync_pct": 100,
+  "issues": [
+    {
+      "severity": "fix",
+      "check": "caption",
+      "detail": "Caption has no question to drive comments.",
+      "fix": "Add a short question + 👇."
+    },
+    {
+      "severity": "fix",
+      "check": "loudness",
+      "detail": "Loudness -23.2 LUFS (TikTok sweet spot about -14).",
+      "fix": "Normalise audio to -14 LUFS."
+    }
+  ],
+  "sheet": "h06_desk_stretch_sheet.jpg"
+}

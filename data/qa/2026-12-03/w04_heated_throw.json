@@ -1,0 +1,81 @@
+{
+  "id": "w04_heated_throw",
+  "theme": "wealth",
+  "verdict": "fix",
+  "duration": 17.3,
+  "lufs": -23.6,
+  "peak": -0.6,
+  "sync_pct": 100,
+  "issues": [
+    {
+      "severity": "fix",
+      "check": "subtitle vs voice",
+      "detail": "Scene 4: subtitle \"A heated throw uses around a hundred watts. That's roughly 3p an hour.\" ≠ spoken \"A heated throw uses around a hundred watts. That's roughly three p an hour.\"",
+      "fix": "Make the on-screen text and the spoken 'say' text the same words.",
+      "scene": 4
+    },
+    {
+      "severity": "fix",
+      "check": "loudness",
+      "detail": "Loudness -23.6 LUFS (TikTok sweet spot about -14).",
+      "fix": "Normalise audio to -14 LUFS."
+    },
+    {
+      "severity": "fix",
+      "check": "overlap",
+      "detail": "#tease and #big overlap 28% around 8.37s.",
+      "fix": "Reposition #big or hide it while #tease is on screen.",
+      "t": 8.37,
+      "scene": 4
+    },
+    {
+      "severity": "fix",
+      "check": "text off screen",
+      "detail": "#big runs off-screen / is cut off at 2.7s.",
+      "fix": "Shorten the text or reduce font size.",
+      "t": 2.7,
+      "scene": 2
+    },
+    {
+      "severity": "fix",
+      "check": "text off screen",
+      "detail": "#big runs off-screen / is cut off at 6.07s.",
+      "fix": "Shorten the text or reduce font size.",
+      "t": 6.07,
+      "scene": 3
+    },
+    {
+      "severity": "fix",
+      "check": "text off screen",
+      "detail": "#big runs off-screen / is cut off at 8.37s.",
+      "fix": "Shorten the text or reduce font size.",
+      "t": 8.37,
+      "scene": 4
+    },
+    {
+      "severity": "fix",
+      "check": "text off screen",
+      "detail": "#big runs off-screen / is cut off at 9s.",
+      "fix": "Shorten the text or reduce font size.",
+      "t": 9,
+      "scene": 4
+    },
+    {
+      "severity": "fix",
+      "check": "text off screen",
+      "detail": "#big runs off-screen / is cut off at 10s.",
+      "fix": "Shorten the text or reduce font size.",
+      "t": 10,
+      "scene": 4
+    },
+    {
+      "severity": "fix",
+      "check": "character glitch",
+      "detail": "Character jumps 1078px in one frame at 2.47s (17 jumps).",
+      "fix": "Ease the transition (spring/ease) instead of snapping position.",
+      "t": 2.47,
+      "scene": 1
+    }
+  ],
+  "sheet": "w04_heated_throw_sheet.jpg"
+}

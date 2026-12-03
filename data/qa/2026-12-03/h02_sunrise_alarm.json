@@ -1,0 +1,26 @@
+{
+  "id": "h02_sunrise_alarm",
+  "theme": "health",
+  "verdict": "fix",
+  "duration": 18.8,
+  "lufs": -23.5,
+  "peak": -0.6,
+  "sync_pct": 100,
+  "issues": [
+    {
+      "severity": "fix",
+      "check": "loudness",
+      "detail": "Loudness -23.5 LUFS (TikTok sweet spot about -14).",
+      "fix": "Normalise audio to -14 LUFS."
+    },
+    {
+      "severity": "fix",
+      "check": "covers face",
+      "detail": "#stop covers 70% of the character's face around 0s (3s total).",
+      "fix": "Move #stop up/down or shrink it, or move the character, while it shows.",
+      "t": 0,
+      "scene": 1
+    }
+  ],
+  "sheet": "h02_sunrise_alarm_sheet.jpg"
+}

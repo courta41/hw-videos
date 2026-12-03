@@ -1,0 +1,18 @@
+{
+  "id": "h09_morning_light",
+  "theme": "health",
+  "verdict": "fix",
+  "duration": 17.1,
+  "lufs": -23.3,
+  "peak": -0.6,
+  "sync_pct": 100,
+  "issues": [
+    {
+      "severity": "fix",
+      "check": "loudness",
+      "detail": "Loudness -23.3 LUFS (TikTok sweet spot about -14).",
+      "fix": "Normalise audio to -14 LUFS."
+    }
+  ],
+  "sheet": "h09_morning_light_sheet.jpg"
+}

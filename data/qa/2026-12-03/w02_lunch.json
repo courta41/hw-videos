@@ -1,0 +1,109 @@
+{
+  "id": "w02_lunch",
+  "theme": "wealth",
+  "verdict": "fix",
+  "duration": 21.1,
+  "lufs": -23.5,
+  "peak": -0.6,
+  "sync_pct": 100,
+  "issues": [
+    {
+      "severity": "fix",
+      "check": "subtitle vs voice",
+      "detail": "Scene 1: subtitle \"Buying lunch at work could cost you £1,560 a year.\" ≠ spoken \"Buying lunch at work could cost you fifteen hundred and sixty pounds a year.\"",
+      "fix": "Make the on-screen text and the spoken 'say' text the same words.",
+      "scene": 1
+    },
+    {
+      "severity": "fix",
+      "check": "subtitle vs voice",
+      "detail": "Scene 2: subtitle \"Around £6 a day, five days a week.\" ≠ spoken \"Around six pounds a day, five days a week.\"",
+      "fix": "Make the on-screen text and the spoken 'say' text the same words.",
+      "scene": 2
+    },
+    {
+      "severity": "fix",
+      "check": "subtitle vs voice",
+      "detail": "Scene 4: subtitle \"£1,560. On sandwiches.\" ≠ spoken \"Fifteen hundred and sixty pounds. On sandwiches.\"",
+      "fix": "Make the on-screen text and the spoken 'say' text the same words.",
+      "scene": 4
+    },
+    {
+      "severity": "fix",
+      "check": "subtitle vs voice",
+      "detail": "Scene 6: subtitle \"Around £2 a lunch. That's over £1,000 saved a year.\" ≠ spoken \"Around two pounds a lunch. That's over a thousand pounds saved a year.\"",
+      "fix": "Make the on-screen text and the spoken 'say' text the same words.",
+      "scene": 6
+    },
+    {
+      "severity": "fix",
+      "check": "loudness",
+      "detail": "Loudness -23.5 LUFS (TikTok sweet spot about -14).",
+      "fix": "Normalise audio to -14 LUFS."
+    },
+    {
+      "severity": "fix",
+      "check": "overlap",
+      "detail": "#tease and #big overlap 25% around 18s.",
+      "fix": "Reposition #big or hide it while #tease is on screen.",
+      "t": 18,
+      "scene": 6
+    },
+    {
+      "severity": "fix",
+      "check": "text off screen",
+      "detail": "#big runs off-screen / is cut off at 4.03s.",
+      "fix": "Shorten the text or reduce font size.",
+      "t": 4.03,
+      "scene": 2
+    },
+    {
+      "severity": "fix",
+      "check": "text off screen",
+      "detail": "#big runs off-screen / is cut off at 5.13s.",
+      "fix": "Shorten the text or reduce font size.",
+      "t": 5.13,
+      "scene": 2
+    },
+    {
+      "severity": "fix",
+      "check": "text off screen",
+      "detail": "#big runs off-screen / is cut off at 6.63s.",
+      "fix": "Shorten the text or reduce font size.",
+      "t": 6.63,
+      "scene": 3
+    },
+    {
+      "severity": "fix",
+      "check": "text off screen",
+      "detail": "#big runs off-screen / is cut off at 8.4s.",
+      "fix": "Shorten the text or reduce font size.",
+      "t": 8.4,
+      "scene": 4
+    },
+    {
+      "severity": "fix",
+      "check": "text off screen",
+      "detail": "#big runs off-screen / is cut off at 14.83s.",
+      "fix": "Shorten the text or reduce font size.",
+      "t": 14.83,
+      "scene": 6
+    },
+    {
+      "severity": "fix",
+      "check": "character glitch",
+      "detail": "Character jumps 1043px in one frame at 14.6s (23 jumps).",
+      "fix": "Ease the transition (spring/ease) instead of snapping position.",
+      "t": 14.6,
+      "scene": 5
+    },
+    {
+      "severity": "note",
+      "check": "emphasis",
+      "detail": "Scene 3 has no *highlighted* word.",
+      "fix": "Mark one key word with *word*.",
+      "scene": 3
+    }
+  ],
+  "sheet": "w02_lunch_sheet.jpg"
+}

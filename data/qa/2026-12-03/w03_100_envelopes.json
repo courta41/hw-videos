@@ -1,0 +1,87 @@
+{
+  "id": "w03_100_envelopes",
+  "theme": "wealth",
+  "verdict": "fix",
+  "duration": 20.9,
+  "lufs": -23.7,
+  "peak": -0.6,
+  "sync_pct": 100,
+  "issues": [
+    {
+      "severity": "fix",
+      "check": "subtitle vs voice",
+      "detail": "Scene 1: subtitle \"This simple challenge saves £5,050.\" ≠ spoken \"This simple challenge saves five thousand and fifty pounds.\"",
+      "fix": "Make the on-screen text and the spoken 'say' text the same words.",
+      "scene": 1
+    },
+    {
+      "severity": "fix",
+      "check": "subtitle vs voice",
+      "detail": "Scene 5: subtitle \"£5,050!\" ≠ spoken \"Five thousand and fifty pounds!\"",
+      "fix": "Make the on-screen text and the spoken 'say' text the same words.",
+      "scene": 5
+    },
+    {
+      "severity": "fix",
+      "check": "loudness",
+      "detail": "Loudness -23.7 LUFS (TikTok sweet spot about -14).",
+      "fix": "Normalise audio to -14 LUFS."
+    },
+    {
+      "severity": "fix",
+      "check": "overlap",
+      "detail": "#tease and #big overlap 26% around 10.07s.",
+      "fix": "Reposition #big or hide it while #tease is on screen.",
+      "t": 10.07,
+      "scene": 4
+    },
+    {
+      "severity": "fix",
+      "check": "text off screen",
+      "detail": "#big runs off-screen / is cut off at 3.67s.",
+      "fix": "Shorten the text or reduce font size.",
+      "t": 3.67,
+      "scene": 2
+    },
+    {
+      "severity": "fix",
+      "check": "text off screen",
+      "detail": "#big runs off-screen / is cut off at 6.73s.",
+      "fix": "Shorten the text or reduce font size.",
+      "t": 6.73,
+      "scene": 3
+    },
+    {
+      "severity": "fix",
+      "check": "text off screen",
+      "detail": "#big runs off-screen / is cut off at 10.07s.",
+      "fix": "Shorten the text or reduce font size.",
+      "t": 10.07,
+      "scene": 4
+    },
+    {
+      "severity": "fix",
+      "check": "text off screen",
+      "detail": "#big runs off-screen / is cut off at 12.33s.",
+      "fix": "Shorten the text or reduce font size.",
+      "t": 12.33,
+      "scene": 5
+    },
+    {
+      "severity": "fix",
+      "check": "character glitch",
+      "detail": "Character jumps 997px in one frame at 3.47s (15 jumps).",
+      "fix": "Ease the transition (spring/ease) instead of snapping position.",
+      "t": 3.47,
+      "scene": 1
+    },
+    {
+      "severity": "note",
+      "check": "emphasis",
+      "detail": "Scene 4 has no *highlighted* word.",
+      "fix": "Mark one key word with *word*.",
+      "scene": 4
+    }
+  ],
+  "sheet": "w03_100_envelopes_sheet.jpg"
+}

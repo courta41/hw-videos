@@ -1,0 +1,18 @@
+{
+  "id": "h05_3am",
+  "theme": "health",
+  "verdict": "fix",
+  "duration": 16.8,
+  "lufs": -23.1,
+  "peak": -0.6,
+  "sync_pct": 100,
+  "issues": [
+    {
+      "severity": "fix",
+      "check": "loudness",
+      "detail": "Loudness -23.1 LUFS (TikTok sweet spot about -14).",
+      "fix": "Normalise audio to -14 LUFS."
+    }
+  ],
+  "sheet": "h05_3am_sheet.jpg"
+}

@@ -1,0 +1,87 @@
+{
+  "id": "w07_gym",
+  "theme": "wealth",
+  "verdict": "fix",
+  "duration": 17.4,
+  "lufs": -23.5,
+  "peak": -0.6,
+  "sync_pct": 100,
+  "issues": [
+    {
+      "severity": "fix",
+      "check": "subtitle vs voice",
+      "detail": "Scene 2: subtitle \"Around £30 a month, every month.\" ≠ spoken \"Around thirty pounds a month, every month.\"",
+      "fix": "Make the on-screen text and the spoken 'say' text the same words.",
+      "scene": 2
+    },
+    {
+      "severity": "fix",
+      "check": "subtitle vs voice",
+      "detail": "Scene 3: subtitle \"That's £360 a year.\" ≠ spoken \"That's three hundred and sixty pounds a year.\"",
+      "fix": "Make the on-screen text and the spoken 'say' text the same words.",
+      "scene": 3
+    },
+    {
+      "severity": "fix",
+      "check": "subtitle vs voice",
+      "detail": "Scene 5: subtitle \"A one-off £30, and you could save over £300 a year.\" ≠ spoken \"A one-off thirty pounds, and you could save over three hundred pounds a year.\"",
+      "fix": "Make the on-screen text and the spoken 'say' text the same words.",
+      "scene": 5
+    },
+    {
+      "severity": "fix",
+      "check": "loudness",
+      "detail": "Loudness -23.5 LUFS (TikTok sweet spot about -14).",
+      "fix": "Normalise audio to -14 LUFS."
+    },
+    {
+      "severity": "fix",
+      "check": "overlap",
+      "detail": "#tease and #big overlap 27% around 2.43s.",
+      "fix": "Reposition #big or hide it while #tease is on screen.",
+      "t": 2.43,
+      "scene": 2
+    },
+    {
+      "severity": "fix",
+      "check": "text off screen",
+      "detail": "#big runs off-screen / is cut off at 2.43s.",
+      "fix": "Shorten the text or reduce font size.",
+      "t": 2.43,
+      "scene": 2
+    },
+    {
+      "severity": "fix",
+      "check": "text off screen",
+      "detail": "#big runs off-screen / is cut off at 4.93s.",
+      "fix": "Shorten the text or reduce font size.",
+      "t": 4.93,
+      "scene": 3
+    },
+    {
+      "severity": "fix",
+      "check": "text off screen",
+      "detail": "#big runs off-screen / is cut off at 5s.",
+      "fix": "Shorten the text or reduce font size.",
+      "t": 5,
+      "scene": 3
+    },
+    {
+      "severity": "fix",
+      "check": "text off screen",
+      "detail": "#big runs off-screen / is cut off at 11.03s.",
+      "fix": "Shorten the text or reduce font size.",
+      "t": 11.03,
+      "scene": 5
+    },
+    {
+      "severity": "fix",
+      "check": "character glitch",
+      "detail": "Character jumps 1197px in one frame at 2.2s (24 jumps).",
+      "fix": "Ease the transition (spring/ease) instead of snapping position.",
+      "t": 2.2,
+      "scene": 1
+    }
+  ],
+  "sheet": "w07_gym_sheet.jpg"
+}

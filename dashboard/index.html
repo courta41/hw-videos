@@ -1,0 +1,205 @@
+<meta charset="utf-8">
+<title>H&W Mission Control</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: an operations board for an owner checking in each morning
+   IDEA a transit control room: skills are stations on one loop line, videos are trains moving round it, chief of staff is the signal box
+   PICTURE the live loop map, stations lit by state, video tokens queued at their station, particles flowing on running legs
+   COLOUR white / ink, cobalt #1240e0 for the system, peach #ff8a4c health, green #17924f wealth, red #e5243b for problems
+   TYPE Space Grotesk 600 + Inter
+   LAYOUT laptop: map 2/3 + goal and alerts column; below, problems, videos by stage, log. phone: title, map, goal, alerts, rest */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a0d18);--ink:light-dark(#0b1020,#e9edf8);--mute:light-dark(#5b6478,#9aa3bb);--line:light-dark(#dfe4f0,#232a40);--zone:light-dark(#eef2ff,#121933);--cobalt:light-dark(#1240e0,#5b82ff);--health:#ff8a4c;--wealth:light-dark(#17924f,#2fc274);--red:#e5243b;--amber:light-dark(#b86e00,#ffb020);--wait:light-dark(#b7bfd2,#3a4260)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,.num{font-family:"Space Grotesk",Inter,sans-serif;letter-spacing:-.02em;margin:0}
+.band{padding-block:20px;padding-left:max(4vw,16px,env(safe-area-inset-left,0px));padding-right:max(4vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1300px;margin:0 auto}
+.strip{background:var(--cobalt);color:#fff;padding-block:14px}
+.strip .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:baseline;justify-content:space-between}
+.strip h1{font-size:clamp(24px,3.2vw,34px);font-weight:700}
+.strip .meta{font-size:14px;opacity:.9;display:flex;gap:18px;flex-wrap:wrap}
+.top{display:grid;gap:18px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:900px){.top{grid-template-columns:minmax(0,2fr) minmax(0,1fr)}}
+.panel{border:1px solid var(--line);border-radius:10px;padding:16px;background:var(--bg)}
+.panel h2{font-size:18px;font-weight:600;margin-bottom:10px;display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+.panel h2 small{font:500 13px Inter,sans-serif;color:var(--mute)}
+.fig{position:relative;min-height:440px;background:var(--zone);border-radius:10px;overflow:hidden}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+svg text{paint-order:stroke;stroke:var(--zone);stroke-width:4px;font-family:Inter,sans-serif}
+.side{display:grid;gap:18px;align-content:start}
+.goal{display:grid;grid-template-columns:132px minmax(0,1fr);gap:16px;align-items:center}
+.goal .num{font-size:44px;font-weight:700;line-height:1}
+.goal p{margin:4px 0 0;color:var(--mute);font-size:14px}
+.list{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.list li{display:grid;grid-template-columns:10px minmax(0,1fr);gap:10px;font-size:14px;line-height:1.4}
+.list li i{width:10px;height:10px;border-radius:50%;margin-top:5px}
+.list small{color:var(--mute);display:block;font-size:13px}
+.sev-block i,.sev-action i{background:var(--red)}.sev-fix i,.sev-warn i{background:var(--amber)}.sev-note i,.sev-info i{background:var(--cobalt)}.sev-resolved i{background:var(--wealth)}
+.sev-resolved{opacity:.6}
+.grid2{display:grid;gap:18px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:900px){.grid2{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.lanes{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+.lane{background:var(--zone);border-radius:8px;padding:10px}
+.lane h3{margin:0 0 8px;font:600 13px Inter,sans-serif;display:flex;justify-content:space-between}
+.card{background:var(--bg);border:1px solid var(--line);border-left:4px solid var(--health);border-radius:6px;padding:6px 8px;margin-bottom:6px;font-size:13px;line-height:1.35}
+.card.w{border-left-color:var(--wealth)}
+.card b{display:block;font-weight:600;overflow-wrap:anywhere}
+.card span{color:var(--mute)}
+.tag{display:inline-block;font:600 11px Inter,sans-serif;padding:1px 6px;border-radius:9px;margin-top:3px;color:#fff;background:var(--wealth)}
+.tag.fix{background:var(--amber)}.tag.block{background:var(--red)}
+.log{max-height:300px;overflow:auto;font-size:13px}
+.log div{display:grid;grid-template-columns:max-content 90px minmax(0,1fr);gap:10px;padding:5px 0;border-bottom:1px solid var(--line)}
+.log time,.log em{color:var(--mute);font-style:normal;white-space:nowrap}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;color:var(--mute);margin-top:8px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:-1px}
+@media(max-width:600px){.fig{min-height:520px}.goal{grid-template-columns:100px minmax(0,1fr)}.log div{grid-template-columns:max-content minmax(0,1fr)}.log em{display:none}}
+@media(prefers-reduced-motion:reduce){.pulse{animation:none!important}}
+@keyframes pulse{0%{r:30}70%{r:44;opacity:0}100%{r:44;opacity:0}}
+.pulse{animation:pulse 1.6s ease-out infinite}
+</style>
+
+<header class="band strip"><div class="wrap">
+  <h1>H&W Mission Control</h1>
+  <div class="meta"><span id="day">Day –</span><span id="upd">Updated –</span><span id="run"></span></div>
+</div></header>
+
+<main>
+<section class="band"><div class="wrap top">
+  <div class="panel">
+    <h2>Pipeline <small id="flowNote">Skills as stations · videos as tokens</small></h2>
+    <div class="fig" id="map"><svg id="svg" role="img" aria-label="Pipeline map of the eight skills"></svg></div>
+    <div class="legend"><span><i style="background:var(--cobalt)"></i>Running</span><span><i style="background:var(--wealth)"></i>Done</span><span><i style="background:var(--red)"></i>Error</span><span><i style="background:var(--wait)"></i>Waiting</span><span><i style="background:var(--health)"></i>Health video</span><span><i style="background:var(--wealth)"></i>Wealth video</span></div>
+  </div>
+  <div class="side">
+    <div class="panel">
+      <h2>Goal: 500 followers in 7 days</h2>
+      <div class="goal"><svg id="ring" viewBox="0 0 132 132" width="132" height="132" aria-label="Followers progress"></svg>
+        <div><div class="num" id="fol">–</div><p id="folSub">No analytics yet</p><p id="proj"></p></div></div>
+    </div>
+    <div class="panel"><h2>Needs you <small id="nCount"></small></h2><ul class="list" id="notes"></ul></div>
+  </div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap grid2">
+  <div class="panel"><h2>Problems found <small id="pCount"></small></h2><ul class="list" id="probs"></ul></div>
+  <div class="panel"><h2>Activity <small>latest first</small></h2><div class="log" id="log"></div></div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <div class="panel"><h2>Today's videos by stage <small id="vCount"></small></h2><div class="lanes" id="lanes"></div></div>
+</div></section>
+</main>
+
+<script>
+{
+const STAGES=[["analytics","7 Analytics","Reads yesterday's stats"],["research","1 Research","Trends + products → briefs"],["create","2 Create","Script + render"],["review","3 Review","QA + visual check"],["edit","4 Edit","Fix + re-render"],["package","5 Package","Drive folder + zip"],["publish","6 Publish","Chromebook → TikTok"],["collect","7 Collect","Chromebook → stats"]];
+const VSTAGE={brief:"research",rendered:"create",reviewed:"review",edited:"edit",passed:"package",packaged:"package",scheduled:"publish",posted:"publish",dropped:"edit"};
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const css=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const fmt=t=>{if(!t)return"–";const d=new Date(t);return d.toLocaleString("en-GB",{day:"numeric",month:"short",hour:"2-digit",minute:"2-digit",timeZone:"Europe/London"})};
+let S=null,pts=[],raf=0,path=null;
+const svg=document.getElementById("svg"),box=document.getElementById("map");
+
+function stateCol(st){return st==="running"?"var(--cobalt)":st==="done"?"var(--wealth)":st==="error"?"var(--red)":"var(--wait)"}
+
+function draw(){
+  if(!S)return;
+  const W=box.clientWidth,H=box.clientHeight,narrow=W<560;
+  const m=narrow?{x:70,y:60}:{x:90,y:62};
+  const x0=m.x,x1=W-m.x,y0=m.y,y1=H-m.y,r=Math.min(60,(y1-y0)/3);
+  const d=`M${x0+r},${y0} H${x1-r} Q${x1},${y0} ${x1},${y0+r} V${y1-r} Q${x1},${y1} ${x1-r},${y1} H${x0+r} Q${x0},${y1} ${x0},${y1-r} V${y0+r} Q${x0},${y0} ${x0+r},${y0} Z`;
+  // stations: 4 across the top (analytics→edit), 4 back along the bottom
+  const top=[0,1,2,3].map(i=>[x0+(x1-x0)*(i+.5)/4,y0]),bot=[3,2,1,0].map(i=>[x0+(x1-x0)*(i+.5)/4,y1]);
+  const pos=[...top,...bot];
+  const cx=W/2,cy=H/2;
+  const counts={};(S.videos||[]).forEach(v=>{const k=VSTAGE[v.stage]||"create";(counts[k]=counts[k]||[]).push(v)});
+  const openP=(S.problems||[]).filter(p=>p.status!=="resolved");
+  let h=`<defs><marker id="ar" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--wait)"/></marker></defs>`;
+  h+=`<path id="loop" d="${d}" fill="none" stroke="var(--line)" stroke-width="14" stroke-linecap="round"/>`;
+  h+=`<path d="${d}" fill="none" stroke="var(--wait)" stroke-width="2" stroke-dasharray="2 10"/>`;
+  // signal box (chief of staff) with spokes
+  pos.forEach(p=>{h+=`<line x1="${cx}" y1="${cy}" x2="${p[0]}" y2="${p[1]}" stroke="var(--line)" stroke-width="1.5" stroke-dasharray="4 5"/>`});
+  const cos=S.stages&&S.run&&S.run.finished?"done":"running";
+  h+=`<rect x="${cx-(narrow?78:104)}" y="${cy-38}" width="${narrow?156:208}" height="76" rx="12" fill="var(--bg)" stroke="var(--cobalt)" stroke-width="2"/>`;
+  h+=`<text x="${cx}" y="${cy-8}" text-anchor="middle" font-size="15" font-weight="600" fill="var(--ink)" style="stroke:var(--bg)">8 Chief of staff</text>`;
+  h+=`<text x="${cx}" y="${cy+14}" text-anchor="middle" font-size="13" fill="${openP.length?"var(--red)":"var(--wealth)"}" style="stroke:var(--bg)">${openP.length} open problem${openP.length==1?"":"s"}</text>`;
+  STAGES.forEach(([k,label,sub],i)=>{
+    const [x,y]=pos[i],st=(S.stages[k]||{}).state||"waiting",c=stateCol(st),isTop=i<4;
+    if(st==="running")h+=`<circle class="pulse" cx="${x}" cy="${y}" r="30" fill="none" stroke="var(--cobalt)" stroke-width="3"/>`;
+    h+=`<circle cx="${x}" cy="${y}" r="24" fill="var(--bg)" stroke="${c}" stroke-width="5"/>`;
+    const hasP=openP.some(p=>p.skill===k||(k==="edit"&&p.skill==="review"&&false));
+    h+=`<text x="${x}" y="${y+5}" text-anchor="middle" font-size="14" font-weight="700" fill="${c}" style="stroke:var(--bg)">${st==="done"?"✓":st==="error"?"!":st==="running"?"●":"–"}</text>`;
+    const ly=isTop?y-36:y+44;
+    h+=`<text x="${x}" y="${ly}" text-anchor="middle" font-size="${narrow?12:14}" font-weight="600" fill="var(--ink)">${esc(narrow?label.replace(/^\d /,""):label)}</text>`;
+    if((x1-x0)/4>=200)h+=`<text x="${x}" y="${ly+(isTop?-17:17)}" text-anchor="middle" font-size="12" fill="var(--mute)">${esc(sub)}</text>`;
+    const vs=counts[k]||[];
+    if(vs.length){ // queued video tokens beside the station
+      const per=narrow?5:10;vs.forEach((v,j)=>{const col=j%per,row=Math.floor(j/per);const tx=x-((Math.min(vs.length,per)-1)*9)/2+col*9,ty=(isTop?y+40:y-40)+(isTop?row*9:-row*9);
+        h+=`<circle cx="${tx}" cy="${ty}" r="3.6" fill="${v.theme==="wealth"?"var(--wealth)":"var(--health)"}" stroke="${v.verdict==="block"?"var(--red)":v.verdict==="fix"?"var(--amber)":"none"}" stroke-width="1.6"><title>${esc(v.id)}</title></circle>`});
+    }
+  });
+  h+=`<g id="parts"></g>`;
+  svg.setAttribute("viewBox",`0 0 ${W} ${H}`);svg.innerHTML=h;
+  path=svg.querySelector("#loop");
+  // particles: one per video, flowing round the loop, faster through running stations
+  const L=path.getTotalLength();
+  pts=(S.videos||[]).map((v,i)=>({o:(i/(S.videos.length||1))*L,c:v.theme==="wealth"?css("--wealth"):css("--health")}));
+  if(!pts.length)pts=Array.from({length:8},(_,i)=>({o:i*L/8,c:css("--wait")}));
+  cancelAnimationFrame(raf);
+  if(!matchMedia("(prefers-reduced-motion: reduce)").matches)tick(L);
+}
+function tick(L){
+  const g=svg.querySelector("#parts");if(!g)return;let t0=performance.now();
+  const step=t=>{const dt=(t-t0)/1000;g.innerHTML=pts.map(p=>{const q=path.getPointAtLength((p.o+dt*40)%L);return`<circle cx="${q.x.toFixed(1)}" cy="${q.y.toFixed(1)}" r="4" fill="${p.c}" opacity=".85"/>`}).join("");raf=requestAnimationFrame(step)};
+  raf=requestAnimationFrame(step);
+}
+function ring(){
+  const f=S.followers||{},n=f.current,tgt=(S.target||{}).followers||500,pct=n?Math.min(1,n/tgt):0;
+  const start=new Date((S.target||{}).start||Date.now()),day=Math.max(1,Math.floor((Date.now()-start)/864e5)+1),days=(S.target||{}).days||7;
+  const C=2*Math.PI*54,dayPct=Math.min(1,day/days);
+  document.getElementById("ring").innerHTML=`<circle cx="66" cy="66" r="54" fill="none" stroke="var(--line)" stroke-width="12"/>
+   <circle cx="66" cy="66" r="54" fill="none" stroke="var(--cobalt)" stroke-width="12" stroke-linecap="round" stroke-dasharray="${C*pct} ${C}" transform="rotate(-90 66 66)"/>
+   <circle cx="66" cy="66" r="40" fill="none" stroke="var(--wait)" stroke-width="4" stroke-dasharray="${2*Math.PI*40*dayPct} 999" transform="rotate(-90 66 66)"/>
+   <text x="66" y="62" text-anchor="middle" font-size="22" font-weight="700" fill="var(--ink)" style="stroke:none;font-family:'Space Grotesk'">${n==null?"–":Math.round(pct*100)+"%"}</text>
+   <text x="66" y="82" text-anchor="middle" font-size="12" fill="var(--mute)" style="stroke:none">day ${Math.min(day,days)}/${days}</text>`;
+  document.getElementById("fol").textContent=n==null?"0 / "+tgt:n+" / "+tgt;
+  const h=f.history||[];
+  document.getElementById("folSub").textContent=n==null?"No analytics yet: skill 7 collects them once posts are live.":`Outer ring: followers. Inner ring: days used.`;
+  let proj="";if(h.length>=2){const a=h[h.length-1],b=h[h.length-2];const gain=a.n-b.n;const left=Math.max(0,days-day);const p=a.n+gain*left;proj=`Projection at current pace: ${p} by day ${days} ${p>=tgt?"(on track)":"(behind: needs "+Math.ceil((tgt-a.n)/Math.max(1,left))+"/day)"}`}
+  else proj="Projection appears after 2 days of data.";
+  document.getElementById("proj").textContent=proj;
+}
+function lists(){
+  const N=S.notifications||[],P=(S.problems||[]).slice().sort((a,b)=>(a.status==="resolved")-(b.status==="resolved")||"block fix note".indexOf(a.severity)-"block fix note".indexOf(b.severity));
+  const act=N.filter(n=>n.severity==="action");
+  document.getElementById("nCount").textContent=act.length?act.length+" action"+(act.length>1?"s":""):"all clear";
+  document.getElementById("notes").innerHTML=N.slice(0,7).map(n=>`<li class="sev-${esc(n.severity)}"><i></i><div>${n.link?`<a href="${esc(n.link)}">${esc(n.text)}</a>`:esc(n.text)}<small>${esc(n.severity)} · ${fmt(n.t)}</small></div></li>`).join("")||"<li>No notifications.</li>";
+  const open=P.filter(p=>p.status!=="resolved").length;
+  document.getElementById("pCount").textContent=open+" open · "+(P.length-open)+" resolved";
+  document.getElementById("probs").innerHTML=P.map(p=>`<li class="sev-${p.status==="resolved"?"resolved":esc(p.severity)}"><i></i><div>${esc(p.text)}<small>${p.status==="resolved"?"resolved":esc(p.severity)} · found by ${esc(p.skill)} · ${fmt(p.opened)}${p.count>1?" · seen "+p.count+"×":""}</small></div></li>`).join("")||"<li>No problems.</li>";
+  document.getElementById("log").innerHTML=(S.log||[]).slice(0,60).map(l=>`<div><time>${fmt(l.t)}</time><em>${esc(l.skill)}</em><span>${esc(l.text)}</span></div>`).join("");
+}
+function lanes(){
+  const V=S.videos||[];document.getElementById("vCount").textContent=V.length+" videos · "+V.filter(v=>v.theme==="health").length+" health · "+V.filter(v=>v.theme==="wealth").length+" wealth";
+  const order=["research","create","review","edit","package","publish"];
+  document.getElementById("lanes").innerHTML=order.map(k=>{const vs=V.filter(v=>(VSTAGE[v.stage]||"create")===k);const lab=STAGES.find(s=>s[0]===k)[1];
+    return`<div class="lane"><h3><span>${esc(lab)}</span><span>${vs.length}</span></h3>${vs.map(v=>`<div class="card ${v.theme==="wealth"?"w":""}"><b>${esc(v.id)}</b>${v.issue?`<span>${esc(v.issue)}</span><br>`:""}${v.verdict?`<span class="tag ${esc(v.verdict)}">${esc(v.verdict)}</span>`:""}</div>`).join("")}</div>`}).join("");
+}
+function render(){
+  document.getElementById("day").textContent="Run day: "+(S.day||"–");
+  document.getElementById("upd").textContent="Updated "+fmt(S.updated);
+  document.getElementById("run").textContent=S.run&&S.run.summary?S.run.summary:"";
+  draw();ring();lists();lanes();
+}
+async function load(){
+  try{const r=await fetch("status.json?ts="+Date.now(),{cache:"no-store"});if(r.ok){S=await r.json();render();return}}catch(e){}
+  if(!S){document.getElementById("flowNote").textContent="Status file not found yet"}
+}
+const ro=new ResizeObserver(()=>draw());ro.observe(box);
+matchMedia("(prefers-color-scheme: dark)").addEventListener?.("change",()=>draw());
+load();setInterval(load,60000);
+}
+</script>

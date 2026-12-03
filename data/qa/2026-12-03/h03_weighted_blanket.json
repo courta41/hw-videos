@@ -1,0 +1,18 @@
+{
+  "id": "h03_weighted_blanket",
+  "theme": "health",
+  "verdict": "fix",
+  "duration": 17.4,
+  "lufs": -23.4,
+  "peak": -0.6,
+  "sync_pct": 100,
+  "issues": [
+    {
+      "severity": "fix",
+      "check": "loudness",
+      "detail": "Loudness -23.4 LUFS (TikTok sweet spot about -14).",
+      "fix": "Normalise audio to -14 LUFS."
+    }
+  ],
+  "sheet": "h03_weighted_blanket_sheet.jpg"
+}

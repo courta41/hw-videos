@@ -1,0 +1,375 @@
+{
+ "target": {
+  "followers": 500,
+  "start": "2026-12-03",
+  "days": 7
+ },
+ "followers": {
+  "current": null,
+  "history": []
+ },
+ "stages": {
+  "analytics": {
+   "state": "done",
+   "summary": "No posts live yet - nothing to analyse",
+   "updated": "2026-12-03T09:53:25Z"
+  },
+  "research": {
+   "state": "done",
+   "summary": "Launch set: 10 health + 10 wealth topics from PLAN.md (pre-skill)",
+   "updated": "2026-12-03T09:53:25Z"
+  },
+  "create": {
+   "state": "done",
+   "summary": "20/20 rendered (launch batch)",
+   "updated": "2026-12-03T09:53:25Z"
+  },
+  "review": {
+   "state": "done",
+   "summary": "20 checked · 0 blocked · 20 need fixes (loudness on all)",
+   "updated": "2026-12-03T09:53:26Z"
+  },
+  "edit": {
+   "state": "running",
+   "summary": "Loudness fixed in renderer · stage fixes for face cover + set transitions queued",
+   "updated": "2026-12-03T09:53:26Z"
+  },
+  "package": {
+   "state": "waiting",
+   "summary": "Waiting for edits",
+   "updated": "2026-12-03T09:53:26Z"
+  },
+  "publish": {
+   "state": "waiting",
+   "summary": "Needs first Chromebook run of skill 6 (Drive token method - untested on TikTok)",
+   "updated": "2026-12-03T09:53:26Z"
+  },
+  "collect": {
+   "state": "waiting",
+   "summary": "Starts once posts are live",
+   "updated": "2026-12-03T09:53:26Z"
+  }
+ },
+ "videos": [
+  {
+   "id": "h01_neck_massager",
+   "theme": "health",
+   "stage": "reviewed",
+   "updated": "2026-12-03T09:53:30Z",
+   "verdict": "fix",
+   "issue": "loudness: Loudness -23.4 LUFS (TikTok sweet spot about -14)."
+  },
+  {
+   "id": "h02_sunrise_alarm",
+   "theme": "health",
+   "stage": "reviewed",
+   "updated": "2026-12-03T09:53:30Z",
+   "verdict": "fix",
+   "issue": "loudness: Loudness -23.5 LUFS (TikTok sweet spot about -14)."
+  },
+  {
+   "id": "h03_weighted_blanket",
+   "theme": "health",
+   "stage": "reviewed",
+   "updated": "2026-12-03T09:53:30Z",
+   "verdict": "fix",
+   "issue": "loudness: Loudness -23.4 LUFS (TikTok sweet spot about -14)."
+  },
+  {
+   "id": "h04_magnesium",
+   "theme": "health",
+   "stage": "reviewed",
+   "updated": "2026-12-03T09:53:30Z",
+   "verdict": "fix",
+   "issue": "loudness: Loudness -23.3 LUFS (TikTok sweet spot about -14)."
+  },
+  {
+   "id": "h05_3am",
+   "theme": "health",
+   "stage": "reviewed",
+   "updated": "2026-12-03T09:53:30Z",
+   "verdict": "fix",
+   "issue": "loudness: Loudness -23.1 LUFS (TikTok sweet spot about -14)."
+  },
+  {
+   "id": "h06_desk_stretch",
+   "theme": "health",
+   "stage": "reviewed",
+   "updated": "2026-12-03T09:53:30Z",
+   "verdict": "fix",
+   "issue": "caption: Caption has no question to drive comments."
+  },
+  {
+   "id": "h07_walk_after_meals",
+   "theme": "health",
+   "stage": "reviewed",
+   "updated": "2026-12-03T09:53:30Z",
+   "verdict": "fix",
+   "issue": "loudness: Loudness -23.5 LUFS (TikTok sweet spot about -14)."
+  },
+  {
+   "id": "h08_box_breathing",
+   "theme": "health",
+   "stage": "reviewed",
+   "updated": "2026-12-03T09:53:30Z",
+   "verdict": "fix",
+   "issue": "length: Video is 12.9s (target 15–22s)."
+  },
+  {
+   "id": "h09_morning_light",
+   "theme": "health",
+   "stage": "reviewed",
+   "updated": "2026-12-03T09:53:30Z",
+   "verdict": "fix",
+   "issue": "loudness: Loudness -23.3 LUFS (TikTok sweet spot about -14)."
+  },
+  {
+   "id": "h10_water_amount",
+   "theme": "health",
+   "stage": "reviewed",
+   "updated": "2026-12-03T09:53:30Z",
+   "verdict": "fix",
+   "issue": "loudness: Loudness -23.1 LUFS (TikTok sweet spot about -14)."
+  },
+  {
+   "id": "w01_coffee",
+   "theme": "wealth",
+   "stage": "reviewed",
+   "updated": "2026-12-03T09:53:31Z",
+   "verdict": "fix",
+   "issue": "subtitle vs voice: Scene 1: subtitle \"Your daily coffee could cost you £1,300 a year.\" ≠ spoken \"Your daily coffee could cost you thirteen h"
+  },
+  {
+   "id": "w02_lunch",
+   "theme": "wealth",
+   "stage": "reviewed",
+   "updated": "2026-12-03T09:53:31Z",
+   "verdict": "fix",
+   "issue": "subtitle vs voice: Scene 1: subtitle \"Buying lunch at work could cost you £1,560 a year.\" ≠ spoken \"Buying lunch at work could cost you fift"
+  },
+  {
+   "id": "w03_100_envelopes",
+   "theme": "wealth",
+   "stage": "reviewed",
+   "updated": "2026-12-03T09:53:31Z",
+   "verdict": "fix",
+   "issue": "subtitle vs voice: Scene 1: subtitle \"This simple challenge saves £5,050.\" ≠ spoken \"This simple challenge saves five thousand and fifty pou"
+  },
+  {
+   "id": "w04_heated_throw",
+   "theme": "wealth",
+   "stage": "reviewed",
+   "updated": "2026-12-03T09:53:31Z",
+   "verdict": "fix",
+   "issue": "subtitle vs voice: Scene 4: subtitle \"A heated throw uses around a hundred watts. That's roughly 3p an hour.\" ≠ spoken \"A heated throw uses "
+  },
+  {
+   "id": "w05_subscriptions",
+   "theme": "wealth",
+   "stage": "reviewed",
+   "updated": "2026-12-03T09:53:31Z",
+   "verdict": "fix",
+   "issue": "subtitle vs voice: Scene 1: subtitle \"Your subscriptions could cost you £432 a year.\" ≠ spoken \"Your subscriptions could cost you four hundr"
+  },
+  {
+   "id": "w06_massage_gun",
+   "theme": "wealth",
+   "stage": "reviewed",
+   "updated": "2026-12-03T09:53:31Z",
+   "verdict": "fix",
+   "issue": "subtitle vs voice: Scene 1: subtitle \"A monthly massage could cost you £540 a year.\" ≠ spoken \"A monthly massage could cost you five hundred"
+  },
+  {
+   "id": "w07_gym",
+   "theme": "wealth",
+   "stage": "reviewed",
+   "updated": "2026-12-03T09:53:31Z",
+   "verdict": "fix",
+   "issue": "subtitle vs voice: Scene 2: subtitle \"Around £30 a month, every month.\" ≠ spoken \"Around thirty pounds a month, every month.\""
+  },
+  {
+   "id": "w08_bottled_water",
+   "theme": "wealth",
+   "stage": "reviewed",
+   "updated": "2026-12-03T09:53:31Z",
+   "verdict": "fix",
+   "issue": "subtitle vs voice: Scene 1: subtitle \"Buying water every day could cost you £365 a year.\" ≠ spoken \"Buying water every day could cost you th"
+  },
+  {
+   "id": "w09_1p_challenge",
+   "theme": "wealth",
+   "stage": "reviewed",
+   "updated": "2026-12-03T09:53:31Z",
+   "verdict": "fix",
+   "issue": "subtitle vs voice: Scene 1: subtitle \"Saving 1p can turn into £667.\" ≠ spoken \"Saving one penny can turn into six hundred and sixty seven po"
+  },
+  {
+   "id": "w10_takeaway",
+   "theme": "wealth",
+   "stage": "reviewed",
+   "updated": "2026-12-03T09:53:31Z",
+   "verdict": "fix",
+   "issue": "subtitle vs voice: Scene 1: subtitle \"Your weekly takeaway could cost you £1,040 a year.\" ≠ spoken \"Your weekly takeaway could cost you one "
+  }
+ ],
+ "problems": [
+  {
+   "text": "Canva route dropped: TikTok scheduling needs a TikTok Business account",
+   "severity": "note",
+   "skill": "publish",
+   "opened": "2026-12-03T09:53:26Z",
+   "seen": "2026-12-03T09:53:26Z",
+   "status": "open",
+   "count": 1
+  },
+  {
+   "text": "TikTok Studio blocks fetching videos from GitHub (CSP) - switched publish route to Google Drive API",
+   "severity": "note",
+   "skill": "publish",
+   "opened": "2026-12-03T09:53:26Z",
+   "seen": "2026-12-03T09:53:26Z",
+   "status": "open",
+   "count": 1
+  },
+  {
+   "text": "Big number cards run off-screen at times in wealth videos",
+   "severity": "fix",
+   "skill": "review",
+   "opened": "2026-12-03T09:53:26Z",
+   "seen": "2026-12-03T09:53:26Z",
+   "status": "open",
+   "count": 1
+  },
+  {
+   "text": "Stick-man set changes show a white sliding panel and the figure snaps ~1000px (10 wealth videos)",
+   "severity": "fix",
+   "skill": "review",
+   "opened": "2026-12-03T09:53:26Z",
+   "seen": "2026-12-03T09:53:26Z",
+   "status": "open",
+   "count": 1
+  },
+  {
+   "text": "Mascot stopper card covers 40-70% of the face for first 3s (10 health videos)",
+   "severity": "fix",
+   "skill": "review",
+   "opened": "2026-12-03T09:53:26Z",
+   "seen": "2026-12-03T09:53:26Z",
+   "status": "open",
+   "count": 1
+  },
+  {
+   "text": "All 20 videos too quiet: -23 LUFS vs TikTok ~-14",
+   "severity": "fix",
+   "skill": "review",
+   "opened": "2026-12-03T09:53:26Z",
+   "seen": "2026-12-03T09:53:26Z",
+   "status": "open",
+   "count": 1
+  }
+ ],
+ "notifications": [
+  {
+   "t": "2026-12-03T09:53:26Z",
+   "text": "Daily 05:10 run needs your OK for a scheduled task + environment setup script",
+   "severity": "action",
+   "link": null
+  },
+  {
+   "t": "2026-12-03T09:53:26Z",
+   "text": "Upload the 8 skills to claude.ai (Settings → Capabilities → Skills) so the Chromebook can use skills 6 & 7",
+   "severity": "action",
+   "link": null
+  },
+  {
+   "t": "2026-12-03T09:53:26Z",
+   "text": "Skill 6 must be tested on the Chromebook: 1 video first, report the snippet result",
+   "severity": "action",
+   "link": null
+  }
+ ],
+ "log": [
+  {
+   "t": "2026-12-03T09:53:26Z",
+   "skill": "collect",
+   "text": "waiting: Starts once posts are live"
+  },
+  {
+   "t": "2026-12-03T09:53:26Z",
+   "skill": "publish",
+   "text": "waiting: Needs first Chromebook run of skill 6 (Drive token method - untested on TikTok)"
+  },
+  {
+   "t": "2026-12-03T09:53:26Z",
+   "skill": "package",
+   "text": "waiting: Waiting for edits"
+  },
+  {
+   "t": "2026-12-03T09:53:26Z",
+   "skill": "edit",
+   "text": "running: Loudness fixed in renderer · stage fixes for face cover + set transitions queued"
+  },
+  {
+   "t": "2026-12-03T09:53:26Z",
+   "skill": "publish",
+   "text": "problem (note): Canva route dropped: TikTok scheduling needs a TikTok Business account"
+  },
+  {
+   "t": "2026-12-03T09:53:26Z",
+   "skill": "publish",
+   "text": "problem (note): TikTok Studio blocks fetching videos from GitHub (CSP) - switched publish route to Google Drive API"
+  },
+  {
+   "t": "2026-12-03T09:53:26Z",
+   "skill": "review",
+   "text": "problem (fix): Big number cards run off-screen at times in wealth videos"
+  },
+  {
+   "t": "2026-12-03T09:53:26Z",
+   "skill": "review",
+   "text": "problem (fix): Stick-man set changes show a white sliding panel and the figure snaps ~1000px (10 wealth videos)"
+  },
+  {
+   "t": "2026-12-03T09:53:26Z",
+   "skill": "review",
+   "text": "problem (fix): Mascot stopper card covers 40-70% of the face for first 3s (10 health videos)"
+  },
+  {
+   "t": "2026-12-03T09:53:26Z",
+   "skill": "review",
+   "text": "problem (fix): All 20 videos too quiet: -23 LUFS vs TikTok ~-14"
+  },
+  {
+   "t": "2026-12-03T09:53:26Z",
+   "skill": "review",
+   "text": "done: 20 checked · 0 blocked · 20 need fixes (loudness on all)"
+  },
+  {
+   "t": "2026-12-03T09:53:25Z",
+   "skill": "create",
+   "text": "done: 20/20 rendered (launch batch)"
+  },
+  {
+   "t": "2026-12-03T09:53:25Z",
+   "skill": "research",
+   "text": "done: Launch set: 10 health + 10 wealth topics from PLAN.md (pre-skill)"
+  },
+  {
+   "t": "2026-12-03T09:53:25Z",
+   "skill": "analytics",
+   "text": "done: No posts live yet - nothing to analyse"
+  },
+  {
+   "t": "2026-12-03T09:53:25Z",
+   "skill": "chief",
+   "text": "Daily run started for 2026-12-03"
+  }
+ ],
+ "day": "2026-12-03",
+ "run": {
+  "started": "2026-12-03T09:53:25Z",
+  "finished": null,
+  "summary": ""
+ },
+ "updated": "2026-12-03T09:53:31Z"
+}

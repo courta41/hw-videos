@@ -1,0 +1,102 @@
+{
+  "id": "w09_1p_challenge",
+  "theme": "wealth",
+  "verdict": "fix",
+  "duration": 20.4,
+  "lufs": -23.5,
+  "peak": -0.6,
+  "sync_pct": 100,
+  "issues": [
+    {
+      "severity": "fix",
+      "check": "subtitle vs voice",
+      "detail": "Scene 1: subtitle \"Saving 1p can turn into £667.\" ≠ spoken \"Saving one penny can turn into six hundred and sixty seven pounds.\"",
+      "fix": "Make the on-screen text and the spoken 'say' text the same words.",
+      "scene": 1
+    },
+    {
+      "severity": "fix",
+      "check": "subtitle vs voice",
+      "detail": "Scene 2: subtitle \"Day one, save 1p. Day two, 2p.\" ≠ spoken \"Day one, save one p. Day two, two p.\"",
+      "fix": "Make the on-screen text and the spoken 'say' text the same words.",
+      "scene": 2
+    },
+    {
+      "severity": "fix",
+      "check": "subtitle vs voice",
+      "detail": "Scene 5: subtitle \"£667.95!\" ≠ spoken \"Six hundred and sixty seven pounds and ninety five p!\"",
+      "fix": "Make the on-screen text and the spoken 'say' text the same words.",
+      "scene": 5
+    },
+    {
+      "severity": "fix",
+      "check": "loudness",
+      "detail": "Loudness -23.5 LUFS (TikTok sweet spot about -14).",
+      "fix": "Normalise audio to -14 LUFS."
+    },
+    {
+      "severity": "fix",
+      "check": "overlap",
+      "detail": "#tease and #big overlap 27% around 4.03s.",
+      "fix": "Reposition #big or hide it while #tease is on screen.",
+      "t": 4.03,
+      "scene": 2
+    },
+    {
+      "severity": "fix",
+      "check": "text off screen",
+      "detail": "#big runs off-screen / is cut off at 4.03s.",
+      "fix": "Shorten the text or reduce font size.",
+      "t": 4.03,
+      "scene": 2
+    },
+    {
+      "severity": "fix",
+      "check": "text off screen",
+      "detail": "#big runs off-screen / is cut off at 6.83s.",
+      "fix": "Shorten the text or reduce font size.",
+      "t": 6.83,
+      "scene": 3
+    },
+    {
+      "severity": "fix",
+      "check": "text off screen",
+      "detail": "#big runs off-screen / is cut off at 9.43s.",
+      "fix": "Shorten the text or reduce font size.",
+      "t": 9.43,
+      "scene": 4
+    },
+    {
+      "severity": "fix",
+      "check": "text off screen",
+      "detail": "#big runs off-screen / is cut off at 11.6s.",
+      "fix": "Shorten the text or reduce font size.",
+      "t": 11.6,
+      "scene": 5
+    },
+    {
+      "severity": "fix",
+      "check": "text off screen",
+      "detail": "#big runs off-screen / is cut off at 12s.",
+      "fix": "Shorten the text or reduce font size.",
+      "t": 12,
+      "scene": 5
+    },
+    {
+      "severity": "fix",
+      "check": "character glitch",
+      "detail": "Character jumps 1214px in one frame at 3.8s (16 jumps).",
+      "fix": "Ease the transition (spring/ease) instead of snapping position.",
+      "t": 3.8,
+      "scene": 1
+    },
+    {
+      "severity": "note",
+      "check": "emphasis",
+      "detail": "Scene 4 has no *highlighted* word.",
+      "fix": "Mark one key word with *word*.",
+      "scene": 4
+    }
+  ],
+  "sheet": "w09_1p_challenge_sheet.jpg"
+}
