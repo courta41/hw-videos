@@ -12,18 +12,36 @@ Claude in Chrome can't use the computer's "Open file" window. Instead, on the Ti
 
 ```js
 (async (url, name) => {
-  const r = await fetch(url);
-  if (!r.ok) return 'fetch failed ' + r.status;
-  const blob = await r.blob();
-  const file = new File([blob], name, { type: 'video/mp4' });
-  const input = document.querySelector('input[type=file][accept*="video"]') || document.querySelector('input[type=file]');
-  if (!input) return 'no file input found';
-  const dt = new DataTransfer(); dt.items.add(file);
-  input.files = dt.files;
-  input.dispatchEvent(new Event('change', { bubbles: true }));
-  return 'attached ' + name + ' (' + blob.size + ' bytes)';
+  // 1. get the video (GitHub allows cross-site fetch)
+  let blob;
+  try { const r = await fetch(url); if (!r.ok) return 'FETCH_HTTP_' + r.status; blob = await r.blob(); }
+  catch (e) { return 'FETCH_BLOCKED: ' + e.message; }
+  const file = new File([blob], name, { type: 'video/mp4', lastModified: Date.now() });
+  // 2. look in the page AND inside same-site iframes (TikTok Studio's uploader can sit in an iframe)
+  const docs = [document];
+  document.querySelectorAll('iframe').forEach(f => { try { if (f.contentDocument) docs.push(f.contentDocument); } catch (e) {} });
+  for (const d of docs) {
+    const input = d.querySelector('input[type=file][accept*="video"]') || d.querySelector('input[type=file]');
+    if (input) {
+      const dt = new DataTransfer(); dt.items.add(file);
+      const setter = Object.getOwnPropertyDescriptor(HTMLInputElement.prototype, 'files').set;
+      setter.call(input, dt.files);
+      input.dispatchEvent(new Event('input', { bubbles: true }));
+      input.dispatchEvent(new Event('change', { bubbles: true }));
+      // 3. also simulate a drag-and-drop onto the upload area
+      const zone = input.closest('[class*="upload"]') || input.parentElement;
+      for (const t of ['dragenter', 'dragover', 'drop']) {
+        const dt2 = new DataTransfer(); dt2.items.add(file);
+        zone.dispatchEvent(new DragEvent(t, { bubbles: true, cancelable: true, dataTransfer: dt2 }));
+      }
+      return 'ATTACHED ' + name + ' (' + blob.size + ' bytes) in ' + (d === document ? 'page' : 'iframe');
+    }
+  }
+  return 'NO_FILE_INPUT (frames checked: ' + docs.length + ')';
 })('VIDEO_URL', 'FILE_NAME.mp4')
 ```
+
+Report the exact text the snippet returns. If it says ATTACHED, wait about 10 seconds and take a screenshot to check the video is processing before you fill in the caption.
 
 Wait until TikTok shows the video uploaded and the caption box appears, then carry on with step 2.
 If it returns an error, or TikTok blocks the fetch (a CSP or "Failed to fetch" message), stop and ask the user to click **Select video** and pick the file themselves. Then carry on with steps 2–7.
