@@ -1,0 +1,90 @@
+{
+  "id": "2026-12-03_w2",
+  "theme": "wealth",
+  "verdict": "fix",
+  "duration": 19.2,
+  "lufs": -15.0,
+  "peak": -1.4,
+  "sync_pct": 100,
+  "issues": [
+    {
+      "severity": "fix",
+      "check": "subtitle vs voice",
+      "detail": "Scene 2: subtitle \"A 2kW oven for an hour uses two units.\" ≠ spoken \"A two kilowatt oven for an hour uses two units.\"",
+      "fix": "Make the on-screen text and the spoken 'say' text the same words.",
+      "scene": 2
+    },
+    {
+      "severity": "fix",
+      "check": "subtitle vs voice",
+      "detail": "Scene 3: subtitle \"An air fryer at 1.5kW for 20 minutes uses half a unit.\" ≠ spoken \"An air fryer at one point five kilowatts for twenty minutes uses half a unit.\"",
+      "fix": "Make the on-screen text and the spoken 'say' text the same words.",
+      "scene": 3
+    },
+    {
+      "severity": "fix",
+      "check": "overlap",
+      "detail": "#tease and #big overlap 25% around 15s.",
+      "fix": "Reposition #big or hide it while #tease is on screen.",
+      "t": 15,
+      "scene": 5
+    },
+    {
+      "severity": "fix",
+      "check": "covers face",
+      "detail": "#big covers 71% of the character's face around 15s (4s total).",
+      "fix": "Move #big up/down or shrink it, or move the character, while it shows.",
+      "t": 15,
+      "scene": 5
+    },
+    {
+      "severity": "fix",
+      "check": "text off screen",
+      "detail": "#big runs off-screen / is cut off at 3.2s.",
+      "fix": "Shorten the text or reduce font size.",
+      "t": 3.2,
+      "scene": 2
+    },
+    {
+      "severity": "fix",
+      "check": "text off screen",
+      "detail": "#big runs off-screen / is cut off at 4s.",
+      "fix": "Shorten the text or reduce font size.",
+      "t": 4,
+      "scene": 2
+    },
+    {
+      "severity": "fix",
+      "check": "text off screen",
+      "detail": "#big runs off-screen / is cut off at 5.13s.",
+      "fix": "Shorten the text or reduce font size.",
+      "t": 5.13,
+      "scene": 2
+    },
+    {
+      "severity": "fix",
+      "check": "text off screen",
+      "detail": "#big runs off-screen / is cut off at 6.23s.",
+      "fix": "Shorten the text or reduce font size.",
+      "t": 6.23,
+      "scene": 3
+    },
+    {
+      "severity": "fix",
+      "check": "text off screen",
+      "detail": "#big runs off-screen / is cut off at 7s.",
+      "fix": "Shorten the text or reduce font size.",
+      "t": 7,
+      "scene": 3
+    },
+    {
+      "severity": "note",
+      "check": "character glitch",
+      "detail": "Character jumps 124px in one frame at 13.3s (3 jumps).",
+      "fix": "Ease the transition (spring/ease) instead of snapping position.",
+      "t": 13.3,
+      "scene": 4
+    }
+  ],
+  "sheet": "2026-12-03_w2_sheet.jpg"
+}

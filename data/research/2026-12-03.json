@@ -1,0 +1,114 @@
+{
+ "date": "2026-12-03",
+ "products": [
+  {
+   "name": "electric heated throw",
+   "category": "Home",
+   "trend": "#1 UK TikTok Shop product, ~£4.41m in 30 days to 20 Nov 2026 (Cruva)",
+   "sources": [
+    "https://cruva.com/blog/viral-tiktok-shop-products"
+   ]
+  },
+  {
+   "name": "walking pad / under-desk treadmill",
+   "category": "Sports & Outdoor",
+   "trend": "in UK top-10 30-day revenue (Cruva, Nov 2026)",
+   "sources": [
+    "https://cruva.com/blog/viral-tiktok-shop-products"
+   ]
+  },
+  {
+   "name": "vitamins & supplements",
+   "category": "Health",
+   "trend": "largest TikTok Shop Health & Beauty category (US NielsenIQ, to Feb 2026); UK Wellness category live",
+   "sources": [
+    "https://www.nutraingredients.com/Article/2026/06/23/tiktok-shops-largest-health-beauty-category-supplements/",
+    "https://newsroom.tiktok.com/tiktok-shop-wellness-launch?lang=en-GB"
+   ]
+  },
+  {
+   "name": "air fryer / smart plug (energy saving)",
+   "category": "Home/Kitchen",
+   "trend": "winter cost-of-living interest (seasonal); no ranking data found today",
+   "sources": []
+  }
+ ],
+ "insights": [
+  "Heated throws dominate UK TikTok Shop this winter - H&W already has one heated-throw video (w04) in the launch set",
+  "No posts live yet, so no H&W analytics; mix follows the playbook default (60/25/15)",
+  "Series started: 'Winter Body Fix' (health) and 'Christmas on a budget' (wealth)",
+  "Research gap: no UK December 2026 ranking found; FindNiche health table had blank product names"
+ ],
+ "briefs": [
+  {
+   "slot": 1,
+   "id": "2026-12-03_h1",
+   "theme": "health",
+   "product": "vitamin D supplement",
+   "title": "Winter Body Fix: Part 1"
+  },
+  {
+   "slot": 2,
+   "id": "2026-12-03_h2",
+   "theme": "health",
+   "product": "walking pad / under-desk treadmill",
+   "title": "The desk-job step hack"
+  },
+  {
+   "slot": 3,
+   "id": "2026-12-03_h3",
+   "theme": "health",
+   "product": "(value) screen/desk set-up",
+   "title": "The 20-20-20 eye rule"
+  },
+  {
+   "slot": 4,
+   "id": "2026-12-03_h4",
+   "theme": "health",
+   "product": "(value) groceries",
+   "title": "The 30 plants a week trick"
+  },
+  {
+   "slot": 5,
+   "id": "2026-12-03_h5",
+   "theme": "health",
+   "product": "light therapy lamp",
+   "title": "Winter Body Fix: Part 2"
+  },
+  {
+   "slot": 6,
+   "id": "2026-12-03_w1",
+   "theme": "wealth",
+   "product": "(value) Christmas budgeting",
+   "title": "Christmas on a budget: Part 1"
+  },
+  {
+   "slot": 7,
+   "id": "2026-12-03_w2",
+   "theme": "wealth",
+   "product": "air fryer",
+   "title": "Oven vs air fryer: the real cost"
+  },
+  {
+   "slot": 8,
+   "id": "2026-12-03_w3",
+   "theme": "wealth",
+   "product": "smart plug",
+   "title": "The standby money leak"
+  },
+  {
+   "slot": 9,
+   "id": "2026-12-03_w4",
+   "theme": "wealth",
+   "product": "(value) cash-stuffing / savings challenge",
+   "title": "The no-spend day challenge"
+  },
+  {
+   "slot": 10,
+   "id": "2026-12-03_w5",
+   "theme": "wealth",
+   "product": "(value) grocery budgeting",
+   "title": "The own-brand swap test"
+  }
+ ]
+}

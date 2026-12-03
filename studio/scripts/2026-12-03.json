@@ -1,0 +1,577 @@
+{
+ "videos": [
+  {
+   "id": "2026-12-03_h1",
+   "palette": 3,
+   "title": "Winter Body Fix: Part 1",
+   "titleHighlight": [
+    "Part 1"
+   ],
+   "tease": "#4 is NHS advice 👀",
+   "scenes": [
+    {
+     "text": "From October to March, your skin can't make enough *vitamin D*.",
+     "stopper": "Low on <em>sunshine</em>? ☀️",
+     "icon": "sun",
+     "mood": "surprised",
+     "gesture": "up"
+    },
+    {
+     "text": "Vitamin D helps keep your *bones* and muscles healthy.",
+     "icon": "muscle",
+     "label": "WHY",
+     "mood": "happy",
+     "gesture": "point"
+    },
+    {
+     "text": "Food helps a bit. Oily fish, eggs and *fortified* cereals.",
+     "icon": "fish",
+     "label": "FOOD",
+     "mood": "happy",
+     "gesture": "explain"
+    },
+    {
+     "text": "But here's what the *NHS* actually advises...",
+     "say": "But here's what the N H S actually advises...",
+     "icon": "star",
+     "mood": "think",
+     "gesture": "think"
+    },
+    {
+     "text": "Consider a daily *10 microgram* supplement in autumn and winter.",
+     "say": "Consider a daily ten microgram supplement in autumn and winter.",
+     "icon": "pill",
+     "label": "NHS ADVICE",
+     "pick": true,
+     "note": "Taking other medicines? Ask your pharmacist",
+     "mood": "excited",
+     "gesture": "point"
+    }
+   ],
+   "caption": "Winter Body Fix, Part 1 ☀️ Did you know this NHS advice? 👇 #vitamind #winterhealth #nhs #healthtips #ukwinter",
+   "product": "vitamin D supplement"
+  },
+  {
+   "id": "2026-12-03_h2",
+   "palette": 1,
+   "title": "The desk-job step hack",
+   "titleHighlight": [
+    "step hack"
+   ],
+   "tease": "The hack is #4 👀",
+   "scenes": [
+    {
+     "text": "Sitting all day? Here's how people sneak in *thousands* of steps.",
+     "stopper": "Sitting <em>all day</em>? 🪑",
+     "icon": "laptop",
+     "mood": "surprised",
+     "gesture": "up"
+    },
+    {
+     "text": "The NHS says adults should aim for *150 minutes* of activity a week.",
+     "say": "The N H S says adults should aim for a hundred and fifty minutes of activity a week.",
+     "icon": "clock",
+     "label": "THE GOAL",
+     "mood": "happy",
+     "gesture": "point"
+    },
+    {
+     "text": "That's just over *20 minutes* a day.",
+     "say": "That's just over twenty minutes a day.",
+     "icon": "walk",
+     "label": "= 21 MINS",
+     "mood": "happy",
+     "gesture": "explain"
+    },
+    {
+     "text": "So how do busy people actually *fit it in*?",
+     "icon": "star",
+     "mood": "think",
+     "gesture": "shrug"
+    },
+    {
+     "text": "A walking pad under the desk. *Slow* walking while you answer emails.",
+     "icon": "walk",
+     "label": "THE HACK",
+     "pick": true,
+     "note": "Start slow · hold the rail if needed",
+     "mood": "excited",
+     "gesture": "point"
+    }
+   ],
+   "caption": "The desk-job step hack 🚶‍♀️💻 Would you walk while you work? 👇 #walkingpad #wfh #deskjob #steps #fitnessuk",
+   "product": "walking pad / under-desk treadmill"
+  },
+  {
+   "id": "2026-12-03_h3",
+   "palette": 0,
+   "title": "The 20-20-20 eye rule",
+   "titleHighlight": [
+    "20-20-20"
+   ],
+   "tease": "Takes 20 seconds ⏱️",
+   "scenes": [
+    {
+     "text": "Tired, dry eyes after a day on *screens*?",
+     "stopper": "Eyes <em>burning</em> after work? 👀",
+     "icon": "eye",
+     "mood": "surprised",
+     "gesture": "up"
+    },
+    {
+     "text": "We tend to blink *less* when we stare at screens.",
+     "icon": "eye",
+     "mood": "worried",
+     "gesture": "think"
+    },
+    {
+     "text": "So try the *20-20-20* rule.",
+     "say": "So try the twenty twenty twenty rule.",
+     "icon": "clock",
+     "label": "THE RULE",
+     "mood": "happy",
+     "gesture": "point"
+    },
+    {
+     "text": "Every *20 minutes*, look at something 20 feet away...",
+     "say": "Every twenty minutes, look at something twenty feet away...",
+     "icon": "eye",
+     "label": "20 MINS",
+     "mood": "happy",
+     "gesture": "explain"
+    },
+    {
+     "text": "...for *20 seconds*. A tiny break for your eyes.",
+     "say": "for twenty seconds. A tiny break for your eyes.",
+     "icon": "check",
+     "label": "20 SECS",
+     "note": "Ongoing eye problems? See an optician",
+     "mood": "excited",
+     "gesture": "point"
+    }
+   ],
+   "caption": "The 20-20-20 eye rule 👀 Will you try it today? 👇 #eyestrain #screentime #wfh #officelife #healthtips",
+   "product": "(value) screen/desk set-up"
+  },
+  {
+   "id": "2026-12-03_h4",
+   "palette": 5,
+   "title": "The 30 plants a week trick",
+   "titleHighlight": [
+    "30 plants"
+   ],
+   "tease": "#4 makes it easy 🥗",
+   "scenes": [
+    {
+     "text": "Gut health tip: aim for *30 different* plants a week.",
+     "say": "Gut health tip: aim for thirty different plants a week.",
+     "stopper": "Eat <em>30</em> plants a week? 🥗",
+     "icon": "leaf",
+     "mood": "surprised",
+     "gesture": "up"
+    },
+    {
+     "text": "Sounds a lot? Herbs, spices, nuts and seeds all *count*.",
+     "icon": "apple",
+     "label": "WHAT COUNTS",
+     "mood": "happy",
+     "gesture": "explain"
+    },
+    {
+     "text": "Research links a *varied* plant diet to more varied gut bacteria.",
+     "icon": "heart",
+     "label": "WHY",
+     "mood": "happy",
+     "gesture": "point"
+    },
+    {
+     "text": "Easy win? Buy *mixed* bags. Mixed nuts, beans and salad.",
+     "icon": "star",
+     "label": "EASY WIN",
+     "mood": "think",
+     "gesture": "shrug"
+    },
+    {
+     "text": "That's five or six plants in *one* meal.",
+     "icon": "check",
+     "mood": "excited",
+     "gesture": "point"
+    }
+   ],
+   "caption": "The 30 plants a week challenge 🥗 How many did you eat this week? 👇 #guthealth #30plants #healthyeating #nutrition #healthtips",
+   "product": "(value) groceries"
+  },
+  {
+   "id": "2026-12-03_h5",
+   "palette": 2,
+   "title": "Winter Body Fix: Part 2",
+   "titleHighlight": [
+    "Part 2"
+   ],
+   "tease": "Tip 3 surprises people 👀",
+   "scenes": [
+    {
+     "text": "Feel low every winter? You're *not* imagining it.",
+     "stopper": "Winter <em>blues</em> hitting? 🌥️",
+     "icon": "moon",
+     "mood": "surprised",
+     "gesture": "up"
+    },
+    {
+     "text": "Shorter, darker days can affect your *mood* and sleep.",
+     "icon": "sun",
+     "label": "WHY",
+     "mood": "worried",
+     "gesture": "think"
+    },
+    {
+     "text": "The NHS suggests getting as much natural *daylight* as you can.",
+     "say": "The N H S suggests getting as much natural daylight as you can.",
+     "icon": "sun",
+     "label": "TIP 1",
+     "mood": "happy",
+     "gesture": "point"
+    },
+    {
+     "text": "Regular exercise helps too, *especially* outdoors.",
+     "icon": "walk",
+     "label": "TIP 2",
+     "mood": "happy",
+     "gesture": "explain"
+    },
+    {
+     "text": "Some people also use a light therapy *lamp* in the morning.",
+     "icon": "sunrise",
+     "label": "TIP 3",
+     "pick": true,
+     "note": "Low mood for weeks? Speak to your GP",
+     "mood": "excited",
+     "gesture": "point"
+    }
+   ],
+   "caption": "Winter Body Fix, Part 2 🌥️ Do you feel it every winter? 👇 #winterblues #wellbeing #mentalhealth #ukwinter #healthtips",
+   "product": "light therapy lamp"
+  },
+  {
+   "id": "2026-12-03_w1",
+   "style": "stick",
+   "title": "Christmas on a budget: Part 1",
+   "titleHighlight": [
+    "Part 1"
+   ],
+   "tease": "Wait for the saving 🎅",
+   "cta": "Follow for daily money tips!",
+   "scenes": [
+    {
+     "text": "Christmas for *four* people could cost £300 in presents.",
+     "say": "Christmas for four people could cost three hundred pounds in presents.",
+     "stopper": "Stop buying <em>12</em> gifts 🎁",
+     "set": "street",
+     "action": "walk",
+     "mood": "happy"
+    },
+    {
+     "text": "Four of you, each buying *three* gifts at £25.",
+     "say": "Four of you, each buying three gifts at twenty five pounds.",
+     "set": "stage",
+     "action": "count",
+     "mood": "think",
+     "big": {
+      "text": "4 × 3 gifts × £25",
+      "sub": "= £300"
+     }
+    },
+    {
+     "text": "Now try *Secret Santa*. Everyone buys just one gift.",
+     "set": "sofa",
+     "action": "think",
+     "mood": "think"
+    },
+    {
+     "text": "Four gifts at £25. That's *£100*.",
+     "say": "Four gifts at twenty five pounds. That's one hundred pounds.",
+     "set": "stage",
+     "action": "point",
+     "mood": "happy",
+     "big": {
+      "count": [
+       0,
+       100
+      ],
+      "prefix": "£",
+      "sub": "4 × £25"
+     }
+    },
+    {
+     "text": "You just saved *£200*. Same Christmas, less stress.",
+     "say": "You just saved two hundred pounds. Same Christmas, less stress.",
+     "action": "celebrate",
+     "mood": "money",
+     "coins": "rain",
+     "big": {
+      "text": "£200 SAVED",
+      "size": 110
+     }
+    }
+   ],
+   "caption": "Christmas on a budget, Part 1 🎅 Does your family do Secret Santa? 👇 #christmasonabudget #secretsanta #moneytips #ukmoney #savingmoney",
+   "product": "(value) Christmas budgeting"
+  },
+  {
+   "id": "2026-12-03_w2",
+   "style": "stick",
+   "title": "Oven vs air fryer: the real cost",
+   "titleHighlight": [
+    "real cost"
+   ],
+   "tease": "The yearly total 😳",
+   "cta": "Follow for daily money tips!",
+   "scenes": [
+    {
+     "text": "Your oven could cost *four times* more than an air fryer.",
+     "stopper": "Oven vs <em>air fryer</em> ⚡",
+     "set": "kitchen",
+     "action": "point",
+     "mood": "happy"
+    },
+    {
+     "text": "A 2 kilowatt oven for an hour uses *two* units.",
+     "say": "A two kilowatt oven for an hour uses two units.",
+     "set": "stage",
+     "action": "count",
+     "mood": "think",
+     "big": {
+      "text": "2kW × 1 hr",
+      "sub": "= 2 kWh ≈ 50p"
+     }
+    },
+    {
+     "text": "An air fryer at 1.5 kilowatts for 20 minutes uses *half* a unit.",
+     "say": "An air fryer at one point five kilowatts for twenty minutes uses half a unit.",
+     "action": "count",
+     "mood": "think",
+     "big": {
+      "text": "1.5kW × 20 min",
+      "sub": "= 0.5 kWh ≈ 13p"
+     }
+    },
+    {
+     "text": "That's about *38p* saved every meal.",
+     "say": "That's about thirty eight pence saved every meal.",
+     "action": "shock",
+     "mood": "shock",
+     "big": {
+      "text": "≈ 38p a meal"
+     }
+    },
+    {
+     "text": "Five meals a week? That's nearly *£100* a year.",
+     "say": "Five meals a week? That's nearly one hundred pounds a year.",
+     "set": "stage",
+     "action": "celebrate",
+     "mood": "money",
+     "coins": "in",
+     "pick": true,
+     "note": "Based on about 25p per kWh",
+     "big": {
+      "count": [
+       0,
+       98
+      ],
+      "prefix": "£",
+      "sub": "a year"
+     }
+    }
+   ],
+   "caption": "Oven vs air fryer: the real cost ⚡ Team oven or team air fryer? 👇 #airfryer #energybills #moneytips #ukmoney #costofliving",
+   "product": "air fryer"
+  },
+  {
+   "id": "2026-12-03_w3",
+   "style": "stick",
+   "title": "The standby money leak",
+   "titleHighlight": [
+    "standby"
+   ],
+   "tease": "The yearly cost 😬",
+   "cta": "Follow for daily money tips!",
+   "scenes": [
+    {
+     "text": "Your *sleeping* gadgets are still costing you money.",
+     "stopper": "Your TV is <em>stealing</em> money 📺",
+     "set": "sofa",
+     "action": "shock",
+     "mood": "shock"
+    },
+    {
+     "text": "Say your standby gadgets draw *20 watts*, all day.",
+     "say": "Say your standby gadgets draw twenty watts, all day.",
+     "set": "stage",
+     "action": "count",
+     "mood": "think",
+     "big": {
+      "text": "20W × 24h × 365",
+      "sub": "= 175 kWh"
+     }
+    },
+    {
+     "text": "At about 25p a unit, that's roughly *£44* a year.",
+     "say": "At about twenty five pence a unit, that's roughly forty four pounds a year.",
+     "action": "shock",
+     "mood": "shock",
+     "coins": "out",
+     "big": {
+      "count": [
+       0,
+       44
+      ],
+      "prefix": "£",
+      "sub": "a year"
+     }
+    },
+    {
+     "text": "The fix? Switch off at the *wall* before bed.",
+     "set": "sofa",
+     "action": "point",
+     "mood": "happy"
+    },
+    {
+     "text": "Or use a *smart plug* to do it for you.",
+     "action": "celebrate",
+     "mood": "money",
+     "coins": "in",
+     "pick": true,
+     "note": "Leave fridges, freezers and routers on"
+    }
+   ],
+   "caption": "The standby money leak 🔌 Do you switch off at the wall? 👇 #energysaving #moneytips #ukmoney #smartplug #costofliving",
+   "product": "smart plug"
+  },
+  {
+   "id": "2026-12-03_w4",
+   "style": "stick",
+   "title": "The no-spend day challenge",
+   "titleHighlight": [
+    "no-spend"
+   ],
+   "tease": "Wait for the total 💷",
+   "cta": "Follow for daily money tips!",
+   "scenes": [
+    {
+     "text": "Try *two* no-spend days a week.",
+     "stopper": "Try a <em>no-spend</em> day 💷",
+     "set": "street",
+     "action": "walk",
+     "mood": "happy"
+    },
+    {
+     "text": "No coffee runs, no snacks, no online *baskets*.",
+     "set": "cafe",
+     "action": "shrug",
+     "mood": "think"
+    },
+    {
+     "text": "If you'd normally spend *£15* on those days...",
+     "say": "If you'd normally spend fifteen pounds on those days...",
+     "set": "stage",
+     "action": "count",
+     "mood": "think",
+     "big": {
+      "text": "£15 × 2 days",
+      "sub": "= £30 a week"
+     }
+    },
+    {
+     "text": "That's *£30* a week. Times 52...",
+     "say": "That's thirty pounds a week. Times fifty two...",
+     "action": "think",
+     "mood": "think",
+     "big": {
+      "text": "£30 × 52 weeks"
+     }
+    },
+    {
+     "text": "*£1,560* a year, kept in your pocket.",
+     "say": "Fifteen hundred and sixty pounds a year, kept in your pocket.",
+     "action": "celebrate",
+     "mood": "money",
+     "coins": "rain",
+     "big": {
+      "count": [
+       0,
+       1560
+      ],
+      "prefix": "£",
+      "size": 150
+     }
+    }
+   ],
+   "caption": "The no-spend day challenge 💷 Could you do two a week? 👇 #nospend #moneychallenge #savingmoney #ukmoney #budgeting",
+   "product": "(value) cash-stuffing / savings challenge"
+  },
+  {
+   "id": "2026-12-03_w5",
+   "style": "stick",
+   "title": "The own-brand swap test",
+   "titleHighlight": [
+    "own-brand"
+   ],
+   "tease": "The yearly total 🛒",
+   "cta": "Follow for daily money tips!",
+   "scenes": [
+    {
+     "text": "Swap *five* things to own-brand and watch this.",
+     "stopper": "Is the <em>brand</em> worth it? 🛒",
+     "set": "street",
+     "action": "walk",
+     "mood": "happy"
+    },
+    {
+     "text": "Cereal, pasta, tins, beans, *washing-up liquid*.",
+     "set": "kitchen",
+     "action": "point",
+     "mood": "think"
+    },
+    {
+     "text": "If each swap saves *£1*, that's £5 a week.",
+     "say": "If each swap saves one pound, that's five pounds a week.",
+     "set": "stage",
+     "action": "count",
+     "mood": "think",
+     "big": {
+      "text": "5 swaps × £1",
+      "sub": "= £5 a week"
+     }
+    },
+    {
+     "text": "Over a year? *£260*.",
+     "say": "Over a year? Two hundred and sixty pounds.",
+     "action": "shock",
+     "mood": "shock",
+     "coins": "out",
+     "big": {
+      "count": [
+       0,
+       260
+      ],
+      "prefix": "£",
+      "sub": "5 × 52 weeks"
+     }
+    },
+    {
+     "text": "Try one swap a week. If you can't *tell*, keep it.",
+     "set": "kitchen",
+     "action": "celebrate",
+     "mood": "money",
+     "coins": "in",
+     "jar": [
+      0.1,
+      0.8
+     ]
+    }
+   ],
+   "caption": "The own-brand swap test 🛒 Which brand would you never swap? 👇 #ownbrand #supermarket #moneytips #ukmoney #savingmoney",
+   "product": "(value) grocery budgeting"
+  }
+ ]
+}

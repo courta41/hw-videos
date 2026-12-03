@@ -1,0 +1,20 @@
+{
+  "id": "2026-12-03_h2",
+  "theme": "health",
+  "verdict": "pass",
+  "duration": 19.5,
+  "lufs": -15.2,
+  "peak": -1.4,
+  "sync_pct": 100,
+  "issues": [
+    {
+      "severity": "note",
+      "check": "character glitch",
+      "detail": "Character jumps 92px in one frame at 3.6s (2 jumps).",
+      "fix": "Ease the transition (spring/ease) instead of snapping position.",
+      "t": 3.6,
+      "scene": 1
+    }
+  ],
+  "sheet": "2026-12-03_h2_sheet.jpg"
+}

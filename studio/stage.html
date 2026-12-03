@@ -15,8 +15,8 @@
   #prog{position:absolute;left:0;top:0;height:14px;background:var(--acc)}
   #label{position:absolute;font-weight:900;font-size:44px;letter-spacing:3px;color:#fff;background:var(--acc);padding:12px 28px;border-radius:999px;
     box-shadow:0 10px 24px rgba(0,0,0,.18);transform-origin:center}
-  #stop{position:absolute;left:60px;right:60px;top:110px;padding:34px 30px;border-radius:40px;background:var(--acc);color:#fff;text-align:center;
-    font-weight:900;font-size:118px;line-height:1.0;letter-spacing:-2px;text-transform:uppercase;box-shadow:0 24px 50px rgba(0,0,0,.25);border:8px solid #fff}
+  #stop{position:absolute;left:60px;right:60px;top:70px;padding:24px 28px;border-radius:40px;background:var(--acc);color:#fff;text-align:center;
+    font-weight:900;font-size:96px;line-height:1.0;letter-spacing:-2px;text-transform:uppercase;box-shadow:0 24px 50px rgba(0,0,0,.25);border:8px solid #fff}
   #stop em{font-style:normal;color:var(--hi)}
   #tease{position:absolute;right:60px;top:400px;font-weight:900;font-size:40px;color:#1f2433;background:var(--hi);padding:12px 26px;border-radius:999px;box-shadow:0 10px 24px rgba(0,0,0,.18)}
   #label.pick{background:linear-gradient(90deg,#ffb800,#ff8a00);color:#fff}
@@ -192,7 +192,7 @@ function render(t){
   $('title').style.transform=`scale(${1+0.06*Math.exp(-t*6)})`;
   // scroll-stopper: on screen from frame 0, shakes and punches
   const isStop=!!s.stopper && ls<(s.end-s.start)+0.1;
-  const ST=$('stop'); if(isStop){ST.style.display='block'; ST.innerHTML=s.stopper;
+  const ST=$('stop'); if(isStop){ST.style.display='block'; if(ST.dataset.k!==s.stopper){ST.innerHTML=s.stopper;ST.dataset.k=s.stopper;let fs=96;ST.style.fontSize=fs+'px';while(ST.offsetHeight>400&&fs>56){fs-=6;ST.style.fontSize=fs+'px'}}
     const sh=14*Math.exp(-t*4)*Math.sin(t*55), pk=1+0.22*Math.exp(-t*7)*Math.cos(t*22)+0.02*Math.sin(t*6);
     $('title').style.visibility='hidden'; ST.style.transform=`translateX(${sh}px) rotate(${-3+2*Math.exp(-t*4)*Math.sin(t*40)}deg) scale(${pk})`;} else {ST.style.display='none'; $('title').style.visibility='visible';}
   const TZ=$('tease'); if(T.tease && !isStop && !s.isCta && !s.final){TZ.style.display='block';TZ.textContent=T.tease;TZ.style.transform=`scale(${1+0.06*Math.sin(t*6)}) rotate(3deg)`} else TZ.style.display='none';
@@ -215,7 +215,7 @@ function render(t){
   const mood=MOODS[s.mood]||MOODS.happy, gest=s.gesture||'explain';
   const bob=Math.sin(t*2*Math.PI*0.9), talk=amp>0.08?amp:0;
   const sq=1+0.025*Math.sin(t*2*Math.PI*1.8)+0.03*talk, hop=s.gesture==='jump'?Math.max(0,Math.sin(ls*6))*60*Math.exp(-ls*0.8):0;
-  const chx=300, chy=1000-10*bob-hop;
+  const s0=T.scenes.find(x=>x.stopper), stopEnd=s0?s0.end:-9; const stopDrop=t<stopEnd?90:90*Math.exp(-(t-stopEnd)*5); const chx=300, chy=1000+stopDrop-10*bob-hop;
   $('char').setAttribute('transform',`translate(${chx} ${chy}) rotate(${2.5*Math.sin(t*1.3)}) scale(${0.95*sq} ${0.95/sq})`);
   $('shadow').setAttribute('rx',150-hop*0.6+6*bob); $('shadow').setAttribute('cy',1352);
   $('leaf').setAttribute('transform',`rotate(${10*Math.sin(t*2.6)} 0 -240)`); $('head').setAttribute('transform',`translate(${4*Math.sin(t*1.7)},${-300+6*bob}) rotate(${3*Math.sin(t*1.5)+(gest==='think'?-6:0)}) scale(0.78)`);

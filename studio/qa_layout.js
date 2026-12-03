@@ -18,7 +18,7 @@ const { chromium } = require('playwright'); const fs = require('fs'), path = req
       const vis = el => { if (!el) return false; const s = getComputedStyle(el); const b = el.getBoundingClientRect();
         return s.display !== 'none' && s.visibility !== 'hidden' && parseFloat(s.opacity || 1) > 0.35 && b.width > 2 && b.height > 2; };
       const box = el => { const b = el.getBoundingClientRect(); return [b.left, b.top, b.right, b.bottom]; };
-      const o = {}; for (const id of overlays) { const el = document.getElementById(id); if (vis(el)) o[id] = { box: box(el), over: el.scrollWidth > el.clientWidth + 4 }; }
+      const o = {}; for (const id of overlays) { let el = document.getElementById(id); if (id === 'big' && el && el.querySelector('span')) el = el.querySelector('span'); if (vis(el)) o[id] = { box: box(el), over: el.scrollWidth > el.clientWidth + 4 }; }
       const h = document.getElementById(head); const hb = h ? box(h) : null;
       return { o, hb };
     }, { t, overlays, head });
