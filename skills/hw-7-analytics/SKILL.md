@@ -14,7 +14,7 @@ description: H&W analytics. Collects per-post stats for the H&W TikTok account f
      - average watch time, watched full video %
      - new followers from the post, if shown
      - traffic source (For You %)
-2. Save `analytics_YYYY-MM-DD.json` to Google Drive → H&W Studio → **H&W Analytics**:
+2. With the **Google Drive connector**, create `analytics_YYYY-MM-DD.json` in **H&W Analytics** (folder id `1odfGFTn9Aic08K2TkA7VG1ofj29M4v2g`):
    `{"date":…,"followers":N,"followers_gained_7d":N,"profile_views":N,"posts":[{"caption":"…","posted":"…","views":…,"likes":…,"comments":…,"shares":…,"saves":…,"avg_watch_s":…,"completion_pct":…,"new_followers":…,"fyp_pct":…}]}`
 3. Read the numbers off the screen; never estimate. If a number isn't shown, use `null`.
 

@@ -1,35 +1,41 @@
 ---
 name: hw-6-publish
-description: H&W publisher for the Chromebook (Claude in Chrome). Each morning, finds today's folder in Google Drive (H&W Daily/<date>), downloads the zip to the Chromebook, and schedules every video on the H&W TikTok account in TikTok Studio with its exact caption, AI-generated label on and UK post time - attaching each video directly from Drive (no file picker). YouTube Shorts once connected. Use for "post today's H&W videos".
+description: H&W publisher for the Chromebook (Claude in Chrome + the Google Drive connector). Each morning, uses the Google Drive connector to find today's folder (H&W Daily/<date>) and schedule, and schedules every video on the H&W TikTok account in TikTok Studio with its exact caption, AI-generated label on and UK post time - attaching each video directly from Drive (no file picker). YouTube Shorts once connected. Use for "post today's H&W videos".
 ---
 
 # Skill 6: Publish (runs in Claude in Chrome on the Chromebook)
 
 Account rule: **only the H&W TikTok account** (later, the H&W YouTube channel). If any other account is signed in, stop and say so. Never touch Gaffer Price. Never use Metricool or Canva.
 
-## A. Get today's files
-1. Open Google Drive → H&W Studio → **H&W Daily** → today's date folder.
-2. Download the folder (⋮ → Download) to the Chromebook's Downloads folder. This is the local copy and archive.
-3. Open `schedule_final.json` (or `schedule.json`) and read the posting list: n, file, `drive_id`, caption, `post_uk`.
+## A. Get today's files with the Google Drive connector (already connected in claude.ai)
+Use the **Google Drive connector tools** in this chat. Do not use the Drive website and do not sign up for anything.
+1. Search Drive for the folder named today's date (YYYY-MM-DD) inside **H&W Daily** (folder id `1LFvnN9wd4zK0n5BuyuSDpDOY3KlwqEm8`).
+2. List its files and read `schedule_final.json` (or `schedule.json`) with the connector. That gives the posting list: n, file, `drive_id`, caption, `post_uk`. If a `drive_id` is missing, find it by file name in the folder listing.
+3. Optional local copy: open the folder link in Chrome and choose ⋮ → Download. It isn't needed for posting.
 
-## B. Get a 1-hour Google access pass (read-only, your own account)
-Claude in Chrome can't use the "Open file" window, so videos are attached straight from Drive using a short-lived token. Drive's API site is one of the sites TikTok's page allows.
-1. Go to https://developers.google.com/oauthplayground. In Step 1, type the scope `https://www.googleapis.com/auth/drive.readonly`, then click **Authorize APIs**.
-2. Choose the H&W owner's Google account and allow access. This uses Google's own playground, with read-only access, and the pass expires in 1 hour.
-3. In Step 2, click **Exchange authorization code for tokens**, then copy the **Access token**.
-   - Use it only inside the snippet below.
-   - Never paste it into chat, notes or files.
-   - Get a fresh one if an hour passes.
+## B. Let TikTok's page pull each video from your Drive
+The connector reads files for Claude, but it can't hand a video to TikTok's upload page; the page has to fetch the video itself. TikTok's page is allowed to fetch from Google's Drive servers, so the snippet below fetches the file using the Google login already in this Chrome browser. There's no token and no developer sign-up.
+- **Method 1 (default):** browser Google login, `MODE = 'cookie'`.
+- **Method 2 (only if method 1 returns `FETCH_BLOCKED` or `FETCH_HTTP_4xx` for every video):** a 1-hour read-only access token from https://developers.google.com/oauthplayground.
+  1. Step 1 scope: `https://www.googleapis.com/auth/drive.readonly`.
+  2. Click **Authorize APIs**, then **Exchange authorization code for tokens**.
+  3. Copy the access token.
+  4. Ignore any "Google Developer Program" sign-up banner. It isn't needed; close it.
+  5. Set `MODE = 'token'`.
+  6. Never paste the token into chat or files.
 
 ## C. Upload and schedule each video in TikTok Studio (https://www.tiktok.com/tiktokstudio/upload)
-For each video, in order, run this in the upload page with the JavaScript tool. Put in the `drive_id`, the file name and the token:
+For each video, in order, run this in the upload page with the JavaScript tool. Put in the `drive_id` and the file name. Leave the third value empty for method 1.
 ```js
 (async (id, name, token) => {
   let blob;
   try {
-    const r = await fetch('https://www.googleapis.com/drive/v3/files/' + id + '?alt=media', { headers: { Authorization: 'Bearer ' + token } });
-    if (!r.ok) return 'FETCH_HTTP_' + r.status + (r.status === 401 ? ' (token expired - get a new one)' : '');
+    const r = token
+      ? await fetch('https://www.googleapis.com/drive/v3/files/' + id + '?alt=media', { headers: { Authorization: 'Bearer ' + token } })
+      : await fetch('https://drive.usercontent.google.com/download?id=' + id + '&export=download&confirm=t', { credentials: 'include' });
+    if (!r.ok) return 'FETCH_HTTP_' + r.status + (token && r.status === 401 ? ' (token expired - get a new one)' : '');
     blob = await r.blob();
+    if (blob.size < 100000 || !/video|octet/.test(blob.type)) return 'NOT_A_VIDEO (' + blob.type + ', ' + blob.size + ' bytes) - switch to method 2';
   } catch (e) { return 'FETCH_BLOCKED: ' + e.message; }
   const file = new File([blob], name, { type: 'video/mp4', lastModified: Date.now() });
   const docs = [document];
@@ -46,7 +52,7 @@ For each video, in order, run this in the upload page with the JavaScript tool. 
     return 'ATTACHED ' + name + ' (' + blob.size + ' bytes)';
   }
   return 'NO_FILE_INPUT';
-})('DRIVE_ID', 'FILE_NAME.mp4', 'ACCESS_TOKEN')
+})('DRIVE_ID', 'FILE_NAME.mp4', '' /* method 2: put the access token here */)
 ```
 Then, for each video:
 1. Wait about 10 seconds and take a screenshot to confirm the video is processing.
@@ -63,8 +69,8 @@ If the snippet returns anything other than `ATTACHED`:
 If TikTok shows a limit or warning, stop and record it.
 
 ## D. Report back (needed by skills 7 and 8)
-Create `publish_DATE.json` in Google Drive → H&W Studio → **H&W Analytics**:
-`{"date":…,"results":[{"n":1,"file":…,"status":"scheduled|failed","post_uk":…,"error":"…"}],"warnings":[…]}`
+With the **Google Drive connector**, create `publish_DATE.json` in **H&W Analytics** (folder id `1odfGFTn9Aic08K2TkA7VG1ofj29M4v2g`). Record which method worked:
+`{"date":…,"results":[{"n":1,"file":…,"status":"scheduled|failed","post_uk":…,"error":"…"}],"warnings":[…],"method":"cookie|token"}`
 
 ## YouTube Shorts (when the H&W channel exists and is connected)
 - Do the same at https://studio.youtube.com → Create → Upload, using the same snippet. Title = the first line of the caption (under 100 characters), plus `#Shorts`.
