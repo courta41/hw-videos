@@ -18,9 +18,10 @@ Run this only on videos whose final QA verdict is `pass` (or `fix` with cosmetic
    - Zip them: `cd daily/DATE/out && zip -q -0 ../HW_DATE.zip *` (`-0` because MP4 doesn't compress further).
 3. **Upload to Drive** with the Google Drive connector.
    - Create the folder `DATE` inside **H&W Daily** (`1LFvnN9wd4zK0n5BuyuSDpDOY3KlwqEm8`).
+   - Share that folder as **anyone with the link – reader** with `share_file`. Skill 6's Drive key can only read link-shared files. If sharing is refused, say so in the notify message.
    - Upload each MP4 with `contentMimeType: video/mp4` and `disableConversionToGoogleType: true`. Use a file reference: `base64Content: "sha256:<sha256sum>:<absolute path>"`.
    - Upload `schedule.json` as `application/json`, and the zip as `application/zip`. If the zip is refused for size, skip it: the Chromebook can download the folder as a zip from Drive.
-   - Put each file's Drive ID into `schedule.json` as `drive_id`, then re-upload `schedule.json` (name it `schedule_final.json`).
+   - Put each file's Drive ID into `schedule.json` as `drive_id`, then re-upload `schedule.json` (name it `schedule_final.json`). This is the **only** schedule skill 6 reads. Don't add other schedule files to the folder. `post_uk` must hold the real date and time the post should go out.
 4. **Record.**
    - Commit `daily/DATE/schedule.json` and the QA folder to the repo. Do **not** commit the MP4s or the zip (`.gitignore`).
    - Run `python3 studio/status.py stage package done "Drive: H&W Daily/DATE (10 videos)"`.
