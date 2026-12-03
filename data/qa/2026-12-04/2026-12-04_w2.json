@@ -1,0 +1,26 @@
+{
+ "id": "2026-12-04_w2",
+ "theme": "wealth",
+ "verdict": "pass",
+ "duration": 20.4,
+ "lufs": -15.0,
+ "peak": -1.4,
+ "sync_pct": 100,
+ "issues": [
+  {
+   "severity": "note",
+   "check": "character glitch",
+   "detail": "Character jumps 94px in one frame at 7.93s (3 jumps).",
+   "fix": "Ease the transition (spring/ease) instead of snapping position.",
+   "t": 7.93,
+   "scene": 2
+  },
+  {
+   "severity": "note",
+   "check": "visual",
+   "detail": "Subtitle-vs-voice flags were a QA normaliser gap ('pee' for p).",
+   "fix": "Fixed in qa.py; no re-render needed."
+  }
+ ],
+ "sheet": "2026-12-04_w2_sheet.jpg"
+}

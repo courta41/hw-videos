@@ -1,0 +1,29 @@
+{
+ "updated": "2026-12-03",
+ "skills": {
+  "hw-1-research": {
+   "runs": 2,
+   "failures": 0
+  },
+  "hw-2-create": {
+   "runs": 2,
+   "failures": 0,
+   "note": "batch 2026-12-04: ElevenLabs voice, 0 Kokoro fallback"
+  },
+  "hw-3-review": {
+   "runs": 2,
+   "failures": 0,
+   "qa_pass_first_time": "7/10"
+  },
+  "hw-4-edit": {
+   "runs": 2,
+   "failures": 0,
+   "loops_max": 1
+  },
+  "hw-5-package": {
+   "runs": 2,
+   "failures": 0,
+   "note": "zip >10MB not uploadable via connector"
+  }
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "id": "2026-12-04_w3",
+ "theme": "wealth",
+ "verdict": "pass",
+ "duration": 22.0,
+ "lufs": -15.7,
+ "peak": -1.4,
+ "sync_pct": 100,
+ "issues": [
+  {
+   "severity": "note",
+   "check": "character glitch",
+   "detail": "Character jumps 80px in one frame at 10.27s (1 jumps).",
+   "fix": "Ease the transition (spring/ease) instead of snapping position.",
+   "t": 10.27,
+   "scene": 2
+  },
+  {
+   "severity": "note",
+   "check": "visual",
+   "detail": "Was 24.3s; dropped scene 'Add one pound every week' (kept ElevenLabs clips, renumbered).",
+   "fix": "Fixed: now within length."
+  }
+ ],
+ "sheet": "2026-12-04_w3_sheet.jpg"
+}

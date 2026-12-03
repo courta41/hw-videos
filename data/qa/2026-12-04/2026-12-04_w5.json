@@ -1,0 +1,26 @@
+{
+ "id": "2026-12-04_w5",
+ "theme": "wealth",
+ "verdict": "pass",
+ "duration": 18.6,
+ "lufs": -15.2,
+ "peak": -1.3,
+ "sync_pct": 100,
+ "issues": [
+  {
+   "severity": "note",
+   "check": "character glitch",
+   "detail": "Character jumps 80px in one frame at 2.6s (1 jumps).",
+   "fix": "Ease the transition (spring/ease) instead of snapping position.",
+   "t": 2.6,
+   "scene": 1
+  },
+  {
+   "severity": "note",
+   "check": "visual",
+   "detail": "Payoff 'for all of December' tag covered the stick man's face (big size 150).",
+   "fix": "Fixed: big.size 110, re-rendered and checked frame at 14.2s."
+  }
+ ],
+ "sheet": "2026-12-04_w5_sheet.jpg"
+}
