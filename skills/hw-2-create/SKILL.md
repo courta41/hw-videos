@@ -10,10 +10,14 @@ description: H&W video creator. Turns the day's 10 research briefs (data/researc
 
 ## Write `studio/scripts/<date>.json`
 One file holding `{"videos":[…10…]}`. Ids are `<date>_h1…h5` and `<date>_w1…w5`. Follow `studio/FORMULA.md` exactly:
-- **No intro.** Scene 1 has a `stopper` (3–6 words, wrap one word in `<em>`) plus a `"mood":"surprised"` hook line, 1.5s or less to say.
-- 4–6 scenes. Each scene is one idea of **15 words or fewer**, with exactly one `*key word*`.
+- **No intro.** Scene 1 has a `stopper` (3–6 words, wrap one word in `<em>`) plus a `"mood":"surprised"` hook line.
+- **First-second rules** (3 Dec analytics: viewers left at 0:01 on every video):
+  - The stopper carries a stake for the viewer: a number, a loss or a "you" claim. No soft questions like "Juice counts, right?".
+  - Scene 1's spoken line is **6 words or fewer** (about 1.2s), so the cut to scene 2 lands by 1.2s. Move the explanation to scene 2.
+- 3–4 scenes plus the follow line. Each scene is one idea of **12 words or fewer**, with exactly one `*key word*`.
 - `tease` pill (an open loop), numbered `label`s, a re-hook at about 60%, the **payoff last**, and safety lines as an on-screen `note`.
-- Total 15–22s. Put the comment question in `caption`, never in the voiceover.
+- Total **12–16s**. Put the comment question in `caption`, never in the voiceover.
+- Before rendering, count words: about 2.7 spoken words per second, so a video should total no more than 40 spoken words including the follow line.
 - Use `say` only for pronunciation (numbers → words, "N H S"). The words must otherwise **match `text` exactly**; skill 3 checks this.
 - Product-type videos: `"pick": true` on the scene that names the product *type* (never a brand).
 

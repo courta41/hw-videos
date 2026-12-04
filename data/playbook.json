@@ -18,19 +18,14 @@
   "Generic advice with no number or step ('drink more water', 'save more')",
   "Product-first videos where the product isn't the real fix",
   "Unsourced statistics or figures from blogs",
-  "Investing, credit, loans, crypto; cures/treats/weight-loss wording"
+  "Investing, credit, loans, crypto; cures/treats/weight-loss wording",
+  "Soft question stoppers with no stake (e.g. 'Juice counts, right?'); scene 1 longer than 6 words; videos over 16s"
  ],
  "slots": [
-  "07:00",
-  "08:15",
-  "09:30",
-  "11:00",
-  "12:30",
-  "14:00",
-  "15:30",
-  "17:00",
-  "18:30",
-  "20:00"
+  "12:15",
+  "15:15",
+  "18:15",
+  "21:00"
  ],
  "mix": {
   "value": 0.6,
@@ -39,5 +34,7 @@
  },
  "experiments": [
   "Test 'NHS services you're not using' series vs standard tips on follow rate (3 posts each)"
- ]
+ ],
+ "max_posts_per_day": 4,
+ "slots_note": "4 Dec 2026: cut from 10 to 4 a day after 3 Dec analytics (distribution stopped after ~6 posts; viewers left at 0:01). Times are provisional; update from analytics once posts get 100+ views."
 }

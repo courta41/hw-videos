@@ -3,9 +3,12 @@
 Every video must hit three targets. No intros, no "Hi, I'm…". Open on the hook.
 
 ## 1. Stop the scroll (0–1.5s)
-- **`stopper`**: 3–6 huge words on screen from frame 0, shaking and punching in. An impact sound plays on frame 0.
+**Why this is strict:** analytics for 3 Dec showed most viewers left at **0:01** on every video (average watch 4–7s, 4–10% watched to the end). The old openings were a question banner plus a static character, and nothing changed on screen for 2.5s.
+- **`stopper`**: 3–6 huge words on screen from frame 0, shaking and punching in. An impact sound plays on frame 0. It sits below TikTok's header (240px from the top), not in the top band.
+- The stopper must carry a **stake for the viewer**: a number, a loss or a "you" claim ("You're binning *£X* a year", "*3 glasses* = 1 portion"), with the real sourced number in place of X. A soft question with nothing at stake ("Juice counts, right?") is not allowed.
+- **Scene 1 is the hook only:** at most 6 spoken words, finished by **1.2s**, so the cut to scene 2 (new card, whoosh, camera punch) lands by 1.2s. The full explanation starts in scene 2.
 - The character opens with a **surprised** face and both arms up.
-- The first spoken line delivers the hook in 1.5s or less. Use one of these patterns:
+- The first spoken word starts at 0.0–0.2s. Use one of these patterns:
   - **Call-out:** "Your laptop is wrecking your neck."
   - **Symptom question:** "Tired all winter?" / "Do you crave ice?"
   - **Surprising fact:** "Your 3pm coffee is still awake at bedtime."
@@ -28,7 +31,7 @@ Every video must hit three targets. No intros, no "Hi, I'm…". Open on the hook
 - **Re-hook** about 60% of the way through: "But #3 is the one everyone misses…"
 - Something changes on screen every 2–3s, which the renderer handles: new card, whoosh, camera punch, caption pop.
 - Each scene is one idea and at most 15 words. Mark one key word per line with `*word*` and it gets highlighted.
-- Total length **15–22s**. Every line gets straight to the point, with no setup sentences.
+- Total length **12–16s**, follow line included (the 3 Dec videos ran about 24s). Use 4 scenes at most, plus the follow line. Every line gets straight to the point, with no setup sentences.
 - **Payoff last:** the teased item is the final fact. Nothing comes after it except the follow line.
 - Safety lines ("ask your GP", "short spells only") go on screen as a **`note`**, not as an extra spoken line.
 - End with a short spoken **"Follow for a daily health tip!"** (about 1.5s).

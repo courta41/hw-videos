@@ -26,7 +26,7 @@ description: H&W research director. Each morning, researches the top trending UK
    - About 25% problem → product-type ("H&W PICK ⭐").
    - About 15% series hooks that make people follow ("Day 3 of saving £1,000 by Christmas", "Part 2 tomorrow"). A series is the strongest follow driver; always run at least 1 health and 1 wealth series.
 4. **Learn from analytics:** for each past post compute `follow_rate = follows/views` and `completion`. Topics or hooks in the top quartile get a follow-up or "part 2". Anything in the bottom quartile for 2 posts gets dropped. Record the reasons.
-5. **Write 10 briefs** that pass the usefulness test below. Each brief must include: one-line takeaway, value_score, official sources, theme, series (if any), target product category, hook pattern, a 3–6 word stopper, 4–5 beat outline, payoff, caption question, 3–6 hashtags, suggested posting slot and why (evidence).
+5. **Write 10 briefs** (only 4 are posted each day; skill 5 banks the rest, so rank them strongest first and give each a hook with a clear stake for the viewer: a number, a loss or a "you" claim, never a soft question) that pass the usefulness test below. Each brief must include: one-line takeaway, value_score, official sources, theme, series (if any), target product category, hook pattern, a 3–6 word stopper, 4–5 beat outline, payoff, caption question, 3–6 hashtags, suggested posting slot and why (evidence).
 
 ## Usefulness test (every brief must pass all 5, or it is replaced)
 Followers come from videos people **save and share** because they learned something they can use today. Score each brief 0/1 on:
