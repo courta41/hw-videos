@@ -16,8 +16,9 @@ cd studio && python3 qa.py scripts/DATE.json ../daily/DATE/renders ../data/qa/DA
 - **Subtitle sync.** Caption words must start while the voice is speaking (target 85% or more).
 - **Layout.** Any overlay (stopper, label, note, pick tag, big number, captions) covering more than 25% of the character's face; overlays overlapping each other; text cut off or off-screen.
 - **Character glitches.** The head moving more than 45px in one frame (snapping or teleporting), and frozen picture for 1.2s or more.
-- **Media.** 1080×1920, 13–24s, audio present, loudness about -14 LUFS (fix if outside -18 to -9), peaks under -0.3 dBFS, no black frames.
+- **Media.** 1080×1920, 11–17s (target 12–16s), audio present, loudness about -14 LUFS (fix if outside -18 to -9), peaks under -0.3 dBFS, no black frames.
 - **Caption.** Must contain a question and 3–6 hashtags. The video must have a stopper.
+- **Hook.** Scene 1 spoken line of 6 words or fewer → otherwise `fix`. A stopper that is a question with no number, £, % or "you" → `note` (judge it in step 2).
 
 ## 2. Look at it yourself (required)
 - Open every `<id>_sheet.jpg` with the Read tool. It shows one frame per scene.
@@ -29,7 +30,7 @@ cd studio && python3 qa.py scripts/DATE.json ../daily/DATE/renders ../data/qa/DA
   - facts that aren't NHS-accurate
   - character pose that doesn't fit the line
   - text that's hard to read
-  - a hook that wouldn't stop a scroll
+  - a hook that wouldn't stop a scroll: look at the first 2 frames of the sheet. Is there a clear stake for the viewer, and does the picture change within about 1.5s? If not, `fix`.
 - Add those to the issue list with `"severity"` (block | fix | note), `"check":"visual"`, `"detail"` and `"fix"`.
 
 ## 3. Output

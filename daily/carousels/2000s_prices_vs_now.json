@@ -1,0 +1,14 @@
+{
+  "theme": "wealth",
+  "footer": "Sources: Royal Mail · HM Land Registry/ONS (UK HPI) · finder.com price tracker · press reports (Freddo) · Not financial advice",
+  "caption": "2000s prices vs now 😳 Which one shocked you most? 👇 #2000s #costofliving #moneytips #ukmoney #savingmoney",
+  "slides": [
+    {"type": "cover", "kicker": "THEN vs NOW", "title": "2000s prices vs *today*", "sub": "UK prices, early 2000s vs now", "tease": "#5 hurts the most 👀"},
+    {"type": "compare", "n": 1, "item": "Freddo", "emoji": "🐸", "then": "10p", "then_label": "2005", "now": "30–35p", "now_label": "Now", "badge": "3×+", "note": "It stayed at 10p until 2005. Some shops now charge even more."},
+    {"type": "compare", "n": 2, "item": "1st class stamp", "emoji": "✉️", "then": "30p", "then_label": "April 2005", "now": "£1.80", "now_label": "April 2026", "badge": "6×", "note": "Eight price rises since 2020 alone."},
+    {"type": "compare", "n": 3, "item": "Pint of milk", "emoji": "🥛", "then": "34p", "then_label": "2000", "now": "65p", "now_label": "2024", "badge": "~2×", "note": "Shop around: own-brand milk is often the cheapest."},
+    {"type": "compare", "n": 4, "item": "Loaf of bread", "emoji": "🍞", "then": "52p", "then_label": "2000", "now": "£1.40", "now_label": "2024", "badge": "2.7×", "note": "Freeze half a loaf so none goes in the bin."},
+    {"type": "compare", "n": 5, "item": "Average UK home", "emoji": "🏠", "then": "£86k", "then_label": "2000", "now": "£273k", "now_label": "July 2026", "badge": "3×+", "note": "UK average price, all property types."},
+    {"type": "end", "title": "So what?", "body": "Prices creep up every year. The *small* stuff adds up fastest, so track your everyday spends for one week and see where it goes.", "cta": "Which one shocked you? 👇", "follow": "Follow for daily money tips!"}
+  ]
+}

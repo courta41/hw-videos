@@ -69,6 +69,14 @@ def qa_video(script, mp4, tlp, voice_wav, qa_dir):
         issue(iss, "fix", "caption", f"{len(tags)} hashtags (aim for 3–6).", "Use 3–6 niche hashtags.")
     if not script["scenes"][0].get("stopper"):
         issue(iss, "fix", "hook", "No on-screen stopper in the first second.", "Add a 3–6 word 'stopper'.")
+    else:
+        s0 = script["scenes"][0]
+        spoken0 = [w for w in re.sub(r"<[^>]+>|\*", " ", s0.get("say") or s0.get("text", "")).split() if re.search(r"\w", w)]
+        if len(spoken0) > 6:
+            issue(iss, "fix", "hook", f"Scene 1 says {len(spoken0)} words; the cut to scene 2 must land by about 1.2s.", "Cut scene 1 to 6 words or fewer and move the rest to scene 2.")
+        stop_txt = re.sub(r"<[^>]+>", "", s0["stopper"])
+        if "?" in stop_txt and not re.search(r"\d|£|%|\byou", stop_txt, re.I):
+            issue(iss, "note", "hook", f"Stopper '{stop_txt}' is a soft question with no stake.", "Use a number, a loss or a 'you' claim.")
 
     # ---------- media basics ----------
     pr = json.loads(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration:stream=width,height,r_frame_rate,codec_type",
@@ -77,8 +85,8 @@ def qa_video(script, mp4, tlp, voice_wav, qa_dir):
     v = [s for s in pr["streams"] if s["codec_type"] == "video"][0]
     if (v["width"], v["height"]) != (1080, 1920):
         issue(iss, "block", "format", f"Resolution {v['width']}x{v['height']}", "Render at 1080x1920.")
-    if not 13 <= dur <= 24:
-        issue(iss, "fix", "length", f"Video is {dur:.1f}s (target 15–22s).", "Trim or add a line.")
+    if not 11 <= dur <= 17:
+        issue(iss, "fix", "length", f"Video is {dur:.1f}s (target 12–16s; 3 Dec videos at ~24s lost viewers at 0:01).", "Cut scenes/words: max 4 scenes, about 40 spoken words.")
     if not [s for s in pr["streams"] if s["codec_type"] == "audio"]:
         issue(iss, "block", "audio", "No audio track.", "Re-render.")
 
