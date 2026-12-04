@@ -1,0 +1,524 @@
+{
+ "videos": [
+  {
+   "id": "2026-12-04_h6",
+   "palette": 4,
+   "title": "NHS services you're not using: Part 1",
+   "titleHighlight": [
+    "Part 1"
+   ],
+   "tease": "#7 surprises people 👀",
+   "scenes": [
+    {
+     "text": "Sore throat or earache? You might *not* need a GP appointment.",
+     "stopper": "Can't get a <em>GP</em> appointment? 📞",
+     "icon": "phone",
+     "mood": "surprised",
+     "gesture": "up"
+    },
+    {
+     "text": "In England, Pharmacy First lets pharmacists treat *seven* common conditions.",
+     "say": "In England, Pharmacy First lets pharmacists treat seven common conditions.",
+     "icon": "pill",
+     "label": "PHARMACY FIRST",
+     "mood": "happy",
+     "gesture": "point"
+    },
+    {
+     "text": "Sinusitis, sore throat, earache, infected *insect bites*...",
+     "icon": "check",
+     "label": "1 – 4",
+     "mood": "happy",
+     "gesture": "explain"
+    },
+    {
+     "text": "...impetigo, shingles, and *UTIs* in women aged 16 to 64.",
+     "say": "impetigo, shingles, and U T Is in women aged sixteen to sixty four.",
+     "icon": "check",
+     "label": "5 – 7",
+     "mood": "think",
+     "gesture": "point"
+    },
+    {
+     "text": "Just walk into a pharmacy. *No* appointment needed.",
+     "icon": "star",
+     "label": "TODAY",
+     "note": "Age limits apply · usual prescription charges",
+     "mood": "excited",
+     "gesture": "point"
+    }
+   ],
+   "caption": "NHS services you're not using, Part 1 💊 Did you know pharmacists can do this? 👇 Part 2 tomorrow. Source: NHS #pharmacyfirst #nhs #healthtips #ukhealth #didyouknow",
+   "product": "(value) NHS service"
+  },
+  {
+   "id": "2026-12-04_h7",
+   "palette": 2,
+   "title": "7 nights to better sleep: Night 1",
+   "titleHighlight": [
+    "Night 1"
+   ],
+   "tease": "Work out your time ⏰",
+   "scenes": [
+    {
+     "text": "That afternoon coffee could be why you can't *switch off*.",
+     "stopper": "Wired at <em>bedtime</em>? ☕",
+     "icon": "cup",
+     "mood": "surprised",
+     "gesture": "up"
+    },
+    {
+     "text": "The NHS suggests no tea or coffee for *6 hours* before bed.",
+     "say": "The N H S suggests no tea or coffee for six hours before bed.",
+     "icon": "clock",
+     "label": "THE RULE",
+     "mood": "happy",
+     "gesture": "point"
+    },
+    {
+     "text": "Bed at 11? Then your last cuppa is at *5*.",
+     "say": "Bed at eleven? Then your last cuppa is at five.",
+     "icon": "tea",
+     "label": "11PM − 6H",
+     "mood": "think",
+     "gesture": "explain"
+    },
+    {
+     "text": "After that, switch to *decaf* or herbal tea.",
+     "icon": "leaf",
+     "label": "SWAP",
+     "mood": "happy",
+     "gesture": "explain"
+    },
+    {
+     "text": "Tonight: work out your *cut-off* time and stick to it.",
+     "icon": "moon",
+     "label": "NIGHT 1",
+     "mood": "excited",
+     "gesture": "point"
+    }
+   ],
+   "caption": "7 nights to better sleep, Night 1 ☕ What time is your last coffee? 👇 Night 2 tomorrow. Source: NHS Every Mind Matters #sleeptips #sleep #nhs #caffeine #healthtips",
+   "product": "(value) sleep habits"
+  },
+  {
+   "id": "2026-12-04_h8",
+   "palette": 5,
+   "title": "Your juice only counts once",
+   "titleHighlight": [
+    "once"
+   ],
+   "tease": "#3 catches everyone 🧃",
+   "scenes": [
+    {
+     "text": "Three glasses of juice is *not* three of your 5 A Day.",
+     "say": "Three glasses of juice is not three of your five a day.",
+     "stopper": "Juice <em>counts</em>, right? 🧃",
+     "icon": "glass",
+     "mood": "surprised",
+     "gesture": "up"
+    },
+    {
+     "text": "One portion of fruit or veg is *80 grams*. About a handful.",
+     "say": "One portion of fruit or veg is eighty grams. About a handful.",
+     "icon": "apple",
+     "label": "80g",
+     "mood": "happy",
+     "gesture": "point"
+    },
+    {
+     "text": "Dried fruit? Just *30 grams* counts as one.",
+     "say": "Dried fruit? Just thirty grams counts as one.",
+     "icon": "star",
+     "label": "30g DRIED",
+     "mood": "happy",
+     "gesture": "explain"
+    },
+    {
+     "text": "Juice or smoothie: *150ml* counts once a day. However much you drink.",
+     "say": "Juice or smoothie: a hundred and fifty mil counts once a day. However much you drink.",
+     "icon": "glass",
+     "label": "150ml = 1",
+     "mood": "think",
+     "gesture": "think"
+    },
+    {
+     "text": "So make the other four *real* fruit and veg.",
+     "icon": "check",
+     "label": "THE FIX",
+     "mood": "excited",
+     "gesture": "point"
+    }
+   ],
+   "caption": "Your juice only counts once 🧃 Did you know this? 👇 Source: NHS 5 A Day #5aday #healthyeating #nhs #nutrition #healthtips",
+   "product": "(value) healthy eating"
+  },
+  {
+   "id": "2026-12-04_h9",
+   "palette": 0,
+   "title": "Does your coffee count as water?",
+   "titleHighlight": [
+    "coffee"
+   ],
+   "tease": "The answer surprises people ☕",
+   "scenes": [
+    {
+     "text": "Does your coffee count towards your water? *Yes*, it does.",
+     "stopper": "Coffee <em>dehydrates</em> you? 🤔",
+     "icon": "cup",
+     "mood": "surprised",
+     "gesture": "up"
+    },
+    {
+     "text": "The NHS says aim for *6 to 8* glasses of fluid a day.",
+     "say": "The N H S says aim for six to eight glasses of fluid a day.",
+     "icon": "water",
+     "label": "THE NUMBER",
+     "mood": "happy",
+     "gesture": "point"
+    },
+    {
+     "text": "Water, lower fat milk, tea and *coffee* all count.",
+     "icon": "tea",
+     "label": "WHAT COUNTS",
+     "mood": "happy",
+     "gesture": "explain"
+    },
+    {
+     "text": "In winter we feel less thirsty, so it's easy to *fall short*.",
+     "icon": "ice",
+     "label": "WINTER",
+     "mood": "think",
+     "gesture": "think"
+    },
+    {
+     "text": "Easy win: a marked *bottle* on your desk.",
+     "icon": "water",
+     "label": "EASY WIN",
+     "pick": true,
+     "note": "Some health conditions need fluid limits · ask your GP",
+     "mood": "excited",
+     "gesture": "point"
+    }
+   ],
+   "caption": "Does your coffee count as water? ☕ How many drinks have you had today? 👇 Source: NHS #hydration #water #nhs #wellbeing #healthtips",
+   "product": "water bottle with time markers"
+  },
+  {
+   "id": "2026-12-04_h10",
+   "palette": 1,
+   "title": "Winter Body Fix: Part 4",
+   "titleHighlight": [
+    "Part 4"
+   ],
+   "tease": "The test takes 5 seconds 🚶",
+   "scenes": [
+    {
+     "text": "Is your walk *actually* doing anything? Try this test.",
+     "stopper": "Is your walk <em>brisk</em>? 🚶‍♀️",
+     "icon": "walk",
+     "mood": "surprised",
+     "gesture": "up"
+    },
+    {
+     "text": "The NHS says aim for *150 minutes* of moderate activity a week.",
+     "say": "The N H S says aim for a hundred and fifty minutes of moderate activity a week.",
+     "icon": "clock",
+     "label": "THE GOAL",
+     "mood": "happy",
+     "gesture": "point"
+    },
+    {
+     "text": "Moderate means you can *talk*, but you can't sing.",
+     "icon": "check",
+     "label": "THE TEST",
+     "mood": "think",
+     "gesture": "think"
+    },
+    {
+     "text": "Can sing easily? *Speed up* a little.",
+     "icon": "walk",
+     "label": "TOO EASY",
+     "mood": "happy",
+     "gesture": "explain"
+    },
+    {
+     "text": "Today: a *10-minute* brisk walk at lunch. Try the talk test.",
+     "say": "Today: a ten minute brisk walk at lunch. Try the talk test.",
+     "icon": "sun",
+     "label": "TODAY",
+     "mood": "excited",
+     "gesture": "point"
+    }
+   ],
+   "caption": "Winter Body Fix, Part 4 🚶‍♀️ Could you sing on your walk? 👇 Part 5 tomorrow. Source: NHS #walking #winterhealth #nhs #fitnessuk #healthtips",
+   "product": "(value) walking"
+  },
+  {
+   "id": "2026-12-04_w6",
+   "style": "stick",
+   "title": "Money you might be missing: Part 1",
+   "titleHighlight": [
+    "Part 1"
+   ],
+   "tease": "It can be backdated 😮",
+   "cta": "Follow for daily money tips!",
+   "scenes": [
+    {
+     "text": "Live alone? You could get *25%* off your council tax.",
+     "say": "Live alone? You could get twenty five percent off your council tax.",
+     "stopper": "Live <em>alone</em>? Read this 🏠",
+     "set": "sofa",
+     "action": "think",
+     "mood": "happy"
+    },
+    {
+     "text": "It's the single person discount, if you're the only *adult* at home.",
+     "set": "sofa",
+     "action": "point",
+     "mood": "happy"
+    },
+    {
+     "text": "On a £2,000 bill, that's *£500* a year.",
+     "say": "On a two thousand pound bill, that's five hundred pounds a year.",
+     "set": "stage",
+     "action": "count",
+     "mood": "think",
+     "big": {
+      "text": "£2,000 × 25%",
+      "sub": "= £500 a year"
+     }
+    },
+    {
+     "text": "Someone moved out? It can start from the day they *left*.",
+     "set": "stage",
+     "action": "shock",
+     "mood": "shock"
+    },
+    {
+     "text": "Apply on your council's *website*. It takes minutes.",
+     "action": "celebrate",
+     "mood": "money",
+     "coins": "in",
+     "note": "Tell your council if another adult moves in"
+    }
+   ],
+   "caption": "Money you might be missing, Part 1 🏠 Did you know about this? 👇 Part 2 tomorrow. Source: your council #counciltax #moneytips #ukmoney #livingalone #savingmoney",
+   "product": "(value) entitlement"
+  },
+  {
+   "id": "2026-12-04_w7",
+   "style": "stick",
+   "title": "Christmas on a budget: Part 3",
+   "titleHighlight": [
+    "Part 3"
+   ],
+   "tease": "The weekly cost 😬",
+   "cta": "Follow for daily money tips!",
+   "scenes": [
+    {
+     "text": "A family of four bins about *£1,000* of food a year.",
+     "say": "A family of four bins about one thousand pounds of food a year.",
+     "stopper": "Binning <em>£1,000</em> a year? 🗑️",
+     "set": "kitchen",
+     "action": "shock",
+     "mood": "shock"
+    },
+    {
+     "text": "That's around *£19* every single week.",
+     "say": "That's around nineteen pounds every single week.",
+     "set": "stage",
+     "action": "count",
+     "mood": "think",
+     "big": {
+      "text": "£1,000 ÷ 52",
+      "sub": "≈ £19 a week"
+     }
+    },
+    {
+     "text": "Christmas is peak waste. So plan *leftovers* before you shop.",
+     "set": "kitchen",
+     "action": "point",
+     "mood": "think"
+    },
+    {
+     "text": "Freeze extra turkey and veg on *Boxing Day*.",
+     "set": "kitchen",
+     "action": "drop",
+     "mood": "happy"
+    },
+    {
+     "text": "Best before is about *quality*. Use by is about safety.",
+     "action": "celebrate",
+     "mood": "money",
+     "coins": "in",
+     "note": "Source: WRAP 2021/22"
+    }
+   ],
+   "caption": "Christmas on a budget, Part 3 🎄 What do you do with leftovers? 👇 Part 4 tomorrow. Source: WRAP #christmasonabudget #foodwaste #moneytips #ukmoney #leftovers",
+   "product": "(value) food waste"
+  },
+  {
+   "id": "2026-12-04_w8",
+   "style": "stick",
+   "title": "Married? Check this tax perk",
+   "titleHighlight": [
+    "tax perk"
+   ],
+   "tease": "You can backdate it 👀",
+   "cta": "Follow for daily money tips!",
+   "scenes": [
+    {
+     "text": "Married couples could be missing up to *£252* a year.",
+     "say": "Married couples could be missing up to two hundred and fifty two pounds a year.",
+     "stopper": "Married? <em>Check</em> this 💍",
+     "set": "sofa",
+     "action": "think",
+     "mood": "happy"
+    },
+    {
+     "text": "It's called Marriage Allowance. One partner earns under *£12,570*.",
+     "say": "It's called Marriage Allowance. One partner earns under twelve thousand five hundred and seventy pounds.",
+     "set": "stage",
+     "action": "point",
+     "mood": "think"
+    },
+    {
+     "text": "They pass *£1,260* of allowance to a basic rate partner.",
+     "say": "They pass twelve hundred and sixty pounds of allowance to a basic rate partner.",
+     "action": "count",
+     "mood": "think",
+     "big": {
+      "text": "£1,260 × 20%",
+      "sub": "= £252 a year"
+     }
+    },
+    {
+     "text": "You can also *backdate* it to April 2022.",
+     "say": "You can also backdate it to April twenty twenty two.",
+     "action": "shock",
+     "mood": "shock"
+    },
+    {
+     "text": "Search *Marriage Allowance* on GOV.UK. It's free to apply.",
+     "action": "celebrate",
+     "mood": "money",
+     "coins": "rain",
+     "note": "Civil partners too · check you qualify on GOV.UK"
+    }
+   ],
+   "caption": "Married? Check this tax perk 💍 Did you know about Marriage Allowance? 👇 Source: GOV.UK #marriageallowance #moneytips #ukmoney #tax #savingmoney",
+   "product": "(value) entitlement"
+  },
+  {
+   "id": "2026-12-04_w9",
+   "style": "stick",
+   "title": "Do this on 1 January",
+   "titleHighlight": [
+    "1 January"
+   ],
+   "tease": "Takes 30 seconds 📸",
+   "cta": "Follow for daily money tips!",
+   "scenes": [
+    {
+     "text": "Energy prices go up *26%* on the 1st of January.",
+     "say": "Energy prices go up twenty six percent on the first of January.",
+     "stopper": "Bills up <em>26%</em> in January ⚡",
+     "set": "sofa",
+     "action": "shock",
+     "mood": "shock"
+    },
+    {
+     "text": "Ofgem's cap for a typical home goes to *£2,166* a year.",
+     "say": "Ofgem's cap for a typical home goes to two thousand one hundred and sixty six pounds a year.",
+     "set": "stage",
+     "action": "count",
+     "mood": "think",
+     "big": {
+      "count": [
+       1723,
+       2166
+      ],
+      "prefix": "£",
+      "sub": "typical home, a year"
+     }
+    },
+    {
+     "text": "So take a photo of your *meter* on New Year's Day.",
+     "set": "kitchen",
+     "action": "point",
+     "mood": "think"
+    },
+    {
+     "text": "Then send the reading to your supplier *straight* away.",
+     "set": "kitchen",
+     "action": "drop",
+     "mood": "happy"
+    },
+    {
+     "text": "Now December energy is billed at December *prices*.",
+     "action": "celebrate",
+     "mood": "money",
+     "coins": "in",
+     "note": "Smart meter? It sends readings itself"
+    }
+   ],
+   "caption": "Do this on 1 January 📸 Have you got a smart meter? 👇 Source: Ofgem #energybills #pricecap #moneytips #ukmoney #costofliving",
+   "product": "(value) energy bills"
+  },
+  {
+   "id": "2026-12-04_w10",
+   "style": "stick",
+   "title": "The kettle habit",
+   "titleHighlight": [
+    "kettle"
+   ],
+   "tease": "The yearly saving ☕",
+   "cta": "Follow for daily money tips!",
+   "scenes": [
+    {
+     "text": "You're probably boiling *twice* the water you need.",
+     "stopper": "Stop <em>filling</em> the kettle ☕",
+     "set": "kitchen",
+     "action": "point",
+     "mood": "happy"
+    },
+    {
+     "text": "Every extra cup you boil is energy you *pay* for.",
+     "set": "kitchen",
+     "action": "shrug",
+     "mood": "think"
+    },
+    {
+     "text": "Only boil what you need. Use your *mug* to measure.",
+     "set": "kitchen",
+     "action": "drop",
+     "mood": "happy"
+    },
+    {
+     "text": "The Energy Saving Trust says that saves about *£10* a year.",
+     "say": "The Energy Saving Trust says that saves about ten pounds a year.",
+     "set": "stage",
+     "action": "count",
+     "mood": "think",
+     "big": {
+      "count": [
+       0,
+       10
+      ],
+      "prefix": "£",
+      "sub": "a year"
+     }
+    },
+    {
+     "text": "Small habit, zero cost. Pair it with *tomorrow's* tip.",
+     "action": "celebrate",
+     "mood": "money",
+     "coins": "in"
+    }
+   ],
+   "caption": "The kettle habit ☕ Do you fill it to the top? 👇 Source: Energy Saving Trust #energysaving #moneytips #ukmoney #kettle #costofliving",
+   "product": "(value) energy habits"
+  }
+ ]
+}

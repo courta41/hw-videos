@@ -1,0 +1,159 @@
+{
+ "date": "2026-12-04",
+ "products": [
+  {
+   "name": "electric heated throw",
+   "trend": "#1 UK TikTok Shop product (Cruva, 30 days to 20 Nov 2026); already covered in Winter Body Fix Part 3",
+   "sources": [
+    "https://cruva.com/blog/viral-tiktok-shop-products"
+   ]
+  },
+  {
+   "name": "water bottle with time markers",
+   "trend": "no ranking data checked today; used as a low-claim pick for the hydration video",
+   "sources": []
+  }
+ ],
+ "insights": [
+  "No analytics yet (no collect run); content follows playbook 'do' list: official-source numbers, series, one takeaway each",
+  "News hook: Ofgem cap rises 26% to £2,166 from 1 Jan 2027 (announced 25 Nov 2026)",
+  "Series continued: Winter Body Fix P4, Christmas on a budget P3; started: NHS services you're not using P1, Money you might be missing P1, 7 nights to better sleep N1",
+  "Avoided alcohol topic for reach (TikTok restricts alcohol content); avoided duplicating yesterday's weekend-sleep and 150-minute videos"
+ ],
+ "briefs": [
+  {
+   "slot": 1,
+   "id": "2026-12-04_h6",
+   "theme": "health",
+   "title": "NHS services you're not using: Part 1",
+   "takeaway": "Walk into a pharmacy for 7 conditions without a GP appointment",
+   "value_score": 5,
+   "sources": [
+    "https://www.nhs.uk/nhs-services/prescriptions-and-pharmacies/pharmacies/how-your-pharmacy-can-help/",
+    "https://staywell-bob.nhs.uk/pharmacy-first/"
+   ],
+   "product": "(value) NHS service",
+   "caption": "NHS services you're not using, Part 1 💊 Did you know pharmacists can do this? 👇 Part 2 tomorrow. Source: NHS #pharmacyfirst #nhs #healthtips #ukhealth #didyouknow"
+  },
+  {
+   "slot": 2,
+   "id": "2026-12-04_h7",
+   "theme": "health",
+   "title": "7 nights to better sleep: Night 1",
+   "takeaway": "Last tea/coffee 6 hours before bed",
+   "value_score": 5,
+   "sources": [
+    "https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/how-to-fall-asleep-faster-and-sleep-better/"
+   ],
+   "product": "(value) sleep habits",
+   "caption": "7 nights to better sleep, Night 1 ☕ What time is your last coffee? 👇 Night 2 tomorrow. Source: NHS Every Mind Matters #sleeptips #sleep #nhs #caffeine #healthtips"
+  },
+  {
+   "slot": 3,
+   "id": "2026-12-04_h8",
+   "theme": "health",
+   "title": "Your juice only counts once",
+   "takeaway": "80g portion; 30g dried; juice max 1 portion (150ml)",
+   "value_score": 5,
+   "sources": [
+    "https://www.nhs.uk/live-well/eat-well/5-a-day/portion-sizes/",
+    "https://www.nhs.uk/live-well/eat-well/5-a-day/5-a-day-what-counts/"
+   ],
+   "product": "(value) healthy eating",
+   "caption": "Your juice only counts once 🧃 Did you know this? 👇 Source: NHS 5 A Day #5aday #healthyeating #nhs #nutrition #healthtips"
+  },
+  {
+   "slot": 4,
+   "id": "2026-12-04_h9",
+   "theme": "health",
+   "title": "Does your coffee count as water?",
+   "takeaway": "6–8 glasses of fluid a day; tea and coffee count",
+   "value_score": 5,
+   "sources": [
+    "https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/eight-tips-for-healthy-eating/"
+   ],
+   "product": "water bottle with time markers",
+   "caption": "Does your coffee count as water? ☕ How many drinks have you had today? 👇 Source: NHS #hydration #water #nhs #wellbeing #healthtips"
+  },
+  {
+   "slot": 5,
+   "id": "2026-12-04_h10",
+   "theme": "health",
+   "title": "Winter Body Fix: Part 4",
+   "takeaway": "Brisk = can talk but not sing; 150 min/week",
+   "value_score": 5,
+   "sources": [
+    "https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-for-adults-aged-19-to-64/"
+   ],
+   "product": "(value) walking",
+   "caption": "Winter Body Fix, Part 4 🚶‍♀️ Could you sing on your walk? 👇 Part 5 tomorrow. Source: NHS #walking #winterhealth #nhs #fitnessuk #healthtips"
+  },
+  {
+   "slot": 6,
+   "id": "2026-12-04_w6",
+   "theme": "wealth",
+   "title": "Money you might be missing: Part 1",
+   "takeaway": "Claim 25% single person council tax discount",
+   "value_score": 5,
+   "sources": [
+    "https://www.brighton-hove.gov.uk/council-tax/council-tax-discounts/single-person-council-tax-discount",
+    "https://www.cambridge.gov.uk/council-tax-discounts-for-people-who-live-alone-or-with-disregarded-people"
+   ],
+   "product": "(value) entitlement",
+   "caption": "Money you might be missing, Part 1 🏠 Did you know about this? 👇 Part 2 tomorrow. Source: your council #counciltax #moneytips #ukmoney #livingalone #savingmoney"
+  },
+  {
+   "slot": 7,
+   "id": "2026-12-04_w7",
+   "theme": "wealth",
+   "title": "Christmas on a budget: Part 3",
+   "takeaway": "Plan leftovers, freeze on Boxing Day; know use-by vs best-before",
+   "value_score": 5,
+   "sources": [
+    "https://data.wrap.ngo/story/the-household-food-waste-study",
+    "https://wrap.ngo/resources/report/household-food-and-drink-waste-united-kingdom-2021-22"
+   ],
+   "product": "(value) food waste",
+   "caption": "Christmas on a budget, Part 3 🎄 What do you do with leftovers? 👇 Part 4 tomorrow. Source: WRAP #christmasonabudget #foodwaste #moneytips #ukmoney #leftovers"
+  },
+  {
+   "slot": 8,
+   "id": "2026-12-04_w8",
+   "theme": "wealth",
+   "title": "Married? Check this tax perk",
+   "takeaway": "Claim Marriage Allowance (£1,260 transfer, up to £252/yr, backdate to 6 Apr 2022)",
+   "value_score": 5,
+   "sources": [
+    "https://www.gov.uk/marriage-allowance"
+   ],
+   "product": "(value) entitlement",
+   "caption": "Married? Check this tax perk 💍 Did you know about Marriage Allowance? 👇 Source: GOV.UK #marriageallowance #moneytips #ukmoney #tax #savingmoney"
+  },
+  {
+   "slot": 9,
+   "id": "2026-12-04_w9",
+   "theme": "wealth",
+   "title": "Do this on 1 January",
+   "takeaway": "Photograph and submit a meter reading on 1 January",
+   "value_score": 5,
+   "sources": [
+    "https://www.ofgem.gov.uk/press-release/energy-price-cap-rise-26-january-2027"
+   ],
+   "product": "(value) energy bills",
+   "caption": "Do this on 1 January 📸 Have you got a smart meter? 👇 Source: Ofgem #energybills #pricecap #moneytips #ukmoney #costofliving"
+  },
+  {
+   "slot": 10,
+   "id": "2026-12-04_w10",
+   "theme": "wealth",
+   "title": "The kettle habit",
+   "takeaway": "Only boil the water you need (~£10/yr)",
+   "value_score": 5,
+   "sources": [
+    "https://energysavingtrust.org.uk/energy-efficiency-kitchen-part-one/"
+   ],
+   "product": "(value) energy habits",
+   "caption": "The kettle habit ☕ Do you fill it to the top? 👇 Source: Energy Saving Trust #energysaving #moneytips #ukmoney #kettle #costofliving"
+  }
+ ]
+}

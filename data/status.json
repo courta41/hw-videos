@@ -11,33 +11,33 @@
  "stages": {
   "analytics": {
    "state": "done",
-   "summary": "No analytics files in Drive yet - nothing to analyse",
-   "updated": "2026-12-03T11:39:11Z"
+   "summary": "No analytics yet (collect not started). Publish reports: batch 12-03 8 scheduled, 2 failed (07 plants, 10 own-brand: 'video not in Drive folder'); batch 12-03b all 10 posted/scheduled",
+   "updated": "2026-12-04T05:11:54Z"
   },
   "research": {
    "state": "done",
-   "summary": "10 briefs · top product: heated throw · series: Winter Body Fix P3, Christmas on a budget P2",
-   "updated": "2026-12-03T11:19:32Z"
+   "summary": "10 briefs, all value 5/5 with official sources · news hook: price cap +26% from 1 Jan · 3 new series",
+   "updated": "2026-12-04T05:13:38Z"
   },
   "create": {
-   "state": "done",
-   "summary": "10/10 rendered · ElevenLabs voice (designed H&W voices), no Kokoro fallback",
-   "updated": "2026-12-03T11:32:22Z"
+   "state": "running",
+   "summary": "Rendering 10 videos with ElevenLabs voices (2,966 credits, 1 take each)",
+   "updated": "2026-12-04T05:18:20Z"
   },
   "review": {
-   "state": "done",
-   "summary": "10/10 pass · sheets viewed · stick jumps cosmetic",
-   "updated": "2026-12-03T11:37:50Z"
+   "state": "waiting",
+   "summary": "",
+   "updated": "2026-12-04T05:11:53Z"
   },
   "edit": {
-   "state": "done",
-   "summary": "3 fixed (w3 trimmed, w5 set+overlay, qa.py LED/pee) · 0 dropped",
-   "updated": "2026-12-03T11:37:50Z"
+   "state": "waiting",
+   "summary": "",
+   "updated": "2026-12-04T05:11:53Z"
   },
   "package": {
-   "state": "done",
-   "summary": "Drive: H&W Daily/2026-12-03b (10 videos + schedule_today.json, posting today from 13:00)",
-   "updated": "2026-12-03T11:39:11Z"
+   "state": "waiting",
+   "summary": "",
+   "updated": "2026-12-04T05:11:53Z"
   },
   "publish": {
    "state": "done",
@@ -52,77 +52,76 @@
  },
  "videos": [
   {
-   "id": "2026-12-04_h1",
+   "id": "2026-12-04_h6",
    "theme": "health",
-   "stage": "scheduled",
-   "updated": "2026-12-03T11:39:11Z",
-   "verdict": "pass"
+   "stage": "brief",
+   "updated": "2026-12-04T05:13:39Z"
   },
   {
-   "id": "2026-12-04_h2",
+   "id": "2026-12-04_w6",
+   "theme": "wealth",
+   "stage": "brief",
+   "updated": "2026-12-04T05:13:39Z"
+  },
+  {
+   "id": "2026-12-04_h7",
    "theme": "health",
-   "stage": "scheduled",
-   "updated": "2026-12-03T11:39:11Z",
-   "verdict": "pass"
+   "stage": "brief",
+   "updated": "2026-12-04T05:13:39Z"
   },
   {
-   "id": "2026-12-04_h3",
+   "id": "2026-12-04_w7",
+   "theme": "wealth",
+   "stage": "brief",
+   "updated": "2026-12-04T05:13:39Z"
+  },
+  {
+   "id": "2026-12-04_h8",
    "theme": "health",
-   "stage": "scheduled",
-   "updated": "2026-12-03T11:39:11Z",
-   "verdict": "pass"
+   "stage": "brief",
+   "updated": "2026-12-04T05:13:39Z"
   },
   {
-   "id": "2026-12-04_h4",
+   "id": "2026-12-04_w8",
+   "theme": "wealth",
+   "stage": "brief",
+   "updated": "2026-12-04T05:13:39Z"
+  },
+  {
+   "id": "2026-12-04_h9",
    "theme": "health",
-   "stage": "posted",
-   "updated": "2026-12-03T11:39:11Z",
-   "verdict": "pass"
+   "stage": "brief",
+   "updated": "2026-12-04T05:13:39Z"
   },
   {
-   "id": "2026-12-04_h5",
+   "id": "2026-12-04_w9",
+   "theme": "wealth",
+   "stage": "brief",
+   "updated": "2026-12-04T05:13:39Z"
+  },
+  {
+   "id": "2026-12-04_h10",
    "theme": "health",
-   "stage": "posted",
-   "updated": "2026-12-03T11:39:11Z",
-   "verdict": "pass"
+   "stage": "brief",
+   "updated": "2026-12-04T05:13:39Z"
   },
   {
-   "id": "2026-12-04_w1",
+   "id": "2026-12-04_w10",
    "theme": "wealth",
-   "stage": "scheduled",
-   "updated": "2026-12-03T11:39:11Z",
-   "verdict": "pass"
-  },
-  {
-   "id": "2026-12-04_w2",
-   "theme": "wealth",
-   "stage": "scheduled",
-   "updated": "2026-12-03T11:39:11Z",
-   "verdict": "pass"
-  },
-  {
-   "id": "2026-12-04_w3",
-   "theme": "wealth",
-   "stage": "posted",
-   "updated": "2026-12-03T11:39:11Z",
-   "verdict": "pass"
-  },
-  {
-   "id": "2026-12-04_w4",
-   "theme": "wealth",
-   "stage": "posted",
-   "updated": "2026-12-03T11:39:11Z",
-   "verdict": "pass"
-  },
-  {
-   "id": "2026-12-04_w5",
-   "theme": "wealth",
-   "stage": "posted",
-   "updated": "2026-12-03T11:39:11Z",
-   "verdict": "pass"
+   "stage": "brief",
+   "updated": "2026-12-04T05:13:39Z"
   }
  ],
  "problems": [
+  {
+   "text": "Batch 2026-12-03: videos 07 (30 plants) and 10 (own-brand swap) failed to publish - 'video not in the Drive folder'",
+   "severity": "fix",
+   "skill": "publish",
+   "opened": "2026-12-04T05:11:54Z",
+   "seen": "2026-12-04T05:11:54Z",
+   "status": "open",
+   "count": 1
+  },
   {
    "text": "ElevenLabs voice listing tool unavailable - voices designed instead (ids in playbook)",
    "severity": "note",
@@ -212,6 +211,12 @@
  ],
  "notifications": [
   {
+   "t": "2026-12-04T05:18:20Z",
+   "text": "ElevenLabs credits: about 1,540 of 10,000 left until 9 Dec (today used ~2,970). Tomorrow's run can voice only the hooks; top up or expect the built-in voice for the rest",
+   "severity": "warn",
+   "link": null
+  },
+  {
    "t": "2026-12-03T15:50:00Z",
    "text": "One-time: save the Drive key (skill 6, section 0) so publishing needs no daily token",
    "severity": "action",
@@ -249,6 +254,36 @@
   }
  ],
  "log": [
+  {
+   "t": "2026-12-04T05:18:20Z",
+   "skill": "create",
+   "text": "running: Rendering 10 videos with ElevenLabs voices (2,966 credits, 1 take each)"
+  },
+  {
+   "t": "2026-12-04T05:13:38Z",
+   "skill": "research",
+   "text": "done: 10 briefs, all value 5/5 with official sources · news hook: price cap +26% from 1 Jan · 3 new series"
+  },
+  {
+   "t": "2026-12-04T05:11:54Z",
+   "skill": "research",
+   "text": "running: Official-source fact checks for 10 briefs"
+  },
+  {
+   "t": "2026-12-04T05:11:54Z",
+   "skill": "publish",
+   "text": "problem (fix): Batch 2026-12-03: videos 07 (30 plants) and 10 (own-brand swap) failed to publish - 'video not in the Drive folder'"
+  },
+  {
+   "t": "2026-12-04T05:11:54Z",
+   "skill": "analytics",
+   "text": "done: No analytics yet (collect not started). Publish reports: batch 12-03 8 scheduled, 2 failed (07 plants, 10 own-brand: 'video not in Drive folder'); batch 12-03b all 10 posted/scheduled"
+  },
+  {
+   "t": "2026-12-04T05:11:53Z",
+   "skill": "chief",
+   "text": "Daily run started for 2026-12-04"
+  },
   {
    "t": "2026-12-03T15:45:00Z",
    "skill": "chief",
@@ -500,11 +535,11 @@
    "text": "Daily run started for 2026-12-03"
   }
  ],
- "day": "2026-12-03b",
+ "day": "2026-12-04",
  "run": {
-  "started": "2026-12-03T11:17:30Z",
-  "finished": "2026-12-03T11:39:11Z",
-  "summary": "Batch 2026-12-03b: 10/10 pass, ElevenLabs voices · 5 posted, 5 scheduled tonight"
+  "started": "2026-12-04T05:11:53Z",
+  "finished": null,
+  "summary": ""
  },
- "updated": "2026-12-03T15:45:00Z"
+ "updated": "2026-12-04T05:18:20Z"
 }
