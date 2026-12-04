@@ -20,24 +20,24 @@
    "updated": "2026-12-04T05:13:38Z"
   },
   "create": {
-   "state": "running",
-   "summary": "Rendering 10 videos with ElevenLabs voices (2,966 credits, 1 take each)",
-   "updated": "2026-12-04T05:18:20Z"
+   "state": "done",
+   "summary": "10 videos rendered with ElevenLabs voices (1 take each)",
+   "updated": "2026-12-04T05:40:54Z"
   },
   "review": {
-   "state": "waiting",
-   "summary": "",
-   "updated": "2026-12-04T05:11:53Z"
+   "state": "done",
+   "summary": "QA: 7 pass, 3 fixed (h6 'treat' wording + length, w8 length, unreadable notes, subtitle checker words)",
+   "updated": "2026-12-04T05:40:54Z"
   },
   "edit": {
-   "state": "waiting",
-   "summary": "",
-   "updated": "2026-12-04T05:11:53Z"
+   "state": "done",
+   "summary": "h6 rewritten to 'help with' and 4 scenes; w8 trimmed; note chip made white; qa.py word fixes",
+   "updated": "2026-12-04T05:40:54Z"
   },
   "package": {
-   "state": "waiting",
-   "summary": "",
-   "updated": "2026-12-04T05:11:53Z"
+   "state": "done",
+   "summary": "10 MP4s + schedule_final.json in Drive H&W Daily/2026-12-04 (08:00-20:15, avoids 10:15/13:15/16:15)",
+   "updated": "2026-12-04T05:40:54Z"
   },
   "publish": {
    "state": "done",
@@ -54,65 +54,84 @@
   {
    "id": "2026-12-04_h6",
    "theme": "health",
-   "stage": "brief",
-   "updated": "2026-12-04T05:13:39Z"
+   "stage": "packaged",
+   "updated": "2026-12-04T05:40:54Z",
+   "verdict": "pass"
   },
   {
    "id": "2026-12-04_w6",
    "theme": "wealth",
-   "stage": "brief",
-   "updated": "2026-12-04T05:13:39Z"
+   "stage": "packaged",
+   "updated": "2026-12-04T05:40:54Z",
+   "verdict": "pass"
   },
   {
    "id": "2026-12-04_h7",
    "theme": "health",
-   "stage": "brief",
-   "updated": "2026-12-04T05:13:39Z"
+   "stage": "packaged",
+   "updated": "2026-12-04T05:40:54Z",
+   "verdict": "pass"
   },
   {
    "id": "2026-12-04_w7",
    "theme": "wealth",
-   "stage": "brief",
-   "updated": "2026-12-04T05:13:39Z"
+   "stage": "packaged",
+   "updated": "2026-12-04T05:40:55Z",
+   "verdict": "pass"
   },
   {
    "id": "2026-12-04_h8",
    "theme": "health",
-   "stage": "brief",
-   "updated": "2026-12-04T05:13:39Z"
+   "stage": "packaged",
+   "updated": "2026-12-04T05:40:54Z",
+   "verdict": "pass"
   },
   {
    "id": "2026-12-04_w8",
    "theme": "wealth",
-   "stage": "brief",
-   "updated": "2026-12-04T05:13:39Z"
+   "stage": "packaged",
+   "updated": "2026-12-04T05:40:55Z",
+   "verdict": "pass"
   },
   {
    "id": "2026-12-04_h9",
    "theme": "health",
-   "stage": "brief",
-   "updated": "2026-12-04T05:13:39Z"
+   "stage": "packaged",
+   "updated": "2026-12-04T05:40:54Z",
+   "verdict": "pass"
   },
   {
    "id": "2026-12-04_w9",
    "theme": "wealth",
-   "stage": "brief",
-   "updated": "2026-12-04T05:13:39Z"
+   "stage": "packaged",
+   "updated": "2026-12-04T05:40:55Z",
+   "verdict": "pass"
   },
   {
    "id": "2026-12-04_h10",
    "theme": "health",
-   "stage": "brief",
-   "updated": "2026-12-04T05:13:39Z"
+   "stage": "packaged",
+   "updated": "2026-12-04T05:40:54Z",
+   "verdict": "pass"
   },
   {
    "id": "2026-12-04_w10",
    "theme": "wealth",
-   "stage": "brief",
-   "updated": "2026-12-04T05:13:39Z"
+   "stage": "packaged",
+   "updated": "2026-12-04T05:40:55Z",
+   "verdict": "pass"
   }
  ],
  "problems": [
+  {
+   "text": "Old daily schedule (trig_013RZ...) also ran at 05:11 without Drive/ElevenLabs - duplicate run; owner to confirm pausing it",
+   "severity": "fix",
+   "skill": "chief",
+   "opened": "2026-12-04T05:40:55Z",
+   "seen": "2026-12-04T05:40:55Z",
+   "status": "open",
+   "count": 1
+  },
   {
    "text": "Batch 2026-12-03: videos 07 (30 plants) and 10 (own-brand swap) failed to publish - 'video not in the Drive folder'",
    "severity": "fix",
@@ -128,8 +147,9 @@
    "skill": "create",
    "opened": "2026-12-03T11:39:11Z",
    "seen": "2026-12-03T11:39:11Z",
-   "status": "open",
-   "count": 1
+   "status": "resolved",
+   "count": 1,
+   "resolved": "2026-12-04T05:40:55Z"
   },
   {
    "text": "Stick man jumps ~80-95px at set/pose changes (4 videos)",
@@ -211,6 +231,24 @@
  ],
  "notifications": [
   {
+   "t": "2026-12-04T05:41:10Z",
+   "text": "Skill 5 says share the day folder 'anyone with the link', but the run rule says never share files publicly. Folder left private for now; decide which rule wins (the publisher's token method still works)",
+   "severity": "action",
+   "link": "https://github.com/courta41/hw-videos/blob/main/skills/hw-5-package/SKILL.md"
+  },
+  {
+   "t": "2026-12-04T05:40:55Z",
+   "text": "Today's 10 videos are ready in Drive. Open the H&W Publisher chat and type 'publish'",
+   "severity": "action",
+   "link": "https://drive.google.com/drive/folders/1CUBAPb7l00DKRdBQX50JJ2xlaqdv0uUG"
+  },
+  {
+   "t": "2026-12-04T05:40:55Z",
+   "text": "ElevenLabs credits: about 1,390 left until 9 Dec. Tomorrow can only voice hooks; built-in voice for the rest unless topped up",
+   "severity": "warn",
+   "link": null
+  },
+  {
    "t": "2026-12-04T05:18:20Z",
    "text": "ElevenLabs credits: about 1,540 of 10,000 left until 9 Dec (today used ~2,970). Tomorrow's run can voice only the hooks; top up or expect the built-in voice for the rest",
    "severity": "warn",
@@ -254,6 +292,41 @@
   }
  ],
  "log": [
+  {
+   "t": "2026-12-04T05:40:55Z",
+   "skill": "chief",
+   "text": "Run finished: 2026-12-04: 10 videos packaged to Drive (ElevenLabs voices). Owner: open H&W Publisher chat, type 'publish'. Re-post 12-03 #07 and #10 (failed)."
+  },
+  {
+   "t": "2026-12-04T05:40:55Z",
+   "skill": "chief",
+   "text": "problem (fix): Old daily schedule (trig_013RZ...) also ran at 05:11 without Drive/ElevenLabs - duplicate run; owner to confirm pausing it"
+  },
+  {
+   "t": "2026-12-04T05:40:55Z",
+   "skill": "chief",
+   "text": "resolved: ElevenLabs voice listing tool unavailable - voices designed instead (ids in playbook)"
+  },
+  {
+   "t": "2026-12-04T05:40:54Z",
+   "skill": "package",
+   "text": "done: 10 MP4s + schedule_final.json in Drive H&W Daily/2026-12-04 (08:00-20:15, avoids 10:15/13:15/16:15)"
+  },
+  {
+   "t": "2026-12-04T05:40:54Z",
+   "skill": "edit",
+   "text": "done: h6 rewritten to 'help with' and 4 scenes; w8 trimmed; note chip made white; qa.py word fixes"
+  },
+  {
+   "t": "2026-12-04T05:40:54Z",
+   "skill": "review",
+   "text": "done: QA: 7 pass, 3 fixed (h6 'treat' wording + length, w8 length, unreadable notes, subtitle checker words)"
+  },
+  {
+   "t": "2026-12-04T05:40:54Z",
+   "skill": "create",
+   "text": "done: 10 videos rendered with ElevenLabs voices (1 take each)"
+  },
   {
    "t": "2026-12-04T05:18:20Z",
    "skill": "create",
@@ -538,8 +611,8 @@
  "day": "2026-12-04",
  "run": {
   "started": "2026-12-04T05:11:53Z",
-  "finished": null,
-  "summary": ""
+  "finished": "2026-12-04T05:40:55Z",
+  "summary": "2026-12-04: 10 videos packaged to Drive (ElevenLabs voices). Owner: open H&W Publisher chat, type 'publish'. Re-post 12-03 #07 and #10 (failed)."
  },
- "updated": "2026-12-04T05:18:20Z"
+ "updated": "2026-12-04T05:41:10Z"
 }

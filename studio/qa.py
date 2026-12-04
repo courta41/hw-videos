@@ -12,7 +12,7 @@ import numpy as np, soundfile as sf
 HERE = os.path.dirname(os.path.abspath(__file__))
 BANNED_HEALTH = r"\b(cure[sd]?|treat(s|ment)?|guarantee[sd]?|heals?|detox|prevents?|fat[- ]burn\w*|lose weight|weight loss)\b"
 BANNED_WEALTH = r"\b(invest\w*|crypto\w*|bitcoin|trading|shares|stocks?|loan|credit card|get rich|passive income|guaranteed)\b"
-SAY_FIX = {"NHS": "N H S", "GP": "G P", "LED": "L E D"}
+SAY_FIX = {"NHS": "N H S", "GP": "G P", "LED": "L E D", "UTIs": "U T Is"}
 
 
 def sh(cmd):
@@ -26,7 +26,7 @@ def norm(t):
     return re.sub(r"[^a-z0-9£%]+", " ", t.lower()).strip()
 
 
-NUMW = r"\b(zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety|hundred|thousand|and|pounds?|pence|pee|p|a|point|percent)\b"
+NUMW = r"\b(zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety|hundred|thousand|and|pounds?|pence|pee|p|a|point|percent|ml|mil|first|st)\b"
 
 
 def strip_nums(t):

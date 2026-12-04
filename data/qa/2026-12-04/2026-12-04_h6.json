@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-04_h6",
+  "theme": "health",
+  "verdict": "fix",
+  "duration": 24.1,
+  "lufs": -15.0,
+  "peak": -1.4,
+  "sync_pct": 100,
+  "issues": [
+    {
+      "severity": "fix",
+      "check": "length",
+      "detail": "Video is 24.1s (target 15–22s).",
+      "fix": "Trim or add a line."
+    }
+  ],
+  "sheet": "2026-12-04_h6_sheet.jpg"
+}

@@ -17,27 +17,21 @@
      "gesture": "up"
     },
     {
-     "text": "In England, Pharmacy First lets pharmacists treat *seven* common conditions.",
-     "say": "In England, Pharmacy First lets pharmacists treat seven common conditions.",
+     "text": "In England, Pharmacy First pharmacists can help with *seven* common conditions.",
+     "say": "In England, Pharmacy First pharmacists can help with seven common conditions.",
      "icon": "pill",
-     "label": "PHARMACY FIRST",
+     "label": "NHS SERVICE",
      "mood": "happy",
      "gesture": "point"
     },
     {
-     "text": "Sinusitis, sore throat, earache, infected *insect bites*...",
+     "text": "Sore throat, earache, sinusitis, shingles, impetigo, insect bites and *UTIs*.",
+     "say": "Sore throat, earache, sinusitis, shingles, impetigo, insect bites and U T Is.",
      "icon": "check",
-     "label": "1 – 4",
+     "label": "THE 7",
+     "note": "UTIs: women 16–64 · age limits apply",
      "mood": "happy",
      "gesture": "explain"
-    },
-    {
-     "text": "...impetigo, shingles, and *UTIs* in women aged 16 to 64.",
-     "say": "impetigo, shingles, and U T Is in women aged sixteen to sixty four.",
-     "icon": "check",
-     "label": "5 – 7",
-     "mood": "think",
-     "gesture": "point"
     },
     {
      "text": "Just walk into a pharmacy. *No* appointment needed.",
@@ -396,15 +390,10 @@
     {
      "text": "You can also *backdate* it to April 2022.",
      "say": "You can also backdate it to April twenty twenty two.",
-     "action": "shock",
-     "mood": "shock"
-    },
-    {
-     "text": "Search *Marriage Allowance* on GOV.UK. It's free to apply.",
      "action": "celebrate",
      "mood": "money",
-     "coins": "rain",
-     "note": "Civil partners too · check you qualify on GOV.UK"
+     "note": "Search 'Marriage Allowance' on GOV.UK",
+     "coins": "rain"
     }
    ],
    "caption": "Married? Check this tax perk 💍 Did you know about Marriage Allowance? 👇 Source: GOV.UK #marriageallowance #moneytips #ukmoney #tax #savingmoney",
