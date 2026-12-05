@@ -25,7 +25,7 @@ Script-level fields:
  "timeline":{"stages":["20 MIN","8 HRS","48 HRS","72 HRS"]},
  "cta":"Follow for a daily health tip!","scenes":[…],"caption":"…","product":"…"}
 ```
-- `title` is plain text (no HTML); `titleHighlight` lists the words to colour yellow. Shown on the hook scene only.
+- `title` is plain text (no HTML); `titleHighlight` lists the words to colour yellow. Shown on the hook scene only. It is the stopper for body videos (3–6 words), so no scene `stopper` is needed; QA accepts it.
 - `timeline` is optional: 3–5 short stage names. It draws a progress bar from scene 2 on.
 
 Scene fields (all optional except `text`):
