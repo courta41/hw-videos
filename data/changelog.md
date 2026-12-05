@@ -12,3 +12,6 @@
 - Today's batch is 4 videos (2 health, 2 wealth), not 10. Why: 4/day posting; ElevenLabs credits ~1,400 until 9 Dec; 8 ready videos held as backlog (4 Dec: 2,3,5,7,9,10; 3 Dec: 07, 10).
 - Experiment: 3-scene cuts (15.9-19.1s). Why: viewers leave at 0:01, completion 4-10%.
 - qa.py: SAY_FIX maps GOV.UK -> "gov dot UK" (false positive on w12).
+
+## 2026-12-05 (prototype)
+- New 3D "inside the body" style: `"style": "body"` -> studio/stage_body.html (three.js r170 in studio/vendor). Scenes take `shot` (surface, cells, follicle, dive, care, section, wide), `label` {text, sub, at, side, up}, `fx` ("moist"). Why: owner asked for videos like a 3D medical explainer that got 1.5K shares; AI video costs 1,450-14,000 credits per clip.
