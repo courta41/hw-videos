@@ -1,0 +1,182 @@
+{
+ "videos": [
+  {
+   "id": "proto_body_kp",
+   "style": "body",
+   "series": "Inside your skin",
+   "title": "What are these bumps?",
+   "titleHighlight": [
+    "bumps"
+   ],
+   "cta": "Follow for a daily health tip!",
+   "scenes": [
+    {
+     "text": "Tiny rough bumps on the back of your arms? It's called *keratosis pilaris*.",
+     "say": "Tiny rough bumps on the back of your arms? It's called keratosis pilaris.",
+     "shot": "surface"
+    },
+    {
+     "text": "Your skin makes a tough protein called *keratin*.",
+     "shot": "cells",
+     "label": {
+      "text": "Keratinocytes",
+      "sub": "cells that make keratin",
+      "at": "cells",
+      "side": "right",
+      "up": 260
+     }
+    },
+    {
+     "text": "Too much builds up and *plugs* the hair follicle.",
+     "shot": "follicle",
+     "label": {
+      "text": "Keratin plug",
+      "sub": "blocks the follicle",
+      "at": "plug",
+      "side": "right",
+      "up": 300
+     }
+    },
+    {
+     "text": "That's the bump. It's *harmless*, and very common.",
+     "shot": "dive",
+     "label": {
+      "text": "The bump",
+      "at": "bump",
+      "side": "left",
+      "up": 220
+     }
+    },
+    {
+     "text": "The NHS says: *moisturise*, and use lukewarm water, not hot.",
+     "say": "The N H S says: moisturise, and use lukewarm water, not hot.",
+     "shot": "care",
+     "fx": "moist",
+     "note": "Don't scrub or pick · Source: NHS"
+    }
+   ],
+   "caption": "Inside your skin: keratosis pilaris 🔬 Do you have it? 👇 Source: NHS #keratosispilaris #skincare #nhs #healthtips #ukhealth",
+   "product": "(value) skin",
+   "set": "skin"
+  },
+  {
+   "id": "proto_vessel_quit",
+   "style": "body",
+   "set": "vessel",
+   "series": "Inside your body",
+   "title": "Stop smoking: what happens next",
+   "titleHighlight": [
+    "what happens next"
+   ],
+   "timeline": {
+    "stages": [
+     "20 MIN",
+     "8 HRS",
+     "48 HRS",
+     "72 HRS"
+    ]
+   },
+   "cta": "Follow for a daily health tip!",
+   "scenes": [
+    {
+     "text": "This is your blood the moment you stop smoking.",
+     "shot": "flow",
+     "molecule": "#9aa3ad"
+    },
+    {
+     "text": "After *20 minutes*, your pulse starts returning to normal.",
+     "say": "After twenty minutes, your pulse starts returning to normal.",
+     "shot": "cell",
+     "stage": 0,
+     "counter": "20",
+     "counterSub": "minutes",
+     "molecule": "#9aa3ad",
+     "label": {
+      "text": "Red blood cell",
+      "sub": "carries oxygen",
+      "at": "cell",
+      "side": "right",
+      "up": 260
+     }
+    },
+    {
+     "text": "After *8 hours*, carbon monoxide in your blood halves.",
+     "say": "After eight hours, carbon monoxide in your blood halves.",
+     "shot": "flow",
+     "stage": 1,
+     "counter": "8",
+     "counterSub": "hours",
+     "molecule": "#7fd0ff"
+    },
+    {
+     "text": "After *48 hours*, it's down to a non-smoker's level.",
+     "say": "After forty eight hours, it's down to a non smoker's level.",
+     "shot": "slow",
+     "stage": 2,
+     "counter": "48",
+     "counterSub": "hours"
+    },
+    {
+     "text": "After *72 hours*, breathing often feels easier.",
+     "say": "After seventy two hours, breathing often feels easier.",
+     "shot": "flow",
+     "stage": 3,
+     "counter": "72",
+     "counterSub": "hours",
+     "note": "Free support: search NHS Quit Smoking"
+    }
+   ],
+   "caption": "What happens when you stop smoking ⏱️ Which surprised you? 👇 Source: NHS Better Health #quitsmoking #stopsmoking #nhs #healthtips #ukhealth",
+   "product": "(value) NHS service"
+  },
+  {
+   "id": "proto_eye_2020",
+   "style": "body",
+   "set": "eye",
+   "series": "Inside your body",
+   "title": "Screens all day? Try this",
+   "titleHighlight": [
+    "Try this"
+   ],
+   "cta": "Follow for a daily health tip!",
+   "scenes": [
+    {
+     "text": "Staring at screens all day can leave your eyes *tired* and dry.",
+     "shot": "macro"
+    },
+    {
+     "text": "Up close, the muscles that *focus* your eyes are working hard.",
+     "shot": "angle",
+     "label": {
+      "text": "Iris",
+      "sub": "controls the pupil",
+      "at": "iris",
+      "side": "right",
+      "up": 300
+     }
+    },
+    {
+     "text": "So try the *20-20-20* rule.",
+     "say": "So try the twenty twenty twenty rule.",
+     "shot": "pupil",
+     "fx": "dilate",
+     "label": {
+      "text": "Pupil",
+      "at": "pupil",
+      "side": "left",
+      "up": 320
+     }
+    },
+    {
+     "text": "Every *20 minutes*, look at something 20 feet away, for 20 seconds.",
+     "say": "Every twenty minutes, look at something twenty feet away, for twenty seconds.",
+     "shot": "edge",
+     "fx": "constrict",
+     "note": "Eyes still sore? See an optician"
+    }
+   ],
+   "caption": "The 20-20-20 rule 👀 Will you try it? 👇 Source: NHS eye health advice #eyestrain #screentime #nhs #healthtips #ukhealth",
+   "product": "(value) eye health"
+  }
+ ]
+}

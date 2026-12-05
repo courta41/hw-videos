@@ -125,7 +125,7 @@ def render(script, out_dir):
     if stick: pal = dict(acc="#17924f", hi="#ffd84a")
     body = script.get("style") == "body"
     if body: pal = dict(hi="#ffd84a")
-    tl = dict(stage="stage_body.html" if body else "stage_stick.html" if stick else "stage.html", series=script.get("series"), fps=FPS, total=total, palette=pal, titleHtml=title_html(script["title"], script.get("titleHighlight")),
+    tl = dict(stage="stage_body.html" if body else "stage_stick.html" if stick else "stage.html", series=script.get("series"), set=script.get("set", "skin"), timeline=script.get("timeline"), fps=FPS, total=total, palette=pal, titleHtml=title_html(script["title"], script.get("titleHighlight")),
               tease=script.get("tease"), scenes=scenes, env=[round(float(x), 3) for x in env])
     tlp = os.path.join(out_dir, f"{vid}.timeline.json"); json.dump(tl, open(tlp, "w"))
     mp4 = os.path.join(out_dir, f"{vid}.mp4")

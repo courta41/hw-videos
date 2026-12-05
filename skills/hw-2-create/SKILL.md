@@ -1,6 +1,6 @@
 ---
 name: hw-2-create
-description: H&W video creator. Turns the day's 10 research briefs (data/research/<date>.json) into scripts and renders 5 health videos (peach mascot, voice bf_isabella) and 5 wealth videos (stick man in cartoon sets) with the offline H&W studio. Use for "make today's H&W videos", or as step 2 of the daily H&W run.
+description: H&W video creator. Turns the day's 10 research briefs (data/research/<date>.json) into scripts and renders 5 health videos (peach mascot or 3D "Inside your body", rotating styles) and 5 wealth videos (stick man in cartoon sets) with the offline H&W studio. Use for "make today's H&W videos", or as step 2 of the daily H&W run.
 ---
 
 # Skill 2: Create the day's 10 videos
@@ -31,6 +31,14 @@ One file holding `{"videos":[…10…]}`. Ids are `<date>_h1…h5` and `<date>_w
 - Show the maths on screen, and check every sum with python before writing it.
 - See `studio/scripts/wealth10.json` for 10 worked examples.
 
+**Inside your body video (3D, health)**
+- Add `"style":"body"`, `"set"` (skin | vessel | eye), `"series":"Inside your body"` and `"cta":"Follow for a daily health tip!"`.
+- Scenes take `shot`, `label` {text, sub, at, side, up}, `fx`, `molecule`, and for timeline videos `stage`, `counter`, `counterSub` plus a script-level `timeline.stages`.
+- Shot names, label anchors and topics per set are in **`studio/STYLES.md`**. Worked examples: `studio/scripts/body_examples.json`.
+- Keep it 18–24 s (5 scenes). The same voice and ElevenLabs steps apply.
+
+**Style mix.** Skill 1 sets a `style` (and `set`) on every brief; write the script in that style. If a brief has none, follow the rotation rules in `studio/STYLES.md`: never the same style twice in a row, and at least one body video a day.
+
 ## Voiceover: ElevenLabs connector (default)
 Voiceovers come from the **ElevenLabs connector**. The offline Kokoro voice is only a fallback.
 1. **Voices** are kept in `data/playbook.json` → `voices` (health `kJHPBaweVpSJiD8OuOZY`, wealth `hDAJxS2FDzEX6OyHXWol`, model `eleven_v4`). Always use these; never change them without the owner's OK. (They were designed with `creative_design_voice` + `creative_save_designed_voice` because this connector has no voice-list tool.)
@@ -48,7 +56,7 @@ Voiceovers come from the **ElevenLabs connector**. The offline Kokoro voice is o
    - Notify the owner to reconnect ElevenLabs at https://claude.ai/customize/connectors.
 
 ## Render
-Run from `studio/`. It takes about 4 min per mascot video and about 1 min per stick video, so run them in parallel:
+Run from `studio/`. It takes about 4 min per mascot video, 4–5 min per body video (0.8 s per frame) and about 1 min per stick video. Start body videos first and run them in parallel:
 ```bash
 python3 -c "import json,sys;[print(v['id']) for v in json.load(open('scripts/DATE.json'))['videos']]" \
  | xargs -P 3 -I{} sh -c 'python3 render2.py scripts/DATE.json ../daily/DATE/renders/{} --only {} --voice-dir ../daily/DATE/voice > ../daily/DATE/renders/{}.log 2>&1'
@@ -59,4 +67,4 @@ After each render: `python3 status.py video <id> rendered`. When all are done: `
 ## Do not
 - Use real humans, celebrity likeness, brand logos or copyrighted music.
 - Make medical or financial promises (see skill 1 guardrails).
-- Make the hybrid style. Mascot = health only; stick man = wealth only.
+- Make the hybrid style. Mascot and body = health only; stick man = wealth only.

@@ -1,31 +1,45 @@
 <!doctype html>
 <html><head><meta charset="utf-8">
+<!-- H&W 3D science stage. Sets: skin (cross-section), vessel (bloodstream fly-through), eye (extreme macro).
+     Overlays: hook title, typed labels with leader lines, timeline bar + counter, karaoke captions, note chip. -->
 <style>
   html,body{margin:0;background:#050307}
   #root{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:"Inter Display","Inter",sans-serif;background:#050307}
   canvas{position:absolute;inset:0;width:1080px;height:1920px}
-  #vig{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse 75% 60% at 50% 48%,transparent 40%,rgba(0,0,0,.78) 100%)}
-  #grain{position:absolute;inset:0;pointer-events:none;opacity:.07;mix-blend-mode:overlay}
+  #glow{position:absolute;inset:0;pointer-events:none;mix-blend-mode:screen;opacity:.35}
+  #vig{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse 78% 62% at 50% 46%,transparent 38%,rgba(0,0,0,.82) 100%)}
+  #grain{position:absolute;inset:0;pointer-events:none;opacity:.06;mix-blend-mode:overlay;width:1080px;height:1920px}
   #fade{position:absolute;inset:0;background:#000;opacity:0;pointer-events:none}
   #title{position:absolute;left:60px;right:60px;top:250px;text-align:center;color:#fff;font-weight:900;font-size:104px;line-height:1.02;letter-spacing:-1px;text-transform:uppercase;text-shadow:0 6px 30px rgba(0,0,0,.85),0 2px 4px #000}
   #title b{color:var(--hi)}
-  #series{position:absolute;left:0;right:0;top:150px;text-align:center;font:600 34px "JetBrains Mono",monospace;color:rgba(255,255,255,.8);letter-spacing:6px;text-transform:uppercase}
+  #series{position:absolute;left:0;right:0;top:150px;text-align:center;font:600 34px "JetBrains Mono",monospace;color:rgba(255,255,255,.85);letter-spacing:6px;text-transform:uppercase;text-shadow:0 2px 10px #000}
   #svg{position:absolute;inset:0;width:1080px;height:1920px;pointer-events:none}
-  .lab{position:absolute;font:700 40px "JetBrains Mono",monospace;color:#fff;letter-spacing:4px;text-transform:uppercase;white-space:nowrap;text-shadow:0 2px 12px #000,0 0 2px #000}
-  .lab small{display:block;font:500 26px "JetBrains Mono",monospace;letter-spacing:2px;color:rgba(255,255,255,.75);margin-top:6px;text-transform:none}
-  #cap{position:absolute;left:70px;right:70px;top:1330px;text-align:center;color:#fff;font-weight:800;font-size:66px;line-height:1.15;text-shadow:0 4px 18px rgba(0,0,0,.95),0 0 3px #000}
+  .lab{position:absolute;font:700 42px "JetBrains Mono",monospace;color:#fff;letter-spacing:4px;text-transform:uppercase;white-space:nowrap;text-shadow:0 2px 12px #000,0 0 3px #000}
+  .lab small{display:block;font:500 28px "JetBrains Mono",monospace;letter-spacing:1px;color:rgba(255,255,255,.8);margin-top:6px;text-transform:none}
+  #cap{position:absolute;left:70px;right:70px;top:1380px;text-align:center;color:#fff;font-weight:800;font-size:68px;line-height:1.15;text-shadow:0 4px 18px rgba(0,0,0,.95),0 0 3px #000}
   #cap i{font-style:normal;color:var(--hi)}
-  #cap span{opacity:.0}
-  #cap span.on{opacity:1}
-  #note{position:absolute;left:50%;transform:translateX(-50%);top:1560px;max-width:900px;width:max-content;text-align:center;font:600 30px "JetBrains Mono",monospace;color:#fff;background:rgba(0,0,0,.55);border:2px solid rgba(255,255,255,.35);border-radius:14px;padding:10px 22px}
+  #cap span{opacity:0}#cap span.on{opacity:1}
+  #note{position:absolute;left:50%;transform:translateX(-50%);top:1580px;max-width:920px;width:max-content;text-align:center;font:600 30px "JetBrains Mono",monospace;color:#fff;background:rgba(0,0,0,.6);border:2px solid rgba(255,255,255,.35);border-radius:14px;padding:10px 22px}
   #brand{position:absolute;left:0;right:0;bottom:70px;text-align:center;font:500 24px "Inter";color:rgba(255,255,255,.55)}
   #tag{position:absolute;right:46px;top:60px;font:800 34px "Inter Display";color:#fff;opacity:.85;letter-spacing:1px}
+  /* timeline */
+  #tlbar{position:absolute;left:80px;right:80px;top:170px;opacity:0}
+  #tlbar .track{position:relative;height:10px;border-radius:6px;background:rgba(255,255,255,.18)}
+  #tlbar .fill{position:absolute;left:0;top:0;bottom:0;border-radius:6px;background:var(--hi)}
+  #tlbar .dot{position:absolute;top:50%;width:26px;height:26px;margin:-13px 0 0 -13px;border-radius:50%;background:#2a2a2a;border:4px solid rgba(255,255,255,.55)}
+  #tlbar .dot.on{background:var(--hi);border-color:#fff}
+  #tlbar .names{position:relative;height:40px;margin-top:22px;font:600 24px "JetBrains Mono",monospace;color:rgba(255,255,255,.6)}
+  #tlbar .names span{position:absolute;transform:translateX(-50%);white-space:nowrap}
+  #tlbar .names span.on{color:#fff}
+  #counter{position:absolute;left:0;right:0;top:270px;text-align:center;font:900 150px/1 "Inter Display";color:#fff;letter-spacing:-2px;text-shadow:0 6px 40px rgba(0,0,0,.9);opacity:0}
+  #counter small{display:block;font:600 34px "JetBrains Mono",monospace;letter-spacing:3px;color:rgba(255,255,255,.85);margin-top:12px;text-transform:uppercase}
 </style></head>
 <body><div id="root">
   <canvas id="c" width="1080" height="1920"></canvas>
-  <div id="vig"></div><canvas id="grain" width="270" height="480"></canvas>
+  <div id="glow"></div><div id="vig"></div><canvas id="grain" width="360" height="640"></canvas>
   <svg id="svg" viewBox="0 0 1080 1920"></svg>
   <div id="labs"></div>
+  <div id="tlbar"><div class="track"><div class="fill"></div></div><div class="names"></div></div><div id="counter"></div>
   <div id="series"></div><div id="title"></div>
   <div id="cap"></div><div id="note" hidden></div>
   <div id="tag">H&amp;W</div>
@@ -34,155 +48,227 @@
 </div>
 <script src="vendor/three.global.js"></script>
 <script>(function(){
-
-// ---------- deterministic noise ----------
-function hash(x,y){let h=x*374761393+y*668265263;h=(h^(h>>>13))*1274126177;return ((h^(h>>>16))>>>0)/4294967295}
+// ---------- deterministic helpers ----------
+function hash(x,y){let h=(x|0)*374761393+(y|0)*668265263;h=(h^(h>>>13))*1274126177;return ((h^(h>>>16))>>>0)/4294967295}
 function vnoise(x,y){const xi=Math.floor(x),yi=Math.floor(y),xf=x-xi,yf=y-yi;const u=xf*xf*(3-2*xf),v=yf*yf*(3-2*yf);
   const a=hash(xi,yi),b=hash(xi+1,yi),c=hash(xi,yi+1),d=hash(xi+1,yi+1);return a+(b-a)*u+(c-a)*v+(a-b-c+d)*u*v}
 function fbm(x,y,o=4){let s=0,a=.5,f=1;for(let i=0;i<o;i++){s+=a*vnoise(x*f,y*f);f*=2;a*=.5}return s}
-let seed=1;const rnd=()=>{seed=(seed*16807)%2147483647;return (seed-1)/2147483646};
+let seed=7;const rnd=()=>{seed=(seed*16807)%2147483647;return (seed-1)/2147483646};
+const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)), ease=t=>t<.5?2*t*t:1-Math.pow(-2*t+2,2)/2, V=(x,y,z)=>new THREE.Vector3(x,y,z);
+function canvasTex(w,h,fn,srgb=true){const c=document.createElement('canvas');c.width=w;c.height=h;const g=c.getContext('2d');const im=g.createImageData(w,h);
+  for(let y=0;y<h;y++)for(let x=0;x<w;x++){const r=fn(x/w,y/h);const i=(y*w+x)*4;im.data[i]=r[0];im.data[i+1]=r[1];im.data[i+2]=r[2];im.data[i+3]=255}
+  g.putImageData(im,0,0);const t=new THREE.CanvasTexture(c);if(srgb)t.colorSpace=THREE.SRGBColorSpace;t.wrapS=t.wrapT=THREE.RepeatWrapping;t.anisotropy=4;return t}
+function lumpy(geo,amp,freq){const p=geo.attributes.position;for(let i=0;i<p.count;i++){const v=new THREE.Vector3().fromBufferAttribute(p,i);const n=1+amp*(fbm(v.x*freq+5,v.y*freq+v.z*freq*.7,3)-.5);v.multiplyScalar(n);p.setXYZ(i,v.x,v.y,v.z)}geo.computeVertexNormals();return geo}
 
-function canvasTex(w,h,fn){const c=document.createElement('canvas');c.width=w;c.height=h;const g=c.getContext('2d');const im=g.createImageData(w,h);
-  for(let y=0;y<h;y++)for(let x=0;x<w;x++){const [r,gg,b]=fn(x/w,y/h);const i=(y*w+x)*4;im.data[i]=r;im.data[i+1]=gg;im.data[i+2]=b;im.data[i+3]=255}
-  g.putImageData(im,0,0);const t=new THREE.CanvasTexture(c);t.colorSpace=THREE.SRGBColorSpace;t.wrapS=t.wrapT=THREE.RepeatWrapping;return t}
-
-// ---------- scene ----------
+// ---------- renderer ----------
 const R=new THREE.WebGLRenderer({canvas:document.getElementById('c'),antialias:true,preserveDrawingBuffer:true});
 R.setSize(1080,1920,false);R.setPixelRatio(1);R.toneMapping=THREE.ACESFilmicToneMapping;R.toneMappingExposure=1.05;R.outputColorSpace=THREE.SRGBColorSpace;
 R.shadowMap.enabled=true;R.shadowMap.type=THREE.PCFSoftShadowMap;
-const S=new THREE.Scene();S.background=new THREE.Color(0x070405);S.fog=new THREE.FogExp2(0x070405,0.055);
-const cam=new THREE.PerspectiveCamera(38,1080/1920,0.05,100);
+const S=new THREE.Scene();const cam=new THREE.PerspectiveCamera(38,1080/1920,0.02,120);
 
-S.add(new THREE.HemisphereLight(0xffd9c7,0x1a0606,0.55));
-const key=new THREE.DirectionalLight(0xffe2cf,2.4);key.position.set(-4,8,6);key.castShadow=true;key.shadow.mapSize.set(2048,2048);
-Object.assign(key.shadow.camera,{left:-8,right:8,top:8,bottom:-8,near:1,far:30});key.shadow.bias=-0.0006;S.add(key);
-const rim=new THREE.DirectionalLight(0xff7a5c,1.4);rim.position.set(5,2,-6);S.add(rim);
-const fill=new THREE.PointLight(0xffb59a,6,14,1.6);fill.position.set(0,1,5);S.add(fill);
+// =====================================================================
+// SET: skin — cross-section of skin with follicles, cells, keratin plug
+// =====================================================================
+function buildSkin(){
+  S.background=new THREE.Color(0x070405);S.fog=new THREE.FogExp2(0x070405,0.05);
+  S.add(new THREE.HemisphereLight(0xffd9c7,0x1a0606,0.55));
+  const key=new THREE.DirectionalLight(0xffe2cf,2.4);key.position.set(-4,8,6);key.castShadow=true;key.shadow.mapSize.set(2048,2048);
+  Object.assign(key.shadow.camera,{left:-8,right:8,top:8,bottom:-8,near:1,far:30});key.shadow.bias=-0.0006;S.add(key);
+  const rim=new THREE.DirectionalLight(0xff7a5c,1.5);rim.position.set(5,2,-6);S.add(rim);
+  const fill=new THREE.PointLight(0xffb59a,6,14,1.6);fill.position.set(0,1,5);S.add(fill);
+  const W=12,D=12,Y0=0,Y1=-0.18,Y2=-1.0,Y3=-4.2;
+  const follicles=[];for(let i=-4.5;i<=4.5;i+=0.9)for(let j=-5;j<=4.6;j+=0.9){follicles.push({x:i+(hash(i*9,j*7)-.5)*.6,z:j+(hash(j*5,i*3)-.5)*.6})}
+  const HERO={x:0.15,z:D/2-0.55};follicles.push(HERO);
+  const plugH=(x,z)=>{let h=0;for(const f of follicles){const d=Math.hypot(x-f.x,z-f.z);h+=0.13*Math.exp(-(d*d)/0.035)}return h};
+  const redH=(x,z)=>{let h=0;for(const f of follicles){const d=Math.hypot(x-f.x,z-f.z);h+=Math.exp(-(d*d)/0.12)}return Math.min(1,h)};
+  // surface: pores + fine creases + KP bumps
+  const skinTex=canvasTex(1024,1024,(u,v)=>{const n=fbm(u*40,v*40,5),m=fbm(u*8+3,v*8,3);const crease=Math.pow(Math.abs(Math.sin((u*1.3+v*2.1)*70+14*fbm(u*9,v*9,3))),14)*.07;const k=0.86+0.22*n-0.1*m-crease;return [232*k,166*k,144*k]});skinTex.repeat.set(2,2);
+  const skinBump=canvasTex(512,512,(u,v)=>{const n=fbm(u*60,v*60,4);const crease=Math.pow(Math.abs(Math.sin((u*1.3+v*2.1)*70+14*fbm(u*9,v*9,3))),14);const g=200*n-35*crease+30;return [g,g,g]},false);skinBump.repeat.set(2,2);
+  const top=new THREE.PlaneGeometry(W,D,280,280);top.rotateX(-Math.PI/2);
+  {const p=top.attributes.position;for(let i=0;i<p.count;i++){const x=p.getX(i),z=p.getZ(i);
+    p.setY(i,Y0+0.02*(fbm(x*7,z*7,4)-.5)+plugH(x,z))}top.computeVertexNormals();
+    const col=new Float32Array(p.count*3);for(let i=0;i<p.count;i++){const r=redH(p.getX(i),p.getZ(i));col[i*3]=1;col[i*3+1]=1-0.32*r;col[i*3+2]=1-0.3*r}top.setAttribute('color',new THREE.BufferAttribute(col,3))}
+  const topMesh=new THREE.Mesh(top,new THREE.MeshPhysicalMaterial({map:skinTex,bumpMap:skinBump,bumpScale:0.6,roughness:0.5,sheen:0.6,sheenColor:new THREE.Color(0xffc2a8),sheenRoughness:.5,vertexColors:true}));
+  topMesh.receiveShadow=true;topMesh.castShadow=true;S.add(topMesh);
+  // cut faces
+  const cutTex=canvasTex(1536,1536,(u,v)=>{const y=-v*(Y0-Y3)+Y0;const n=fbm(u*30,v*30,4);let c;
+    if(y>Y1)c=[240,214,186];else if(y>Y2){const s=fbm(u*60,v*120,3);c=[218+20*s,132+18*s,114+16*s]}else{const f=fbm(u*14,v*14,4),fib=Math.pow(Math.abs(Math.sin(u*90+f*14+v*20)),6);c=[150+50*f+30*fib,52+30*f+10*fib,58+26*f]}
+    if(y<Y2&&y>Y2-0.25){const g=1-(Y2-y)/0.25;c=c.map((x,i)=>x+g*[10,-14,-12][i])}
+    const x=-W/2+u*W,dx=x-HERO.x;
+    if(y<0&&y>-2.55){const r=0.24+0.1*(-y/2.55);const a=Math.abs(dx);if(a<r){const e=a/r;c=e>0.8?[196,96,88]:[70+40*e,22+16*e,26+14*e];if(a<0.028)c=[40,24,20]}}
+    {const by=-2.75,bd=Math.hypot(dx,(y-by)*1.25);if(bd<0.46){const e=bd/0.46;c=e>0.82?[200,100,92]:[150-40*e,52,58];if(Math.abs(dx)<0.03&&y>by)c=[40,24,20]}}
+    // small vessels in the dermis
+    if(y<-1.6){const vv=Math.abs(Math.sin(u*7+fbm(u*3,v*3,2)*6)*.5+Math.cos(v*9)*.5);if(vv<0.035)c=[110,20,28]}
+    const k=0.86+0.24*n;return c.map(x=>Math.min(255,x*k))});
+  const cutBump=canvasTex(512,512,(u,v)=>{const g=255*fbm(u*50,v*50,4);return [g,g,g]},false);
+  const cutMat=new THREE.MeshStandardMaterial({map:cutTex,bumpMap:cutBump,bumpScale:1.2,roughness:0.72});
+  const cut=new THREE.Mesh(new THREE.PlaneGeometry(W,Y0-Y3),cutMat);cut.position.set(0,(Y0+Y3)/2,D/2);cut.receiveShadow=true;S.add(cut);
+  const side=cut.clone();side.rotation.y=Math.PI/2;side.position.set(W/2,(Y0+Y3)/2,0);S.add(side);
+  const sc=new THREE.Mesh(new THREE.BoxGeometry(W,0.06,0.04),new THREE.MeshStandardMaterial({color:0xfff0de,roughness:.35,emissive:0x3a2418}));sc.position.set(0,Y1+0.03,D/2+0.01);S.add(sc);
+  // hairs: tapered, with a soft sheen
+  const hairMat=new THREE.MeshPhysicalMaterial({color:0x2a1a14,roughness:.3,clearcoat:.6});
+  for(const f of follicles){const pts=[];const a=hash(f.x*99,f.z*77)*6.28;const dx=Math.cos(a),dz=Math.sin(a);
+    for(let i=0;i<=30;i++){const t=i/30;let x=f.x,y,z=f.z;if(t<.7){y=-2.6+t/.7*2.75}else{const s=(t-.7)/.3;y=0.15+0.18*Math.sin(s*1.6);x+=dx*s*0.9;z+=dz*s*0.9}pts.push(V(x,y,z))}
+    const g=new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts),60,0.018,8);const p=g.attributes.position;// taper towards the tip
+    for(let i=0;i<p.count;i++){const seg=Math.floor(i/9)/60;if(seg>0.7){}}const h=new THREE.Mesh(g,hairMat);h.castShadow=true;S.add(h)}
+  // keratin plug: smooth layered onion
+  const plugGrp=new THREE.Group();plugGrp.position.set(HERO.x,-0.06,D/2-0.06);S.add(plugGrp);
+  const plugMat=new THREE.MeshPhysicalMaterial({color:0xf1dcb0,roughness:.38,clearcoat:.5,clearcoatRoughness:.4,sheen:.5,sheenColor:new THREE.Color(0xfff3d6),emissive:0x2a1a08,emissiveIntensity:.5});
+  for(let i=0;i<4;i++){const m=new THREE.Mesh(lumpy(new THREE.SphereGeometry(0.2-i*0.03,48,36),0.18,4+i),plugMat);m.scale.set(1,1.6,.8);m.position.y=-i*0.05;m.castShadow=true;plugGrp.add(m)}
+  // keratinocytes: soft glossy cells, flatten towards the surface
+  const cellG=new THREE.SphereGeometry(0.11,24,18);const cellM=new THREE.MeshPhysicalMaterial({color:0xf0a08c,roughness:.45,clearcoat:.3,sheen:.3,sheenColor:new THREE.Color(0xff8a78)});
+  const NC=950;const cells=new THREE.InstancedMesh(cellG,cellM,NC);const base=[];const tmp=new THREE.Object3D();
+  for(let i=0;base.length<NC;i++){const x=(rnd()-.5)*W*0.96,y=Y2+rnd()*(Y1-Y2);if(Math.abs(x-HERO.x)<0.42)continue;base.push([x,y,rnd()])}S.add(cells);
+  const col=new THREE.Color();
+  function placeCells(t){const span=Y1-Y2;for(let i=0;i<NC;i++){const [x,y0,r]=base[i];const y=Y2+((y0-Y2+t*0.1*span*(0.6+r*.6))%span);const up=(y-Y2)/span;
+    tmp.position.set(x,y,D/2+0.06);tmp.scale.set(1.15+up*.6,1-up*.62,0.55);tmp.rotation.set(0,0,(r-.5)*.4);tmp.updateMatrix();cells.setMatrixAt(i,tmp.matrix);
+    cells.setColorAt(i,col.setRGB(0.92,0.58+up*0.3,0.52+up*0.28))}cells.instanceMatrix.needsUpdate=true;cells.instanceColor.needsUpdate=true}
+  // droplets + cream sheen
+  const dropMat=new THREE.MeshPhysicalMaterial({color:0x9fd3ff,roughness:.02,metalness:.1,clearcoat:1,transparent:true,opacity:.5,emissive:0x1a4a7a,emissiveIntensity:.35});
+  const drops=[];for(let i=0;i<46;i++){const m=new THREE.Mesh(new THREE.SphereGeometry(0.05+rnd()*0.05,20,14),dropMat);m.userData={x:(rnd()-.5)*5,z:D/2-0.3-rnd()*4,d:rnd()*1.2,s:.8+rnd()*.6};m.visible=false;S.add(m);drops.push(m)}
+  const sheen=new THREE.Mesh(new THREE.PlaneGeometry(W,D),new THREE.MeshPhysicalMaterial({color:0xfff6ee,roughness:.08,clearcoat:1,transparent:true,opacity:0,depthWrite:false}));sheen.rotation.x=-Math.PI/2;sheen.position.y=0.235;S.add(sheen);
+  const motes=dust(0xffd7c0,700,10,3.5);
+  return {
+    shots:{
+      surface:{from:[V(-0.4,2.4,D/2-0.2),V(0.3,0,D/2-3.2)],to:[V(-0.15,1.6,D/2-1.0),V(0.3,0,D/2-3.0)],fov:[42,37]},
+      dive:{from:[V(0.15,2.4,D/2+2.4),V(0.15,0,D/2-.8)],to:[V(0.15,1.0,D/2+1.9),V(0.15,-.4,D/2)],fov:[40,38]},
+      section:{from:[V(-2.6,0.2,D/2+5.2),V(0,-1.4,D/2)],to:[V(-1.6,-0.1,D/2+4.4),V(0,-1.3,D/2)],fov:[40,38]},
+      cells:{from:[V(-2.2,-0.45,D/2+2.0),V(-2.2,-0.6,D/2)],to:[V(-1.7,-0.42,D/2+1.75),V(-1.7,-0.55,D/2)],fov:[36,33]},
+      follicle:{from:[V(-0.6,-0.7,D/2+4.6),V(0.15,-1.1,D/2)],to:[V(-0.3,-0.45,D/2+3.6),V(0.15,-0.7,D/2)],fov:[36,33]},
+      care:{from:[V(1.8,1.5,D/2+2.4),V(0,-.1,D/2-1)],to:[V(1.2,1.15,D/2+1.9),V(0,-.1,D/2-1)],fov:[40,38]},
+      wide:{from:[V(4.5,3.2,D/2+5.5),V(0,-1.0,0.5)],to:[V(3.6,2.6,D/2+4.8),V(0,-1.0,0.5)],fov:[40,40]},
+    },
+    anchors:{plug:V(HERO.x,-0.1,D/2),canal:V(HERO.x,-1.6,D/2),corneum:V(-1.2,Y1+0.02,D/2),epidermis:V(-2.6,-0.6,D/2),dermis:V(-0.9,-2.4,D/2),cells:V(-1.8,-0.55,D/2+0.06),surface:V(-0.3,0.08,D/2-1.2),bump:V(HERO.x,0.2,D/2-0.1),hair:V(HERO.x+0.05,0.25,D/2)},
+    def:'section',
+    update(t,s,ct,k){key.position.set(...(k===0?[-7,2.2,4]:[-4,8,6]));placeCells(t);
+      const care=s.fx==='moist';drops.forEach(m=>{const d=m.userData;const y=2.2-((ct*2.2+d.d)%2.6);m.visible=care&&ct>d.d*0.4&&y>0.22;m.position.set(d.x,y,d.z);m.scale.set(d.s*.85,d.s*1.25,d.s*.85)});
+      sheen.material.opacity=care?Math.min(.38,ct*0.18):0;const sh=care?Math.min(1,ct/3)*0.3:0;plugGrp.scale.set(1-sh,1-sh,1);
+      plugMat.emissiveIntensity=(s.label&&s.label.at==='plug')?0.5+0.45*(0.5+0.5*Math.sin(t*6)):0.5;motes.rotation.y=t*0.02}
+  };
+}
 
-// layer depths (y): surface 0 · stratum corneum -0.18 · epidermis -1.0 · dermis -4.2
-const W=12,D=12,Y0=0,Y1=-0.18,Y2=-1.0,Y3=-4.2;
-const follicles=[];for(let i=-4.5;i<=4.5;i+=0.9)for(let j=-5;j<=4.6;j+=0.9){follicles.push({x:i+(hash(i*9|0,j*7|0)-.5)*.6,z:j+(hash(j*5|0,i*3|0)-.5)*.6})}
-// the hero follicle sits on the cut face
-const HERO={x:0.15,z:D/2-0.55};follicles.push(HERO);
-const plugH=(x,z)=>{let h=0;for(const f of follicles){const d=Math.hypot(x-f.x,z-f.z);h+=0.13*Math.exp(-(d*d)/0.035)}return h};
-const redH=(x,z)=>{let h=0;for(const f of follicles){const d=Math.hypot(x-f.x,z-f.z);h+=Math.exp(-(d*d)/0.12)}return Math.min(1,h)};
+// =====================================================================
+// SET: vessel — fly-through of a blood vessel with red blood cells + molecules
+// =====================================================================
+function buildVessel(){
+  S.background=new THREE.Color(0x0b0203);S.fog=new THREE.FogExp2(0x1a0405,0.11);
+  const pts=[];for(let i=0;i<=40;i++){const z=-i*2.2;pts.push(V(Math.sin(i*0.35)*1.6,Math.cos(i*0.27)*1.1,z))}const path=new THREE.CatmullRomCurve3(pts);const L=path.getLength();
+  const wallTex=canvasTex(1024,512,(u,v)=>{const n=fbm(u*40,v*12,5);const vein=Math.pow(1-Math.abs(Math.sin(u*55+fbm(u*6,v*3,3)*9)),18);const c=[150+70*n+60*vein,30+24*n+10*vein,34+20*n];return c});wallTex.repeat.set(8,2);
+  const wallBump=canvasTex(512,256,(u,v)=>{const g=255*fbm(u*50,v*25,4);return [g,g,g]},false);wallBump.repeat.set(8,2);
+  const tube=new THREE.Mesh(new THREE.TubeGeometry(path,400,1.55,64,false),new THREE.MeshPhysicalMaterial({map:wallTex,bumpMap:wallBump,bumpScale:2,roughness:.35,clearcoat:.7,clearcoatRoughness:.3,side:THREE.BackSide,emissive:0x3a0608,emissiveIntensity:.35}));S.add(tube);
+  S.add(new THREE.HemisphereLight(0xffb3a0,0x2a0204,0.9));
+  const head=new THREE.PointLight(0xffd0c0,11,10,1.5);S.add(head);const back=new THREE.PointLight(0xff4a3a,18,16,1.2);S.add(back);
+  // red blood cell: biconcave disc via lathe
+  const prof=[];for(let i=0;i<=24;i++){const r=i/24*0.32;const x=r/0.32;const h=0.5*Math.sqrt(Math.max(0,1-x*x))*(0.24+2.0*x*x-1.12*x*x*x*x)*0.32;prof.push(new THREE.Vector2(r,h))}
+  for(let i=24;i>=0;i--)prof.push(new THREE.Vector2(prof[i].x,-prof[i].y));
+  const rbcG=new THREE.LatheGeometry(prof,48);rbcG.computeVertexNormals();
+  const rbcM=new THREE.MeshPhysicalMaterial({color:0xa80c14,roughness:.4,clearcoat:.6,clearcoatRoughness:.3,sheen:.35,sheenColor:new THREE.Color(0xff3a30),emissive:0x1a0001,emissiveIntensity:.5});
+  const NR=260;const rbc=new THREE.InstancedMesh(rbcG,rbcM,NR);const rb=[];for(let i=0;i<NR;i++)rb.push({u:rnd(),a:rnd()*6.28,r:0.62+rnd()*0.78,sp:0.6+rnd()*0.5,rx:rnd()*6,ry:rnd()*6,w:(rnd()-.5)*2});S.add(rbc);
+  // molecules (coloured per scene): little ball clusters
+  const molG=new THREE.SphereGeometry(0.06,16,12);const molM=new THREE.MeshPhysicalMaterial({color:0xffffff,roughness:.2,clearcoat:1,emissive:0xffffff,emissiveIntensity:.25});
+  const NM=90*3;const mol=new THREE.InstancedMesh(molG,molM,NM);const mb=[];for(let i=0;i<90;i++)mb.push({u:rnd(),a:rnd()*6.28,r:0.2+rnd()*1.1,sp:0.8+rnd()*0.6,ph:rnd()*6});S.add(mol);mol.visible=false;
+  // hero cell for labels
+  const hero=new THREE.Mesh(rbcG,rbcM);hero.scale.setScalar(1.25);S.add(hero);
+  const tmp=new THREE.Object3D(),fr=new THREE.Vector3(),nrm=new THREE.Vector3(),bin=new THREE.Vector3(),col=new THREE.Color();
+  function onPath(u,a,r,out){u=((u%1)+1)%1;path.getPointAt(u,out);const tg=path.getTangentAt(u);nrm.set(0,1,0).cross(tg).normalize();bin.copy(tg).cross(nrm).normalize();out.addScaledVector(nrm,Math.cos(a)*r).addScaledVector(bin,Math.sin(a)*r);return tg}
+  let camU=0.02;const heroPos=new THREE.Vector3();
+  return {
+    shots:{flow:{mode:'path',speed:0.010,off:0},cell:{mode:'follow',dist:1.15,side:0.35},wall:{mode:'path',speed:0.004,off:0.6,look:'wall'},slow:{mode:'path',speed:0.004,off:0},wide:{mode:'path',speed:0.012,off:0}},
+    anchors:{cell:heroPos,molecule:null,wall:null},
+    def:'flow',
+    custom:true,
+    camera(t,s,u,segStart){const sh=this.shots[s.shot]||this.shots[this.def];
+      const base=0.02+t*0.0055;camU=base;
+      const hu=base+0.018+Math.sin(t*0.6)*0.002;const tg=onPath(hu,0,0,heroPos);hero.position.copy(heroPos);hero.rotation.set(t*0.5,t*0.8,0.3);
+      if(sh.mode==='follow'){const p=new THREE.Vector3();onPath(hu-0.022,0.7,0.35,p);cam.position.copy(p);cam.lookAt(heroPos)}
+      else{const p=new THREE.Vector3();onPath(base,0,0.0,p);cam.position.copy(p);const q=new THREE.Vector3();onPath(base+0.03,sh.look==='wall'?1.2:0,sh.look==='wall'?1.3:0,q);cam.lookAt(q)}
+      cam.fov=44;cam.updateProjectionMatrix();head.position.copy(cam.position);onPath(base+0.08,0,0,back.position)},
+    update(t,s,ct,k){
+      for(let i=0;i<NR;i++){const b=rb[i];const u=b.u+t*0.0055*b.sp*1.35;onPath(u,b.a+t*0.15*b.w,b.r,tmp.position);tmp.rotation.set(b.rx+t*b.w,b.ry+t*0.4,0);tmp.scale.setScalar(1);tmp.updateMatrix();rbc.setMatrixAt(i,tmp.matrix)}rbc.instanceMatrix.needsUpdate=true;
+      const mc=s.molecule||null;mol.visible=!!mc;if(mc){col.set(mc);molM.color.copy(col);molM.emissive.copy(col);
+        for(let i=0;i<90;i++){const b=mb[i];const c=new THREE.Vector3();onPath(b.u+t*0.007*b.sp,b.a+t*.3,b.r,c);
+          for(let j=0;j<3;j++){const o=[[0,0,0],[0.08,0.05,0],[-0.08,0.05,0]][j];tmp.position.set(c.x+o[0]*Math.cos(t+b.ph),c.y+o[1],c.z+o[0]*Math.sin(t+b.ph));tmp.scale.setScalar(j?0.7:1);tmp.updateMatrix();mol.setMatrixAt(i*3+j,tmp.matrix)}}mol.instanceMatrix.needsUpdate=true}}
+  };
+}
 
-// skin surface (top)
-const skinTex=canvasTex(512,512,(u,v)=>{const n=fbm(u*24,v*24,5),m=fbm(u*6+3,v*6,3);const k=0.82+0.25*n-0.1*m;return [228*k,160*k,138*k]});
-skinTex.repeat.set(2,2);
-const top=new THREE.PlaneGeometry(W,D,260,260);top.rotateX(-Math.PI/2);
-{const p=top.attributes.position;for(let i=0;i<p.count;i++){const x=p.getX(i),z=p.getZ(i);
-  const micro=0.025*(fbm(x*7,z*7,4)-.5)+0.012*Math.sin((x*0.9+z*1.7)*9)*Math.sin((x*1.3-z*0.7)*7);p.setY(i,Y0+micro+plugH(x,z))}top.computeVertexNormals();const col=new Float32Array(p.count*3);for(let i=0;i<p.count;i++){const r=redH(p.getX(i),p.getZ(i));col[i*3]=1;col[i*3+1]=1-0.32*r;col[i*3+2]=1-0.3*r}top.setAttribute('color',new THREE.BufferAttribute(col,3))}
-const topMat=new THREE.MeshStandardMaterial({map:skinTex,roughness:0.55,metalness:0,color:0xffffff,vertexColors:true});
-const topMesh=new THREE.Mesh(top,topMat);topMesh.receiveShadow=true;topMesh.castShadow=true;S.add(topMesh);
+// =====================================================================
+// SET: eye — extreme macro of an iris; pupil can dilate / constrict
+// =====================================================================
+function buildEye(){
+  S.background=new THREE.Color(0x020203);S.fog=null;
+  const R0=1.2;
+  const irisTex=canvasTex(1024,1024,(u,v)=>{const x=u*2-1,y=v*2-1;const r=Math.hypot(x,y),a=Math.atan2(y,x);
+    if(r>1)return [20,14,12];const fib=fbm(a*40,r*6,4),fib2=Math.pow(Math.abs(Math.sin(a*160+fbm(a*8,r*3,2)*8)),3);
+    let c=[120+70*fib,70+40*fib,28+18*fib];c=c.map(z=>z*(0.65+0.5*fib2));
+    if(r<0.42){const g=(0.42-r)/0.12;c=[c[0]*0.7+40*g,c[1]*0.6+18*g,c[2]*0.6]} // collarette
+    if(Math.abs(r-0.5)<0.03)c=c.map(z=>z*1.25);
+    const crypt=fbm(a*12+3,r*10,3);if(crypt>0.68&&r>0.45&&r<0.85)c=c.map(z=>z*0.45);
+    if(r>0.88){const g=(r-0.88)/0.12;c=c.map(z=>z*(1-0.85*g))} // limbal ring
+    return c});
+  const iris=new THREE.Mesh(new THREE.CircleGeometry(R0,128),new THREE.MeshPhysicalMaterial({map:irisTex,roughness:.55,bumpMap:irisTex,bumpScale:2}));iris.position.z=0;S.add(iris);
+  const pupil=new THREE.Mesh(new THREE.CircleGeometry(0.42,96),new THREE.MeshBasicMaterial({color:0x010101}));pupil.position.z=0.004;S.add(pupil);
+  const scleraTex=canvasTex(1024,512,(u,v)=>{const n=fbm(u*20,v*20,4);const vein=Math.pow(1-Math.abs(Math.sin(u*40+fbm(u*5,v*5,3)*12)),40)*(v>0.5?1:0.3);return [236-30*n-80*vein,224-40*n-150*vein,220-40*n-150*vein]});
+  const ball=new THREE.Mesh(new THREE.SphereGeometry(3.2,96,64,0,Math.PI*2,0.42,Math.PI-0.42),new THREE.MeshPhysicalMaterial({map:scleraTex,roughness:.25,clearcoat:1}));ball.rotation.x=Math.PI/2;ball.position.z=-2.95;S.add(ball);
+  const cornea=new THREE.Mesh(new THREE.SphereGeometry(1.5,96,64,0,Math.PI*2,0,0.95),new THREE.MeshPhysicalMaterial({color:0xffffff,roughness:0,clearcoat:1,transparent:true,opacity:0.12,specularIntensity:1}));cornea.rotation.x=Math.PI/2;cornea.position.z=-0.82;S.add(cornea);
+  S.add(new THREE.AmbientLight(0xffffff,0.25));
+  const spot=new THREE.SpotLight(0xfff2e6,60,20,0.5,0.6,1.2);spot.position.set(2.5,3,5);S.add(spot);S.add(spot.target);
+  const ring=new THREE.PointLight(0xbfd8ff,8,10,1.5);ring.position.set(-2,-1,3);S.add(ring);
+  // catchlight
+  const glint=new THREE.Mesh(new THREE.CircleGeometry(0.09,32),new THREE.MeshBasicMaterial({color:0xffffff,transparent:true,opacity:.85}));glint.position.set(0.28,0.32,0.66);S.add(glint);
+  const motes=dust(0xffffff,300,8,4);
+  return {
+    shots:{macro:{from:[V(0,0,5.2),V(0,0,0)],to:[V(0,0,3.6),V(0,0,0)],fov:[38,34]},angle:{from:[V(2.6,0.8,3.6),V(0,0,0)],to:[V(1.9,0.5,3.0),V(0,0,0)],fov:[38,36]},
+      pupil:{from:[V(0,0,3.2),V(0,0,0)],to:[V(0,0,1.4),V(0,0,0)],fov:[36,30]},wide:{from:[V(0,1.2,9),V(0,0,-1)],to:[V(0,0.8,7.5),V(0,0,-1)],fov:[38,38]},
+      edge:{from:[V(-1.4,-0.4,3.2),V(-0.7,0,0)],to:[V(-1.1,-0.3,2.6),V(-0.75,0,0)],fov:[34,30]}},
+    anchors:{pupil:V(0,0,0.01),iris:V(0.78,-0.25,0.01),cornea:V(-0.55,0.72,0.55),sclera:V(1.9,-0.4,0.3)},
+    def:'macro',
+    update(t,s,ct,k){const tg=f=>f==='dilate'?1.45:f==='constrict'?0.6:1;const a=tg(s._prevFx),b=tg(s.fx);pupil.scale.setScalar(a+(b-a)*ease(clamp(ct/1.6))+0.015*Math.sin(t*1.7));motes.rotation.z=t*0.01}
+  };
+}
 
-// cut face (front, z = D/2) — layered bands as a texture
-const cutTex=canvasTex(1024,1024,(u,v)=>{const y=-v*(Y0-Y3)+Y0; const n=fbm(u*30,v*30,4);
-  let c;if(y>Y1)c=[236,206,178];else if(y>Y2){const s=fbm(u*60,v*120,3);c=[214+20*s,128+18*s,112+16*s]}else{const f=fbm(u*14,v*14,4);c=[160+50*f,58+30*f,62+26*f]}
-  const x=-W/2+u*W, dx=x-HERO.x;
-  // follicle canal + bulb painted into the section
-  if(y<0&&y>-2.55){const r=0.24+0.1*(-y/2.55);const a=Math.abs(dx);
-    if(a<r){const e=a/r;c=e>0.8?[196,96,88]:[70+40*e,22+16*e,26+14*e];if(a<0.028)c=[40,24,20]}}
-  {const by=-2.75,bd=Math.hypot(dx,(y-by)*1.25);if(bd<0.46){const e=bd/0.46;c=e>0.82?[200,100,92]:[150-40*e,52,58];if(Math.abs(dx)<0.03&&y>by)c=[40,24,20]}}
-  const k=0.85+0.25*n;return c.map(x=>Math.min(255,x*k))});
-const cutMat=new THREE.MeshStandardMaterial({map:cutTex,roughness:0.75});
-const cut=new THREE.Mesh(new THREE.PlaneGeometry(W,Y0-Y3),cutMat);cut.position.set(0,(Y0+Y3)/2,D/2);cut.receiveShadow=true;S.add(cut);
-const side=cut.clone();side.rotation.y=Math.PI/2;side.position.set(W/2,(Y0+Y3)/2,0);S.add(side);
-// thin bright line for stratum corneum on the cut edge
-const sc=new THREE.Mesh(new THREE.BoxGeometry(W,0.06,0.03),new THREE.MeshStandardMaterial({color:0xfff0de,roughness:.4,emissive:0x3a2418}));sc.position.set(0,Y1+0.03,D/2+0.01);S.add(sc);
-
-// follicles: canal on the cut face for HERO, hairs for all
-const hairMat=new THREE.MeshStandardMaterial({color:0x2a1a14,roughness:.35});
-const groups={};
-function hairCurve(f){const pts=[];const a=hash(f.x*99|0,f.z*77|0)*6.28;const dx=Math.cos(a),dz=Math.sin(a);for(let i=0;i<=30;i++){const t=i/30;let x=f.x,y,z=f.z;
-  if(t<.7){y=-2.6+t/.7*2.75}else{const s=(t-.7)/.3;y=0.15+0.18*Math.sin(s*1.6);x+=dx*s*0.9;z+=dz*s*0.9}pts.push(new THREE.Vector3(x,y,z))}return new THREE.CatmullRomCurve3(pts)}
-for(const f of follicles){const blocked=true;const h=new THREE.Mesh(new THREE.TubeGeometry(hairCurve(f),60,0.018,6),hairMat);h.castShadow=true;S.add(h)}
-// hero canal: a half tube embedded in the cut face
-
-// keratin plug (hero) — lumpy pale-yellow blob filling the top of the canal
-const plugG=new THREE.IcosahedronGeometry(0.2,5);{const p=plugG.attributes.position;for(let i=0;i<p.count;i++){const v=new THREE.Vector3().fromBufferAttribute(p,i);const n=1+0.35*(fbm(v.x*3.5+5,v.y*3.5+v.z*2.5,3)-.5);v.multiplyScalar(n);p.setXYZ(i,v.x,v.y,v.z)}plugG.computeVertexNormals()}
-const plugMat=new THREE.MeshStandardMaterial({color:0xf2dcae,roughness:.45,emissive:0x2a1a08,emissiveIntensity:.6});
-const plug=new THREE.Mesh(plugG,plugMat);plug.scale.set(1,1.6,.8);plug.position.set(HERO.x,-0.05,D/2-0.06);plug.castShadow=true;S.add(plug);
-// keratin flakes (layers) around the plug
-const flakeMat=new THREE.MeshStandardMaterial({color:0xfff1d2,roughness:.5,transparent:true,opacity:.9});
-const flakes=[];for(let i=0;i<26;i++){const m=new THREE.Mesh(new THREE.CircleGeometry(0.12+rnd()*0.1,7),flakeMat);m.scale.setScalar(.5);m.position.set(HERO.x+(rnd()-.5)*.4,-0.5+rnd()*0.6,D/2-0.02-rnd()*0.2);m.rotation.set(rnd()*3,rnd()*3,rnd()*3);S.add(m);flakes.push(m)}
-// keratinocytes: instanced flattened cells on the cut face in the epidermis
-const cellG=new THREE.SphereGeometry(0.11,14,10);const cellM=new THREE.MeshStandardMaterial({color:0xe89a86,roughness:.55});
-const NC=900;const cells=new THREE.InstancedMesh(cellG,cellM,NC);const cellBase=[];const tmp=new THREE.Object3D();
-for(let i=0;cellBase.length<NC;i++){const x=(rnd()-.5)*W*0.96,y=Y2+rnd()*(Y1-Y2);if(Math.abs(x-HERO.x)<0.42)continue;cellBase.push([x,y,rnd()]);}
-S.add(cells);
-function placeCells(t){for(let i=0;i<NC;i++){const [x,y0,r]=cellBase[i];const span=Y1-Y2;let y=Y2+((y0-Y2+t*0.12*span*(0.6+r*.6))%span);
-  const up=(y-Y2)/span;tmp.position.set(x,y,D/2+0.06);tmp.scale.set(1.15+up*.6,1-up*.62,0.55);tmp.rotation.set(0,0,(r-.5)*.4);tmp.updateMatrix();cells.setMatrixAt(i,tmp.matrix);
-  cells.setColorAt(i,new THREE.Color().setRGB(0.91-up*0.0,0.6+up*0.28,0.53+up*0.26))}cells.instanceMatrix.needsUpdate=true;if(cells.instanceColor)cells.instanceColor.needsUpdate=true}
-// moisture droplets
-const dropMat=new THREE.MeshPhysicalMaterial({color:0x9fd3ff,roughness:.02,metalness:.1,clearcoat:1,transparent:true,opacity:.45,emissive:0x1a4a7a,emissiveIntensity:.35});
-const drops=[];for(let i=0;i<40;i++){const m=new THREE.Mesh(new THREE.SphereGeometry(0.05+rnd()*0.05,20,14),dropMat);m.userData={x:(rnd()-.5)*5,z:D/2-0.3-rnd()*4,d:rnd()*1.2,s:.8+rnd()*.6};m.visible=false;S.add(m);drops.push(m)}
-// sheen (cream film) that spreads over the surface
-const sheen=new THREE.Mesh(new THREE.PlaneGeometry(W,D),new THREE.MeshStandardMaterial({color:0xfff6ee,roughness:.12,transparent:true,opacity:0,depthWrite:false}));
-sheen.rotation.x=-Math.PI/2;sheen.position.y=0.23;S.add(sheen);
-// dust motes
-const moteG=new THREE.BufferGeometry();const mp=new Float32Array(600*3);for(let i=0;i<600;i++){mp[i*3]=(rnd()-.5)*10;mp[i*3+1]=rnd()*3.5;mp[i*3+2]=(rnd()-.5)*10}
-moteG.setAttribute('position',new THREE.BufferAttribute(mp,3));const motes=new THREE.Points(moteG,new THREE.PointsMaterial({color:0xffd7c0,size:0.025,transparent:true,opacity:.5}));S.add(motes);
-
-// ---------- shots: camera from→to + look target ----------
-const V=(x,y,z)=>new THREE.Vector3(x,y,z);
-const SHOTS={
-  surface:{from:[V(-0.4,2.4,D/2-0.2),V(0.3,0,D/2-3.2)],to:[V(-0.1,1.5,D/2-1.0),V(0.3,0,D/2-3.0)],fov:[42,36]},
-  dive:{from:[V(0.15,2.6,D/2+2.6),V(0.15,0,D/2-.8)],to:[V(0.15,0.9,D/2+1.9),V(0.15,-.4,D/2)],fov:[40,38]},
-  section:{from:[V(-2.6,0.2,D/2+5.2),V(0,-1.4,D/2)],to:[V(-1.2,-0.2,D/2+4.0),V(0,-1.3,D/2)],fov:[40,38]},
-  cells:{from:[V(-2.2,-0.45,D/2+1.9),V(-2.2,-0.6,D/2)],to:[V(-1.4,-0.4,D/2+1.6),V(-1.4,-0.55,D/2)],fov:[36,32]},
-  follicle:{from:[V(-0.6,-0.7,D/2+4.6),V(0.15,-1.1,D/2)],to:[V(-0.2,-0.4,D/2+3.3),V(0.15,-0.6,D/2)],fov:[36,32]},
-  care:{from:[V(1.8,1.5,D/2+2.4),V(0,-.1,D/2-1)],to:[V(0.9,1.0,D/2+1.6),V(0,-.1,D/2-1)],fov:[40,38]},
-  wide:{from:[V(4.5,3.2,D/2+5.5),V(0,-1.0,0.5)],to:[V(3.2,2.4,D/2+4.4),V(0,-1.0,0.5)],fov:[40,40]},
-};
-const ANCH={plug:V(HERO.x,-0.1,D/2),canal:V(HERO.x,-1.6,D/2),corneum:V(-1.2,Y1+0.02,D/2),epidermis:V(-2.6,-0.6,D/2),dermis:V(-0.9,-2.4,D/2),cells:V(-1.8,-0.55,D/2+0.06),surface:V(-0.3,0.08,D/2-1.2),bump:V(HERO.x,0.2,D/2-0.1),hair:V(HERO.x+0.05,0.25,D/2)};
+function dust(c,n,spread,h){const g=new THREE.BufferGeometry();const p=new Float32Array(n*3);for(let i=0;i<n;i++){p[i*3]=(rnd()-.5)*spread;p[i*3+1]=rnd()*h-h/4;p[i*3+2]=(rnd()-.5)*spread}
+  g.setAttribute('position',new THREE.BufferAttribute(p,3));const m=new THREE.Points(g,new THREE.PointsMaterial({color:c,size:0.022,transparent:true,opacity:.45}));S.add(m);return m}
 
 // ---------- overlay ----------
-let TL=null;const $=id=>document.getElementById(id);
-const ease=t=>t<.5?2*t*t:1-Math.pow(-2*t+2,2)/2;
+let TL=null,SET=null;const $=id=>document.getElementById(id);
 window.setup=function(tl){TL=tl;document.documentElement.style.setProperty('--hi',tl.palette.hi||'#ffd84a');
+  SET=({skin:buildSkin,vessel:buildVessel,eye:buildEye}[tl.set||'skin']||buildSkin)();
   $('title').innerHTML=tl.titleHtml;$('series').textContent=tl.series||'';
-  const g=$('grain').getContext('2d');const im=g.createImageData(270,480);for(let i=0;i<im.data.length;i+=4){const v=hash(i,7)*255;im.data[i]=im.data[i+1]=im.data[i+2]=v;im.data[i+3]=255}g.putImageData(im,0,0)};
+  $('glow').style.background=`radial-gradient(ellipse 60% 40% at 50% 45%,${tl.set==='vessel'?'#ff3a2a':tl.set==='eye'?'#d0a070':'#ff9a70'} 0%,transparent 70%)`;
+  const g=$('grain').getContext('2d');const im=g.createImageData(360,640);for(let i=0;i<im.data.length;i+=4){const v=hash(i,7)*255;im.data[i]=im.data[i+1]=im.data[i+2]=v;im.data[i+3]=255}g.putImageData(im,0,0);
+  if(tl.timeline){const st=tl.timeline.stages;$('tlbar').querySelector('.names').innerHTML=st.map((n,i)=>`<span style="left:${i/(st.length-1)*100}%">${n}</span>`).join('');
+    $('tlbar').querySelector('.track').insertAdjacentHTML('beforeend',st.map((n,i)=>`<div class="dot" style="left:${i/(st.length-1)*100}%"></div>`).join(''))}};
 function proj(v){const p=v.clone().project(cam);return [(p.x*.5+.5)*1080,(-p.y*.5+.5)*1920,p.z]}
 
 window.render=function(t){
   const sc=TL.scenes;let k=sc.findIndex(s=>t<s.end+(s.final?9:0.22));if(k<0)k=sc.length-1;const s=sc[k];
-  const nxt=sc[k+1];const segEnd=nxt?nxt.start:TL.total;const segStart=k?s.start:0;const u=Math.min(1,Math.max(0,(t-segStart)/(segEnd-segStart)));
-  const shot=SHOTS[s.shot||(s.isCta?'wide':'section')];const e=ease(u);
-  cam.position.lerpVectors(shot.from[0],shot.to[0],e);const look=shot.from[1].clone().lerp(shot.to[1],e);
-  cam.fov=shot.fov[0]+(shot.fov[1]-shot.fov[0])*e;cam.updateProjectionMatrix();
-  cam.position.x+=Math.sin(t*0.7)*0.03;cam.position.y+=Math.sin(t*0.9+1)*0.02;cam.lookAt(look);
-  // fade through black at cuts
-  const dc=Math.min(Math.abs(t-segStart),nxt?Math.abs(segEnd-t):9);$('fade').style.opacity=(k&&dc<0.12)?(1-dc/0.12)*0.85:(t<0.1?1-t/0.1:0);
-  // animation states
-  key.position.set(...(k===0?[-7,2.2,4]:[-4,8,6]));
-  placeCells(t);
-  const care=s.shot==='care'||s.fx==='moist';const ct=care?(t-segStart):0;
-  drops.forEach(m=>{const d=m.userData;const y=2.2-((ct*2.2+d.d)%2.6);m.visible=care&&ct>d.d*0.4&&y>0.22;m.position.set(d.x,y,d.z);m.scale.set(d.s*.85,d.s*1.25,d.s*.85)});
-  sheen.material.opacity=care?Math.min(.38,ct*0.18):0;
-  const shrink=s.fx==='moist'?Math.min(1,ct/3)*0.35:0;plug.scale.set(1-shrink,1.6-shrink,.8);
-  plugMat.emissiveIntensity=(s.label&&s.label.at==='plug')?0.6+0.5*(0.5+0.5*Math.sin(t*6)):0.6;
-  flakes.forEach((f,i)=>{f.rotation.z+=0.004;f.position.y+=Math.sin(t*2+i)*0.0006});
-  motes.rotation.y=t*0.02;
+  const nxt=sc[k+1];const segEnd=nxt?nxt.start:TL.total;const segStart=k?s.start:0;const u=clamp((t-segStart)/(segEnd-segStart));const ct=t-segStart;
+  if(SET.custom)SET.camera(t,s,u,segStart);
+  else{const shot=SET.shots[s.shot]||SET.shots[s.isCta?'wide':SET.def];const e=ease(u);
+    cam.position.lerpVectors(shot.from[0],shot.to[0],e);const look=shot.from[1].clone().lerp(shot.to[1],e);
+    cam.fov=shot.fov[0]+(shot.fov[1]-shot.fov[0])*e;cam.updateProjectionMatrix();
+    cam.position.x+=Math.sin(t*0.7)*0.025;cam.position.y+=Math.sin(t*0.9+1)*0.018;cam.lookAt(look)}
+  const dc=Math.min(Math.abs(t-segStart),nxt?Math.abs(segEnd-t):9);$('fade').style.opacity=(k&&dc<0.14)?(1-dc/0.14)*0.9:(t<0.1?1-t/0.1:0);
+  s._prevFx=k?sc[k-1].fx:null;SET.update(t,s,ct,k);
   R.render(S,cam);
-  // title on hook only
-  const hook=k===0;$('title').style.opacity=hook?1:0;$('series').style.opacity=hook?1:0;
-  $('title').style.transform=`scale(${hook?1+0.03*Math.min(1,t/0.3):1})`;
-  // label + leader line
-  let svg='',labs='';
-  if(s.label&&ANCH[s.label.at]){const a=Math.min(1,Math.max(0,(t-s.start-0.15)/0.35));const [x,y]=proj(ANCH[s.label.at]);
-    const lx=s.label.side==='right'?Math.min(1000,x+260):Math.max(80,x-260),ly=Math.max(560,y-(s.label.up??240));
-    const L=Math.hypot(lx-x,ly-y);
-    svg+=`<circle cx="${x}" cy="${y}" r="${12*a}" fill="none" stroke="#fff" stroke-width="4"/><circle cx="${x}" cy="${y}" r="5" fill="#fff" opacity="${a}"/>`;
+  const hook=k===0;$('title').style.opacity=hook?1:0;$('series').style.opacity=hook?1:0;$('title').style.transform=`scale(${hook?1+0.03*Math.min(1,t/0.3):1})`;
+  // timeline bar + counter
+  const tlOn=TL.timeline&&s.stage!=null&&!hook;$('tlbar').style.opacity=tlOn?1:0;$('counter').style.opacity=tlOn&&s.counter?1:0;
+  if(tlOn){const st=TL.timeline.stages,n=st.length-1;const prev=k>0&&sc[k-1].stage!=null?sc[k-1].stage:0;const pos=(prev+(s.stage-prev)*ease(clamp(ct/0.8)))/n*100;
+    $('tlbar').querySelector('.fill').style.width=pos+'%';$('tlbar').querySelectorAll('.dot').forEach((d,i)=>d.classList.toggle('on',i<=s.stage));$('tlbar').querySelectorAll('.names span').forEach((d,i)=>d.classList.toggle('on',i===s.stage));
+    if(s.counter)$('counter').innerHTML=`${s.counter}<small>${s.counterSub||''}</small>`}
+  // label + leader line (anchor point in 3D)
+  let svg='',labs='';const anc=s.label&&SET.anchors[s.label.at];
+  if(anc){const a=clamp((t-s.start-0.15)/0.35);const [x,y]=proj(anc);const right=s.label.side==='right';
+    const lx=right?Math.min(1010,x+260):Math.max(70,x-260),ly=clamp(y-(s.label.up??240),560,1280);
+    svg+=`<circle cx="${x}" cy="${y}" r="${14*a}" fill="none" stroke="#fff" stroke-width="4"/><circle cx="${x}" cy="${y}" r="5" fill="#fff" opacity="${a}"/>`;
     svg+=`<line x1="${x}" y1="${y}" x2="${x+(lx-x)*a}" y2="${y+(ly-y)*a}" stroke="#fff" stroke-width="3.5" opacity=".95"/>`;
-    svg+=`<line x1="${lx}" y1="${ly}" x2="${lx+(s.label.side==='right'?-1:1)*0}" y2="${ly}" stroke="#fff" stroke-width="3.5"/>`;
-    const n=Math.round(s.label.text.length*Math.min(1,Math.max(0,(t-s.start-0.4)/0.5)));
-    labs+=`<div class="lab" style="left:${s.label.side==='right'?lx-10:lx}px;top:${ly-58}px;transform:translateX(${s.label.side==='right'?'-100%':'0'})">${s.label.text.slice(0,n)}<small>${a>=1&&n>=s.label.text.length?(s.label.sub||''):''}</small></div>`}
+    const n=Math.round(s.label.text.length*clamp((t-s.start-0.4)/0.5));
+    labs+=`<div class="lab" style="left:${right?lx-10:lx}px;top:${ly-60}px;transform:translateX(${right?'-100%':'0'})">${s.label.text.slice(0,n)}<small>${a>=1&&n>=s.label.text.length?(s.label.sub||''):''}</small></div>`}
   $('svg').innerHTML=svg;$('labs').innerHTML=labs;
-  // captions: 3-word chunks
-  let html='';const ch=s.chunks.find((c,i)=>t>=c[0][1]-0.05&&(i===s.chunks.length-1||t<s.chunks[i+1][0][1]-0.05));
-  if(ch&&!s.isCta||ch&&s.isCta)html=ch.map(w=>`<span class="${t>=w[1]-0.05?'on':''}">${w[0]}</span>`).join(' ');
-  $('cap').innerHTML=html;$('cap').style.top=(hook?1340:1380)+'px';
+  // karaoke captions in 3-word chunks
+  const ch=s.chunks.find((c,i)=>t>=c[0][1]-0.05&&(i===s.chunks.length-1||t<s.chunks[i+1][0][1]-0.05));
+  $('cap').innerHTML=ch?ch.map(w=>`<span class="${t>=w[1]-0.05?'on':''}">${w[0]}</span>`).join(' '):'';
   const note=s.note&&t>s.start+0.3;$('note').hidden=!note;if(note)$('note').textContent=s.note;
 };
 window.__ready=true;

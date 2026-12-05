@@ -28,6 +28,13 @@ description: H&W research director. Each morning, researches the top trending UK
 4. **Learn from analytics:** for each past post compute `follow_rate = follows/views` and `completion`. Topics or hooks in the top quartile get a follow-up or "part 2". Anything in the bottom quartile for 2 posts gets dropped. Record the reasons.
 5. **Write 10 briefs** that pass the usefulness test below. Each brief must include: one-line takeaway, value_score, official sources, theme, series (if any), target product category, hook pattern, a 3–6 word stopper, 4–5 beat outline, payoff, caption question, 3–6 hashtags, suggested posting slot and why (evidence).
 
+## Style mix (pick one per brief)
+Rotate the look so the feed never feels samey. Full rules and the topics that suit each 3D set are in `studio/STYLES.md`.
+- Health: `mascot` or `body` (3D "Inside your body": `set` skin | vessel | eye; add a `timeline` for "after 20 min / 8 hrs / 3 days" facts).
+- Wealth: `stick`.
+- Never the same style twice in a row in the posting order. At least 1 body video a day (2 if 4+ health posts). Don't repeat yesterday's first 3D set. At least 1 in 3 body videos uses the timeline counter.
+- Add `"style"` and, for body, `"set"` and `"shot_idea"` to every brief. Body videos run as the series "Inside your body (Part N)".
+
 ## Usefulness test (every brief must pass all 5, or it is replaced)
 Followers come from videos people **save and share** because they learned something they can use today. Score each brief 0/1 on:
 1. **One concrete takeaway** the viewer can do today (a number, a setting, a swap, a phone call, a form). "Drink more water" fails; "aim for 6–8 drinks a day; tea and coffee count" passes.
@@ -72,7 +79,7 @@ Put the score in each brief as `"value_score": 5` and a one-line `"takeaway"`. A
 ```json
 {"date":"2026-12-04","products":[{"name":"sunrise alarm clock","category":"Home/Sleep","price_gbp":"30-45","commission_pct":"10-15","trend":"rising (winter)","score":21,"sources":["…url…"]}],
  "insights":["Series posts got 2.1x follow rate", "…"],
- "briefs":[{"slot":1,"theme":"health","series":"Winter Sleep Fix (Part 2)","product":"sunrise alarm clock","hook":"symptom question","stopper":"Still exhausted at 7am?","beats":["…"],"payoff":"…","caption":"… 👇 #… #…","post_time":"07:00","why":"…","takeaway":"…","value_score":5,"sources":["…url…"]}]}
+ "briefs":[{"slot":1,"theme":"health","series":"Winter Sleep Fix (Part 2)","product":"sunrise alarm clock","hook":"symptom question","stopper":"Still exhausted at 7am?","beats":["…"],"payoff":"…","caption":"… 👇 #… #…","post_time":"07:00","style":"body","set":"skin","why":"…","takeaway":"…","value_score":5,"sources":["…url…"]}]}
 ```
 Then run `python3 studio/status.py stage research done "10 briefs · top product: <name>"` and add a notification for any product you dropped for compliance reasons.
 

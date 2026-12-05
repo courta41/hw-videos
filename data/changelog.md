@@ -15,3 +15,7 @@
 
 ## 2026-12-05 (prototype)
 - New 3D "inside the body" style: `"style": "body"` -> studio/stage_body.html (three.js r170 in studio/vendor). Scenes take `shot` (surface, cells, follicle, dive, care, section, wide), `label` {text, sub, at, side, up}, `fx` ("moist"). Why: owner asked for videos like a 3D medical explainer that got 1.5K shares; AI video costs 1,450-14,000 credits per clip.
+
+## 2026-12-05 (later): 3D "Inside your body" style added
+- New stage `studio/stage_body.html` with three 3D sets (skin cross-section, bloodstream, eye macro), typed labels, and a timeline + counter overlay.
+- Style rotation rules in `studio/STYLES.md`; skills 1 and 2 now pick and write a style per video. Playbook gains `styles`.

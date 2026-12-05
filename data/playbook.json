@@ -1,42 +1,65 @@
 {
-  "voices": {
-    "health": "kJHPBaweVpSJiD8OuOZY",
-    "health_name": "H&W Health (peach mascot)",
-    "wealth": "hDAJxS2FDzEX6OyHXWol",
-    "wealth_name": "H&W Wealth (stick man)",
-    "model_id": "eleven_v4",
-    "how": "Designed with creative_design_voice on 2026-12-03 (creative_list_voices not available) from the skill-2 descriptions; fastest-paced of 3 previews saved with creative_save_designed_voice. Do not change without the owner's OK."
-  },
-  "do": [
-    "One concrete takeaway per video, with a number from an official UK source (cite in caption)",
-    "Lead with 'most people don't know they can…' (free NHS services, discounts, entitlements)",
-    "Run follow-driving series: NHS services you're not using, Money you might be missing, 7 nights to better sleep, January bill audit",
-    "Show the maths on screen for every wealth claim; check it in python",
-    "Caption ends with a question and what's coming next (Part N tomorrow)",
-    "Space posts at least 2-3 hours apart, max 4 a day (3 Dec: 15 posts in 9h -> later posts 0-32 views)",
-    "Saving challenges with an exact total (52 week challenge: best engagement 4.9%)"
+ "voices": {
+  "health": "kJHPBaweVpSJiD8OuOZY",
+  "health_name": "H&W Health (peach mascot)",
+  "wealth": "hDAJxS2FDzEX6OyHXWol",
+  "wealth_name": "H&W Wealth (stick man)",
+  "model_id": "eleven_v4",
+  "how": "Designed with creative_design_voice on 2026-12-03 (creative_list_voices not available) from the skill-2 descriptions; fastest-paced of 3 previews saved with creative_save_designed_voice. Do not change without the owner's OK."
+ },
+ "do": [
+  "One concrete takeaway per video, with a number from an official UK source (cite in caption)",
+  "Lead with 'most people don't know they can…' (free NHS services, discounts, entitlements)",
+  "Run follow-driving series: NHS services you're not using, Money you might be missing, 7 nights to better sleep, January bill audit",
+  "Show the maths on screen for every wealth claim; check it in python",
+  "Caption ends with a question and what's coming next (Part N tomorrow)",
+  "Space posts at least 2-3 hours apart, max 4 a day (3 Dec: 15 posts in 9h -> later posts 0-32 views)",
+  "Saving challenges with an exact total (52 week challenge: best engagement 4.9%)"
+ ],
+ "avoid": [
+  "Generic advice with no number or step ('drink more water', 'save more')",
+  "Product-first videos where the product isn't the real fix",
+  "Unsourced statistics or figures from blogs",
+  "Investing, credit, loans, crypto; cures/treats/weight-loss wording",
+  "Posting bursts (several videos within an hour)"
+ ],
+ "slots": [
+  "12:15",
+  "15:15",
+  "18:15",
+  "20:15"
+ ],
+ "mix": {
+  "value": 0.6,
+  "product": 0.25,
+  "series": 0.15
+ },
+ "experiments": [
+  "Test 'NHS services you're not using' series vs standard tips on follow rate (3 posts each)",
+  "5 Dec: 3-scene 15-19s cuts vs 22-24s (4 Dec) on avg watch time and completion",
+  "6 Dec on: 'Inside your body' 3D videos vs mascot on avg watch time and follow rate"
+ ],
+ "posts_per_day": 4,
+ "styles": {
+  "rotation": [
+   "mascot",
+   "stick",
+   "body",
+   "stick",
+   "mascot",
+   "body"
   ],
-  "avoid": [
-    "Generic advice with no number or step ('drink more water', 'save more')",
-    "Product-first videos where the product isn't the real fix",
-    "Unsourced statistics or figures from blogs",
-    "Investing, credit, loans, crypto; cures/treats/weight-loss wording",
-    "Posting bursts (several videos within an hour)"
+  "body_sets_cycle": [
+   "skin",
+   "vessel",
+   "eye"
   ],
-  "slots": [
-    "12:15",
-    "15:15",
-    "18:15",
-    "20:15"
+  "rules": [
+   "never the same style twice in a row",
+   "at least 1 'Inside your body' 3D video a day",
+   "don't repeat yesterday's first 3D set",
+   "1 in 3 body videos uses the timeline counter"
   ],
-  "mix": {
-    "value": 0.6,
-    "product": 0.25,
-    "series": 0.15
-  },
-  "experiments": [
-    "Test 'NHS services you're not using' series vs standard tips on follow rate (3 posts each)",
-    "5 Dec: 3-scene 15-19s cuts vs 22-24s (4 Dec) on avg watch time and completion"
-  ],
-  "posts_per_day": 4
+  "guide": "studio/STYLES.md"
+ }
 }
