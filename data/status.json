@@ -87,6 +87,15 @@
  ],
  "problems": [
   {
+   "text": "Old daily schedule (trig_013RZ...) also ran at 05:10 without Drive/ElevenLabs - duplicate run; owner to confirm pausing it",
+   "severity": "fix",
+   "skill": "chief",
+   "opened": "2026-12-05T05:23:04Z",
+   "seen": "2026-12-05T05:23:04Z",
+   "status": "open",
+   "count": 1
+  },
+  {
    "text": "Viewers leave at 0:01; completion 4-10%, 0 follows from ~2,700 views",
    "severity": "fix",
    "skill": "create",
@@ -286,6 +295,11 @@
   }
  ],
  "log": [
+  {
+   "t": "2026-12-05T05:23:04Z",
+   "skill": "chief",
+   "text": "problem (fix): Old daily schedule (trig_013RZ...) also ran at 05:10 without Drive/ElevenLabs - duplicate run; owner to confirm pausing it"
+  },
   {
    "t": "2026-12-05T05:22:41Z",
    "skill": "chief",
@@ -683,5 +697,5 @@
   "finished": "2026-12-05T05:22:41Z",
   "summary": "2026-12-05: 4 videos (ElevenLabs, 16-19s) in Drive; 4 posts/day. Followers 0/500. Owner: H&W Publisher chat -> 'publish'."
  },
- "updated": "2026-12-05T05:22:41Z"
+ "updated": "2026-12-05T05:23:04Z"
 }
