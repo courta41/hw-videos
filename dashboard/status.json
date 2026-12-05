@@ -91,9 +91,9 @@
    "severity": "fix",
    "skill": "chief",
    "opened": "2026-12-05T05:23:04Z",
-   "seen": "2026-12-05T05:23:04Z",
+   "seen": "2026-12-05T05:25:31Z",
    "status": "open",
-   "count": 1
+   "count": 2
   },
   {
    "text": "Viewers leave at 0:01; completion 4-10%, 0 follows from ~2,700 views",
@@ -222,6 +222,18 @@
  ],
  "notifications": [
   {
+   "t": "2026-12-05T08:08:58Z",
+   "text": "New 3D 'Inside your body' style (skin, bloodstream, eye) added; videos now rotate styles daily. 3 prototypes in H&W Daily.",
+   "severity": "info",
+   "link": null
+  },
+  {
+   "t": "2026-12-05T05:25:31Z",
+   "text": "Duplicate schedule ran again (no Drive, ElevenLabs or GitHub push access): it rendered 10 extra Kokoro-voice videos for 5 Dec that exist only in its cloud session and are not in Drive. Nothing to publish from it. Please pause or delete the old routine so it stops using run time",
+   "severity": "action",
+   "link": null
+  },
+  {
    "t": "2026-12-05T05:22:41Z",
    "text": "Backlog for 6-8 Dec (ElevenLabs credits ~570 until 9 Dec): 4 Dec videos 2,3,5,7,9,10 and 3 Dec videos 07,10 are ready in Drive",
    "severity": "info",
@@ -295,6 +307,11 @@
   }
  ],
  "log": [
+  {
+   "t": "2026-12-05T05:25:31Z",
+   "skill": "chief",
+   "text": "Duplicate run (old schedule) finished: 10 Kokoro-voice videos rendered + QA pass, not uploaded (no Drive connector), commits not pushed (repo not authorised). Main run's results above are unchanged."
+  },
   {
    "t": "2026-12-05T05:23:04Z",
    "skill": "chief",
@@ -697,5 +714,5 @@
   "finished": "2026-12-05T05:22:41Z",
   "summary": "2026-12-05: 4 videos (ElevenLabs, 16-19s) in Drive; 4 posts/day. Followers 0/500. Owner: H&W Publisher chat -> 'publish'."
  },
- "updated": "2026-12-05T05:23:04Z"
+ "updated": "2026-12-05T08:08:58Z"
 }
