@@ -112,9 +112,9 @@ function buildSkin(){
     const g=new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts),60,0.018,8);const p=g.attributes.position;// taper towards the tip
     for(let i=0;i<p.count;i++){const seg=Math.floor(i/9)/60;if(seg>0.7){}}const h=new THREE.Mesh(g,hairMat);h.castShadow=true;S.add(h)}
   // keratin plug: smooth layered onion
-  const plugGrp=new THREE.Group();plugGrp.position.set(HERO.x,-0.06,D/2-0.06);S.add(plugGrp);
-  const plugMat=new THREE.MeshPhysicalMaterial({color:0xf1dcb0,roughness:.38,clearcoat:.5,clearcoatRoughness:.4,sheen:.5,sheenColor:new THREE.Color(0xfff3d6),emissive:0x2a1a08,emissiveIntensity:.5});
-  for(let i=0;i<4;i++){const m=new THREE.Mesh(lumpy(new THREE.SphereGeometry(0.2-i*0.03,48,36),0.18,4+i),plugMat);m.scale.set(1,1.6,.8);m.position.y=-i*0.05;m.castShadow=true;plugGrp.add(m)}
+  const plugGrp=new THREE.Group();plugGrp.position.set(HERO.x,-0.1,D/2-0.06);S.add(plugGrp);
+  const plugMat=new THREE.MeshPhysicalMaterial({color:0xeed8b4,roughness:.62,clearcoat:.15,clearcoatRoughness:.4,sheen:.5,sheenColor:new THREE.Color(0xfff3d6),emissive:0x2a1a08,emissiveIntensity:.5});
+  for(let i=0;i<4;i++){const m=new THREE.Mesh(lumpy(new THREE.SphereGeometry(0.14-i*0.022,48,36),0.32,5+i),plugMat);m.scale.set(1,1.35,.75);m.position.y=-i*0.05;m.castShadow=true;plugGrp.add(m)}
   // keratinocytes: soft glossy cells, flatten towards the surface
   const cellG=new THREE.SphereGeometry(0.11,24,18);const cellM=new THREE.MeshPhysicalMaterial({color:0xf0a08c,roughness:.45,clearcoat:.3,sheen:.3,sheenColor:new THREE.Color(0xff8a78)});
   const NC=950;const cells=new THREE.InstancedMesh(cellG,cellM,NC);const base=[];const tmp=new THREE.Object3D();
@@ -259,8 +259,8 @@ window.render=function(t){
     if(s.counter)$('counter').innerHTML=`${s.counter}<small>${s.counterSub||''}</small>`}
   // label + leader line (anchor point in 3D)
   let svg='',labs='';const anc=s.label&&SET.anchors[s.label.at];
-  if(anc){const a=clamp((t-s.start-0.15)/0.35);const [x,y]=proj(anc);const right=s.label.side==='right';
-    const lx=right?Math.min(1010,x+260):Math.max(70,x-260),ly=clamp(y-(s.label.up??240),560,1280);
+  if(anc){const a=clamp((t-s.start-0.15)/0.35);let [x,y]=proj(anc);x=clamp(x,60,1020);let right=s.label.side==='right';if(right&&x>760)right=false;else if(!right&&x<320)right=true;
+    const lw=Math.max(s.label.text.length*29,(s.label.sub||'').length*18)+20;const lx=right?clamp(x+260,40+lw,1030):clamp(x-260,50,1040-lw),ly=clamp(y-(s.label.up??240),560,1280);
     svg+=`<circle cx="${x}" cy="${y}" r="${14*a}" fill="none" stroke="#fff" stroke-width="4"/><circle cx="${x}" cy="${y}" r="5" fill="#fff" opacity="${a}"/>`;
     svg+=`<line x1="${x}" y1="${y}" x2="${x+(lx-x)*a}" y2="${y+(ly-y)*a}" stroke="#fff" stroke-width="3.5" opacity=".95"/>`;
     const n=Math.round(s.label.text.length*clamp((t-s.start-0.4)/0.5));
