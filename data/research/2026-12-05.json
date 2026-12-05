@@ -1,0 +1,60 @@
+{
+ "date": "2026-12-05",
+ "products": [],
+ "insights": [
+  "Posting volume cut to 4/day (owner, 4 Dec): 15 posts on 3 Dec stalled distribution after the first 6",
+  "Best engagement: 52 week challenge (4.9%) -> 1p challenge follow-up",
+  "Drop-off at 0:01 and 4-10% completion -> experiment: 3-scene 15-17s cut with the number in the first line",
+  "ElevenLabs credits ~1,400 until 9 Dec: 4 voiced videos today; 8 ready videos held as backlog for 6-8 Dec"
+ ],
+ "briefs": [
+  {
+   "slot": 1,
+   "id": "2026-12-05_h11",
+   "theme": "health",
+   "series": "NHS services you're not using (Part 2)",
+   "takeaway": "40-74 in England: a free NHS Health Check every 5 years; ask your GP surgery",
+   "value_score": 5,
+   "sources": [
+    "https://www.nhs.uk/conditions/nhs-health-check/what-is-an-nhs-health-check/"
+   ],
+   "product": "(value) NHS service"
+  },
+  {
+   "slot": 2,
+   "id": "2026-12-05_w11",
+   "theme": "wealth",
+   "series": null,
+   "takeaway": "1p a day rising by 1p = £667.95 in a year (python: sum 1..365 = 66,795p)",
+   "value_score": 5,
+   "sources": [
+    "calculation"
+   ],
+   "product": "(value) saving challenge"
+  },
+  {
+   "slot": 3,
+   "id": "2026-12-05_h12",
+   "theme": "health",
+   "series": null,
+   "takeaway": "Consider 10 micrograms vitamin D a day Oct-Mar; never more than 100 micrograms",
+   "value_score": 5,
+   "sources": [
+    "https://www.nhs.uk/conditions/vitamins-and-minerals/vitamin-d/"
+   ],
+   "product": "(value) vitamin D"
+  },
+  {
+   "slot": 4,
+   "id": "2026-12-05_w12",
+   "theme": "wealth",
+   "series": "Money you might be missing (Part 2)",
+   "takeaway": "Warm Home Discount: £150 off electricity for means-tested benefit households; mostly automatic",
+   "value_score": 5,
+   "sources": [
+    "https://www.gov.uk/government/consultations/continuing-the-warm-home-discount-scheme/outcome/continuing-the-warm-home-discount-scheme-government-response-accessible-webpage"
+   ],
+   "product": "(value) entitlement"
+  }
+ ]
+}

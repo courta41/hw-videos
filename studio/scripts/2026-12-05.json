@@ -1,0 +1,160 @@
+{
+ "videos": [
+  {
+   "id": "2026-12-05_h11",
+   "palette": 2,
+   "title": "NHS services you're not using: Part 2",
+   "titleHighlight": [
+    "Part 2"
+   ],
+   "tease": "It's free 👀",
+   "scenes": [
+    {
+     "text": "Aged *40 to 74*? The NHS owes you a free check.",
+     "say": "Aged forty to seventy four? The N H S owes you a free check.",
+     "stopper": "Aged <em>40–74</em>? Read this 🩺",
+     "icon": "heart",
+     "mood": "surprised",
+     "gesture": "up"
+    },
+    {
+     "text": "The NHS Health Check looks at your risk of heart disease, stroke and *diabetes*.",
+     "say": "The N H S Health Check looks at your risk of heart disease, stroke and diabetes.",
+     "icon": "check",
+     "label": "HEALTH CHECK",
+     "mood": "happy",
+     "gesture": "explain"
+    },
+    {
+     "text": "It's free *every 5 years*. Not invited yet? Ask your GP surgery.",
+     "say": "It's free every five years. Not invited yet? Ask your G P surgery.",
+     "icon": "phone",
+     "label": "TODAY",
+     "note": "England · if you don't already have these conditions",
+     "mood": "excited",
+     "gesture": "point"
+    }
+   ],
+   "caption": "NHS services you're not using, Part 2 🩺 Have you had yours? 👇 Part 3 tomorrow. Source: NHS #nhshealthcheck #nhs #healthtips #ukhealth #didyouknow",
+   "product": "(value) NHS service"
+  },
+  {
+   "id": "2026-12-05_h12",
+   "palette": 3,
+   "title": "The winter vitamin most of us miss",
+   "titleHighlight": [
+    "winter"
+   ],
+   "tease": "Takes 2 seconds a day ☀️",
+   "scenes": [
+    {
+     "text": "Short, dark days mean less *vitamin D* from sunlight.",
+     "stopper": "No <em>sun</em> till March? ☁️",
+     "icon": "sun",
+     "mood": "surprised",
+     "gesture": "up"
+    },
+    {
+     "text": "The NHS says consider *10 micrograms* a day in autumn and winter.",
+     "say": "The N H S says consider ten micrograms a day in autumn and winter.",
+     "icon": "pill",
+     "label": "NHS ADVICE",
+     "mood": "happy",
+     "gesture": "point"
+    },
+    {
+     "text": "That's the full amount. *Don't* take more than 100 a day.",
+     "say": "That's the full amount. Don't take more than a hundred a day.",
+     "icon": "check",
+     "label": "THE NUMBER",
+     "note": "October to March · Source: NHS",
+     "mood": "think",
+     "gesture": "explain"
+    }
+   ],
+   "caption": "The winter vitamin most of us miss ☀️ Do you take it? 👇 Source: NHS #vitamind #winterhealth #nhs #healthtips #ukhealth",
+   "product": "(value) vitamin D"
+  },
+  {
+   "id": "2026-12-05_w11",
+   "style": "stick",
+   "title": "The 1p challenge",
+   "titleHighlight": [
+    "1p"
+   ],
+   "tease": "Day 365 surprises people 😮",
+   "cta": "Follow for daily money tips!",
+   "scenes": [
+    {
+     "text": "Save *1p* on day 1, 2p on day 2, 3p on day 3…",
+     "say": "Save one p on day one, two p on day two, three p on day three.",
+     "stopper": "Save <em>1p</em> a day? 🪙",
+     "set": "sofa",
+     "action": "think",
+     "mood": "happy"
+    },
+    {
+     "text": "Keep going for a year and you'll have *£667.95*.",
+     "say": "Keep going for a year and you'll have six hundred and sixty seven pounds ninety five.",
+     "set": "stage",
+     "action": "count",
+     "mood": "think",
+     "big": {
+      "text": "1p + 2p + … + 365p",
+      "sub": "= £667.95"
+     }
+    },
+    {
+     "text": "Start on the *1st* of January. Too hard in December? Do it in reverse.",
+     "say": "Start on the first of January. Too hard in December? Do it in reverse.",
+     "action": "celebrate",
+     "mood": "money",
+     "coins": "in",
+     "note": "Reverse: start at £3.65, end at 1p"
+    }
+   ],
+   "caption": "The 1p challenge 🪙 Would you try it? 👇 Save this for January. #savingchallenge #moneytips #ukmoney #savingmoney #1pchallenge",
+   "product": "(value) saving challenge"
+  },
+  {
+   "id": "2026-12-05_w12",
+   "style": "stick",
+   "title": "Money you might be missing: Part 2",
+   "titleHighlight": [
+    "Part 2"
+   ],
+   "tease": "Most get it automatically 👀",
+   "cta": "Follow for daily money tips!",
+   "scenes": [
+    {
+     "text": "On a means-tested benefit? You could get *£150* off your electricity bill.",
+     "say": "On a means tested benefit? You could get a hundred and fifty pounds off your electricity bill.",
+     "stopper": "<em>£150</em> off your bill? ⚡",
+     "set": "sofa",
+     "action": "shock",
+     "mood": "shock"
+    },
+    {
+     "text": "It's the *Warm Home Discount*, paid between October and March.",
+     "set": "stage",
+     "action": "point",
+     "mood": "happy",
+     "big": {
+      "text": "£150",
+      "sub": "off your electricity bill"
+     }
+    },
+    {
+     "text": "Most people get it *automatically*. Not sure? Search Warm Home Discount on GOV.UK.",
+     "say": "Most people get it automatically. Not sure? Search Warm Home Discount on gov dot UK.",
+     "action": "celebrate",
+     "mood": "money",
+     "coins": "in",
+     "note": "England & Wales · Scotland has its own rules"
+    }
+   ],
+   "caption": "Money you might be missing, Part 2 ⚡ Did you get yours? 👇 Part 3 tomorrow. Source: GOV.UK #warmhomediscount #energybills #moneytips #ukmoney #costofliving",
+   "product": "(value) entitlement"
+  }
+ ]
+}

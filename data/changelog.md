@@ -6,3 +6,9 @@
 ## 2026-12-04
 - qa.py: SAY_FIX maps "UTIs" -> "U T Is"; number words include ml/mil and first/st, so "150ml" = "a hundred and fifty mil" and "1st" = "first". Why: subtitle-vs-voice false positives on h8 and w9.
 - h6 rewritten: "treat" (banned word) -> "help with"; 4 condition scenes merged into one list to bring 27.7s under 24s. w8: closing scene cut to a note (27.5s -> under 24s).
+
+## 2026-12-05
+- Playbook: posts_per_day 4, slots 12:15/15:15/18:15/20:15. Why: 3 Dec analytics, first 6 posts ~440 views each, the 9 after 17:00 got 0-32; owner cut 4 Dec to 4 posts.
+- Today's batch is 4 videos (2 health, 2 wealth), not 10. Why: 4/day posting; ElevenLabs credits ~1,400 until 9 Dec; 8 ready videos held as backlog (4 Dec: 2,3,5,7,9,10; 3 Dec: 07, 10).
+- Experiment: 3-scene cuts (15.9-19.1s). Why: viewers leave at 0:01, completion 4-10%.
+- qa.py: SAY_FIX maps GOV.UK -> "gov dot UK" (false positive on w12).

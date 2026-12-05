@@ -12,7 +12,7 @@ import numpy as np, soundfile as sf
 HERE = os.path.dirname(os.path.abspath(__file__))
 BANNED_HEALTH = r"\b(cure[sd]?|treat(s|ment)?|guarantee[sd]?|heals?|detox|prevents?|fat[- ]burn\w*|lose weight|weight loss)\b"
 BANNED_WEALTH = r"\b(invest\w*|crypto\w*|bitcoin|trading|shares|stocks?|loan|credit card|get rich|passive income|guaranteed)\b"
-SAY_FIX = {"NHS": "N H S", "GP": "G P", "LED": "L E D", "UTIs": "U T Is"}
+SAY_FIX = {"NHS": "N H S", "GP": "G P", "LED": "L E D", "UTIs": "U T Is", "GOV.UK": "gov dot UK"}
 
 
 def sh(cmd):

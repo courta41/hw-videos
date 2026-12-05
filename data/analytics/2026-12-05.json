@@ -1,0 +1,136 @@
+{
+  "date": "2026-12-05",
+  "source": "analytics_2026-12-04.json (collected 4 Dec 08:10)",
+  "followers": 0,
+  "totals": {
+    "posts_live": 16,
+    "views": 2727,
+    "likes": 61,
+    "shares": 1,
+    "saves": 3,
+    "new_followers": 0
+  },
+  "per_post": [
+    {
+      "caption": "What your Christmas lights really cost",
+      "posted": "2026-12-03 12:30",
+      "views": 440,
+      "engagement": 0.009,
+      "share_rate": 0.0,
+      "avg_watch_s": 5.9,
+      "completion_pct": 10.1,
+      "new_followers": 0
+    },
+    {
+      "caption": "Sleeping in at the weekend feels like",
+      "posted": "2026-12-03 13:34",
+      "views": 436,
+      "engagement": 0.041,
+      "share_rate": 0.0,
+      "avg_watch_s": 5.36,
+      "completion_pct": 5.9,
+      "new_followers": 0
+    },
+    {
+      "caption": "The batch cook maths",
+      "posted": "2026-12-03 13:43",
+      "views": 442,
+      "engagement": 0.016,
+      "share_rate": 0.0,
+      "avg_watch_s": 7.17,
+      "completion_pct": 9.5,
+      "new_followers": 0
+    },
+    {
+      "caption": "Catch it, bin it, kill it",
+      "posted": "2026-12-03 13:49",
+      "views": 478,
+      "engagement": 0.021,
+      "share_rate": 0.0,
+      "avg_watch_s": 5.44,
+      "completion_pct": 6.0,
+      "new_followers": 0
+    },
+    {
+      "caption": "The 52 week challenge",
+      "posted": "2026-12-03 13:52",
+      "views": 432,
+      "engagement": 0.049,
+      "share_rate": 0.0023,
+      "avg_watch_s": 6.03,
+      "completion_pct": 8.7,
+      "new_followers": 0
+    },
+    {
+      "caption": "Winter Body Fix, Part 1",
+      "posted": "2026-12-03 16:20",
+      "views": 464,
+      "engagement": 0.011,
+      "share_rate": 0.0,
+      "avg_watch_s": 3.96,
+      "completion_pct": 4.1,
+      "new_followers": 0
+    },
+    {
+      "caption": "Tumble dryer vs heated airer",
+      "posted": "2026-12-03 18:30",
+      "views": 3,
+      "engagement": 0.0,
+      "share_rate": 0.0,
+      "avg_watch_s": 0,
+      "completion_pct": 0,
+      "new_followers": 0
+    },
+    {
+      "caption": "The lower back desk fix",
+      "posted": "2026-12-03 19:25",
+      "views": 32,
+      "engagement": 0.0,
+      "share_rate": 0.0,
+      "avg_watch_s": 2.87,
+      "completion_pct": 0,
+      "new_followers": 0
+    }
+  ],
+  "top3": [
+    {
+      "caption": "The 52 week challenge",
+      "why": "best engagement 4.9% (19 likes, 1 share, 1 save); saving challenge with a clear number"
+    },
+    {
+      "caption": "Sleeping in at the weekend feels like",
+      "why": "16 likes + 2 saves; relatable hook"
+    },
+    {
+      "caption": "The batch cook maths",
+      "why": "longest watch 7.2s"
+    }
+  ],
+  "bottom3": [
+    {
+      "caption": "9 posts after 17:00 on 3 Dec",
+      "why": "0-32 views: posted 15 videos in ~9 hours (5 within 20 min); distribution stopped"
+    },
+    {
+      "caption": "Winter Body Fix, Part 1",
+      "why": "lowest watch 3.96s, 4.1% completion"
+    }
+  ],
+  "findings": [
+    "First 6 posts each got ~430-480 views (new-account test pool), 99% For You",
+    "Viewers leave at 0:01; completion 4-10%; avg watch 4-7s of ~22s",
+    "Posting volume: after ~6 posts in a day, later posts got 0-32 views",
+    "Owner cut 4 Dec to 4 posts (12:15, 15:15, 18:15 + 21:00 carousel test)"
+  ],
+  "followers_trend": [
+    {
+      "date": "2026-12-04",
+      "n": 0
+    }
+  ],
+  "projection": {
+    "day7": 0,
+    "confidence": "low",
+    "note": "0 followers after ~2,700 views; only 1 data point"
+  }
+}

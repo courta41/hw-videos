@@ -1,0 +1,64 @@
+[
+  {
+    "id": "2026-12-05_h11",
+    "theme": "health",
+    "verdict": "pass",
+    "duration": 18.5,
+    "lufs": -14.9,
+    "peak": -1.4,
+    "sync_pct": 100,
+    "issues": [],
+    "sheet": "2026-12-05_h11_sheet.jpg"
+  },
+  {
+    "id": "2026-12-05_h12",
+    "theme": "health",
+    "verdict": "pass",
+    "duration": 15.9,
+    "lufs": -15.1,
+    "peak": -1.5,
+    "sync_pct": 100,
+    "issues": [],
+    "sheet": "2026-12-05_h12_sheet.jpg"
+  },
+  {
+    "id": "2026-12-05_w11",
+    "theme": "wealth",
+    "verdict": "pass",
+    "duration": 19.1,
+    "lufs": -15.2,
+    "peak": -1.4,
+    "sync_pct": 100,
+    "issues": [
+      {
+        "severity": "note",
+        "check": "character glitch",
+        "detail": "Character jumps 77px in one frame at 5.87s (1 jumps).",
+        "fix": "Ease the transition (spring/ease) instead of snapping position.",
+        "t": 5.87,
+        "scene": 1
+      }
+    ],
+    "sheet": "2026-12-05_w11_sheet.jpg"
+  },
+  {
+    "id": "2026-12-05_w12",
+    "theme": "wealth",
+    "verdict": "pass",
+    "duration": 18.9,
+    "lufs": -14.9,
+    "peak": -1.4,
+    "sync_pct": 100,
+    "issues": [
+      {
+        "severity": "note",
+        "check": "character glitch",
+        "detail": "Character jumps 79px in one frame at 5.57s (1 jumps).",
+        "fix": "Ease the transition (spring/ease) instead of snapping position.",
+        "t": 5.57,
+        "scene": 1
+      }
+    ],
+    "sheet": "2026-12-05_w12_sheet.jpg"
+  }
+]

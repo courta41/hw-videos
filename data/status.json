@@ -5,39 +5,44 @@
   "days": 7
  },
  "followers": {
-  "current": null,
-  "history": []
+  "current": 0,
+  "history": [
+   {
+    "date": "2026-12-05",
+    "n": 0
+   }
+  ]
  },
  "stages": {
   "analytics": {
    "state": "done",
-   "summary": "No analytics yet (collect not started). Publish reports: batch 12-03 8 scheduled, 2 failed (07 plants, 10 own-brand: 'video not in Drive folder'); batch 12-03b all 10 posted/scheduled",
-   "updated": "2026-12-04T05:11:54Z"
+   "summary": "0 followers · ~2,700 views on first 6 posts, drop at 0:01, later posts throttled · best: 52 week challenge",
+   "updated": "2026-12-05T05:11:30Z"
   },
   "research": {
    "state": "done",
-   "summary": "10 briefs, all value 5/5 with official sources · news hook: price cap +26% from 1 Jan · 3 new series",
-   "updated": "2026-12-04T05:13:38Z"
+   "summary": "4 briefs (posting cut to 4/day) · series: NHS services P2, Money missing P2 · 1p challenge follows best post",
+   "updated": "2026-12-05T05:12:30Z"
   },
   "create": {
    "state": "done",
-   "summary": "10 videos rendered with ElevenLabs voices (1 take each)",
-   "updated": "2026-12-04T05:40:54Z"
+   "summary": "4/4 rendered · ElevenLabs voices · 15.9-19.1s (shorter-cut experiment)",
+   "updated": "2026-12-05T05:17:57Z"
   },
   "review": {
    "state": "done",
-   "summary": "QA: 7 pass, 3 fixed (h6 'treat' wording + length, w8 length, unreadable notes, subtitle checker words)",
-   "updated": "2026-12-04T05:40:54Z"
+   "summary": "4/4 sheets viewed · 1 pass first time · 3 fix (label off screen, 2 checker false alarms)",
+   "updated": "2026-12-05T05:22:04Z"
   },
   "edit": {
    "state": "done",
-   "summary": "h6 rewritten to 'help with' and 4 scenes; w8 trimmed; note chip made white; qa.py word fixes",
-   "updated": "2026-12-04T05:40:54Z"
+   "summary": "h11 label shortened, w11 subtitle '1st', qa.py GOV.UK word · 4/4 pass after 1 loop",
+   "updated": "2026-12-05T05:22:04Z"
   },
   "package": {
    "state": "done",
-   "summary": "10 MP4s + schedule_final.json in Drive H&W Daily/2026-12-04 (08:00-20:15, avoids 10:15/13:15/16:15)",
-   "updated": "2026-12-04T05:40:54Z"
+   "summary": "4 MP4s + schedule_final.json in Drive H&W Daily/2026-12-05 (12:15, 15:15, 18:15, 20:15)",
+   "updated": "2026-12-05T05:22:41Z"
   },
   "publish": {
    "state": "done",
@@ -52,77 +57,53 @@
  },
  "videos": [
   {
-   "id": "2026-12-04_h6",
+   "id": "2026-12-05_h11",
    "theme": "health",
    "stage": "packaged",
-   "updated": "2026-12-04T05:40:54Z",
+   "updated": "2026-12-05T05:22:41Z",
    "verdict": "pass"
   },
   {
-   "id": "2026-12-04_w6",
-   "theme": "wealth",
-   "stage": "packaged",
-   "updated": "2026-12-04T05:40:54Z",
-   "verdict": "pass"
-  },
-  {
-   "id": "2026-12-04_h7",
+   "id": "2026-12-05_h12",
    "theme": "health",
    "stage": "packaged",
-   "updated": "2026-12-04T05:40:54Z",
+   "updated": "2026-12-05T05:22:41Z",
    "verdict": "pass"
   },
   {
-   "id": "2026-12-04_w7",
+   "id": "2026-12-05_w11",
    "theme": "wealth",
    "stage": "packaged",
-   "updated": "2026-12-04T05:40:55Z",
+   "updated": "2026-12-05T05:22:41Z",
    "verdict": "pass"
   },
   {
-   "id": "2026-12-04_h8",
-   "theme": "health",
-   "stage": "packaged",
-   "updated": "2026-12-04T05:40:54Z",
-   "verdict": "pass"
-  },
-  {
-   "id": "2026-12-04_w8",
+   "id": "2026-12-05_w12",
    "theme": "wealth",
    "stage": "packaged",
-   "updated": "2026-12-04T05:40:55Z",
-   "verdict": "pass"
-  },
-  {
-   "id": "2026-12-04_h9",
-   "theme": "health",
-   "stage": "packaged",
-   "updated": "2026-12-04T05:40:54Z",
-   "verdict": "pass"
-  },
-  {
-   "id": "2026-12-04_w9",
-   "theme": "wealth",
-   "stage": "packaged",
-   "updated": "2026-12-04T05:40:55Z",
-   "verdict": "pass"
-  },
-  {
-   "id": "2026-12-04_h10",
-   "theme": "health",
-   "stage": "packaged",
-   "updated": "2026-12-04T05:40:54Z",
-   "verdict": "pass"
-  },
-  {
-   "id": "2026-12-04_w10",
-   "theme": "wealth",
-   "stage": "packaged",
-   "updated": "2026-12-04T05:40:55Z",
+   "updated": "2026-12-05T05:22:41Z",
    "verdict": "pass"
   }
  ],
  "problems": [
+  {
+   "text": "Viewers leave at 0:01; completion 4-10%, 0 follows from ~2,700 views",
+   "severity": "fix",
+   "skill": "create",
+   "opened": "2026-12-05T05:11:30Z",
+   "seen": "2026-12-05T05:11:30Z",
+   "status": "open",
+   "count": 1
+  },
+  {
+   "text": "Distribution stalled on 3 Dec after ~15 posts in 9 hours (later posts 0-32 views); owner cut to 4 posts/day",
+   "severity": "fix",
+   "skill": "publish",
+   "opened": "2026-12-05T05:11:30Z",
+   "seen": "2026-12-05T05:11:30Z",
+   "status": "open",
+   "count": 1
+  },
   {
    "text": "Old daily schedule (trig_013RZ...) also ran at 05:11 without Drive/ElevenLabs - duplicate run; owner to confirm pausing it",
    "severity": "fix",
@@ -138,8 +119,9 @@
    "skill": "publish",
    "opened": "2026-12-04T05:11:54Z",
    "seen": "2026-12-04T05:11:54Z",
-   "status": "open",
-   "count": 1
+   "status": "resolved",
+   "count": 1,
+   "resolved": "2026-12-05T05:11:30Z"
   },
   {
    "text": "ElevenLabs voice listing tool unavailable - voices designed instead (ids in playbook)",
@@ -231,6 +213,18 @@
  ],
  "notifications": [
   {
+   "t": "2026-12-05T05:22:41Z",
+   "text": "Backlog for 6-8 Dec (ElevenLabs credits ~570 until 9 Dec): 4 Dec videos 2,3,5,7,9,10 and 3 Dec videos 07,10 are ready in Drive",
+   "severity": "info",
+   "link": null
+  },
+  {
+   "t": "2026-12-05T05:22:41Z",
+   "text": "Today's 4 videos are in Drive (12:15-20:15). Open the H&W Publisher chat and type 'publish'",
+   "severity": "action",
+   "link": "https://drive.google.com/drive/folders/1EKyV27YeItLtg3B8fvvBnjT-sOXuY1PS"
+  },
+  {
    "t": "2026-12-04T05:41:10Z",
    "text": "Skill 5 says share the day folder 'anyone with the link', but the run rule says never share files publicly. Folder left private for now; decide which rule wins (the publisher's token method still works)",
    "severity": "action",
@@ -292,6 +286,81 @@
   }
  ],
  "log": [
+  {
+   "t": "2026-12-05T05:22:41Z",
+   "skill": "chief",
+   "text": "Run finished: 2026-12-05: 4 videos (ElevenLabs, 16-19s) in Drive; 4 posts/day. Followers 0/500. Owner: H&W Publisher chat -> 'publish'."
+  },
+  {
+   "t": "2026-12-05T05:22:41Z",
+   "skill": "package",
+   "text": "done: 4 MP4s + schedule_final.json in Drive H&W Daily/2026-12-05 (12:15, 15:15, 18:15, 20:15)"
+  },
+  {
+   "t": "2026-12-05T05:22:04Z",
+   "skill": "package",
+   "text": "running: Drive folder 2026-12-05"
+  },
+  {
+   "t": "2026-12-05T05:22:04Z",
+   "skill": "edit",
+   "text": "done: h11 label shortened, w11 subtitle '1st', qa.py GOV.UK word · 4/4 pass after 1 loop"
+  },
+  {
+   "t": "2026-12-05T05:22:04Z",
+   "skill": "review",
+   "text": "done: 4/4 sheets viewed · 1 pass first time · 3 fix (label off screen, 2 checker false alarms)"
+  },
+  {
+   "t": "2026-12-05T05:17:57Z",
+   "skill": "review",
+   "text": "running: QA + sheets"
+  },
+  {
+   "t": "2026-12-05T05:17:57Z",
+   "skill": "create",
+   "text": "done: 4/4 rendered · ElevenLabs voices · 15.9-19.1s (shorter-cut experiment)"
+  },
+  {
+   "t": "2026-12-05T05:12:30Z",
+   "skill": "create",
+   "text": "running: ElevenLabs voices for 4 videos (1 take each)"
+  },
+  {
+   "t": "2026-12-05T05:12:30Z",
+   "skill": "research",
+   "text": "done: 4 briefs (posting cut to 4/day) · series: NHS services P2, Money missing P2 · 1p challenge follows best post"
+  },
+  {
+   "t": "2026-12-05T05:11:30Z",
+   "skill": "chief",
+   "text": "resolved: Batch 2026-12-03: videos 07 (30 plants) and 10 (own-brand swap) failed to publish - 'video not in the Drive folder'"
+  },
+  {
+   "t": "2026-12-05T05:11:30Z",
+   "skill": "create",
+   "text": "problem (fix): Viewers leave at 0:01; completion 4-10%, 0 follows from ~2,700 views"
+  },
+  {
+   "t": "2026-12-05T05:11:30Z",
+   "skill": "publish",
+   "text": "problem (fix): Distribution stalled on 3 Dec after ~15 posts in 9 hours (later posts 0-32 views); owner cut to 4 posts/day"
+  },
+  {
+   "t": "2026-12-05T05:11:30Z",
+   "skill": "analytics",
+   "text": "done: 0 followers · ~2,700 views on first 6 posts, drop at 0:01, later posts throttled · best: 52 week challenge"
+  },
+  {
+   "t": "2026-12-05T05:10:39Z",
+   "skill": "analytics",
+   "text": "running: Reading H&W Analytics in Drive"
+  },
+  {
+   "t": "2026-12-05T05:10:39Z",
+   "skill": "chief",
+   "text": "Daily run started for 2026-12-05"
+  },
   {
    "t": "2026-12-04T05:40:55Z",
    "skill": "chief",
@@ -608,11 +677,11 @@
    "text": "Daily run started for 2026-12-03"
   }
  ],
- "day": "2026-12-04",
+ "day": "2026-12-05",
  "run": {
-  "started": "2026-12-04T05:11:53Z",
-  "finished": "2026-12-04T05:40:55Z",
-  "summary": "2026-12-04: 10 videos packaged to Drive (ElevenLabs voices). Owner: open H&W Publisher chat, type 'publish'. Re-post 12-03 #07 and #10 (failed)."
+  "started": "2026-12-05T05:10:39Z",
+  "finished": "2026-12-05T05:22:41Z",
+  "summary": "2026-12-05: 4 videos (ElevenLabs, 16-19s) in Drive; 4 posts/day. Followers 0/500. Owner: H&W Publisher chat -> 'publish'."
  },
- "updated": "2026-12-04T05:41:10Z"
+ "updated": "2026-12-05T05:22:41Z"
 }
