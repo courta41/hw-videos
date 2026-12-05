@@ -209,16 +209,16 @@ function buildEye(){
   const pupil=new THREE.Mesh(new THREE.CircleGeometry(0.42,96),new THREE.MeshBasicMaterial({color:0x010101}));pupil.position.z=0.004;S.add(pupil);
   const scleraTex=canvasTex(1024,512,(u,v)=>{const n=fbm(u*20,v*20,4);const vein=Math.pow(1-Math.abs(Math.sin(u*40+fbm(u*5,v*5,3)*12)),40)*(v>0.5?1:0.3);return [236-30*n-80*vein,224-40*n-150*vein,220-40*n-150*vein]});
   const ball=new THREE.Mesh(new THREE.SphereGeometry(3.2,96,64,0,Math.PI*2,0.42,Math.PI-0.42),new THREE.MeshPhysicalMaterial({map:scleraTex,roughness:.25,clearcoat:1}));ball.rotation.x=Math.PI/2;ball.position.z=-2.95;S.add(ball);
-  const cornea=new THREE.Mesh(new THREE.SphereGeometry(1.5,96,64,0,Math.PI*2,0,0.95),new THREE.MeshPhysicalMaterial({color:0xffffff,roughness:0,clearcoat:1,transparent:true,opacity:0.12,specularIntensity:1}));cornea.rotation.x=Math.PI/2;cornea.position.z=-0.82;S.add(cornea);
+  const cornea=new THREE.Mesh(new THREE.SphereGeometry(1.5,96,64,0,Math.PI*2,0,0.95),new THREE.MeshPhysicalMaterial({color:0xffffff,roughness:0,clearcoat:1,transparent:true,opacity:0.05,specularIntensity:1}));cornea.rotation.x=Math.PI/2;cornea.position.z=-0.82;S.add(cornea);
   S.add(new THREE.AmbientLight(0xffffff,0.25));
   const spot=new THREE.SpotLight(0xfff2e6,60,20,0.5,0.6,1.2);spot.position.set(2.5,3,5);S.add(spot);S.add(spot.target);
   const ring=new THREE.PointLight(0xbfd8ff,8,10,1.5);ring.position.set(-2,-1,3);S.add(ring);
   // catchlight
-  const glint=new THREE.Mesh(new THREE.CircleGeometry(0.09,32),new THREE.MeshBasicMaterial({color:0xffffff,transparent:true,opacity:.85}));glint.position.set(0.28,0.32,0.66);S.add(glint);
+  const glint=new THREE.Mesh(new THREE.CircleGeometry(0.05,32),new THREE.MeshBasicMaterial({map:canvasTex(64,64,(u,v)=>{const d=Math.hypot(u-.5,v-.5)*2;const a=Math.max(0,1-Math.pow(d,3));return [255*a,255*a,255*a]}),transparent:true,opacity:.95,blending:THREE.AdditiveBlending,depthWrite:false}));glint.scale.set(1.6,1,1);glint.position.set(0.3,0.34,0.66);S.add(glint);
   const motes=dust(0xffffff,300,8,4);
   return {
     shots:{macro:{from:[V(0,0,5.2),V(0,0,0)],to:[V(0,0,3.6),V(0,0,0)],fov:[38,34]},angle:{from:[V(2.6,0.8,3.6),V(0,0,0)],to:[V(1.9,0.5,3.0),V(0,0,0)],fov:[38,36]},
-      pupil:{from:[V(0,0,3.2),V(0,0,0)],to:[V(0,0,1.4),V(0,0,0)],fov:[36,30]},wide:{from:[V(0,1.2,9),V(0,0,-1)],to:[V(0,0.8,7.5),V(0,0,-1)],fov:[38,38]},
+      pupil:{from:[V(0,0,3.6),V(0,0,0)],to:[V(0,0,2.5),V(0,0,0)],fov:[36,32]},wide:{from:[V(0,1.2,9),V(0,0,-1)],to:[V(0,0.8,7.5),V(0,0,-1)],fov:[38,38]},
       edge:{from:[V(-1.4,-0.4,3.2),V(-0.7,0,0)],to:[V(-1.1,-0.3,2.6),V(-0.75,0,0)],fov:[34,30]}},
     anchors:{pupil:V(0,0,0.01),iris:V(0.78,-0.25,0.01),cornea:V(-0.55,0.72,0.55),sclera:V(1.9,-0.4,0.3)},
     def:'macro',
@@ -264,7 +264,7 @@ window.render=function(t){
     svg+=`<circle cx="${x}" cy="${y}" r="${14*a}" fill="none" stroke="#fff" stroke-width="4"/><circle cx="${x}" cy="${y}" r="5" fill="#fff" opacity="${a}"/>`;
     svg+=`<line x1="${x}" y1="${y}" x2="${x+(lx-x)*a}" y2="${y+(ly-y)*a}" stroke="#fff" stroke-width="3.5" opacity=".95"/>`;
     const n=Math.round(s.label.text.length*clamp((t-s.start-0.4)/0.5));
-    labs+=`<div class="lab" style="left:${right?lx-10:lx}px;top:${ly-60}px;transform:translateX(${right?'-100%':'0'})">${s.label.text.slice(0,n)}<small>${a>=1&&n>=s.label.text.length?(s.label.sub||''):''}</small></div>`}
+    labs+=`<div class="lab" style="left:${right?lx-10:lx}px;top:${ly-(s.label.sub?104:60)}px;transform:translateX(${right?'-100%':'0'})">${s.label.text.slice(0,n)}<small>${a>=1&&n>=s.label.text.length?(s.label.sub||''):''}</small></div>`}
   $('svg').innerHTML=svg;$('labs').innerHTML=labs;
   // karaoke captions in 3-word chunks
   const ch=s.chunks.find((c,i)=>t>=c[0][1]-0.05&&(i===s.chunks.length-1||t<s.chunks[i+1][0][1]-0.05));
