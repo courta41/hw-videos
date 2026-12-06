@@ -16,33 +16,33 @@
  "stages": {
   "analytics": {
    "state": "done",
-   "summary": "0 followers · ~2,700 views on first 6 posts, drop at 0:01, later posts throttled · best: 52 week challenge",
-   "updated": "2026-12-05T05:11:30Z"
+   "summary": "No new stats since 4 Dec (0 followers, ~2.7k views); no 5 Dec publish report",
+   "updated": "2026-12-06T05:11:44Z"
   },
   "research": {
    "state": "done",
-   "summary": "4 briefs (posting cut to 4/day) · series: NHS services P2, Money missing P2 · 1p challenge follows best post",
-   "updated": "2026-12-05T05:12:30Z"
+   "summary": "4 briefs: 1 new 3D (stop smoking timeline) + 3 backlog · styles body/stick/mascot/stick",
+   "updated": "2026-12-06T05:11:44Z"
   },
   "create": {
    "state": "done",
-   "summary": "4/4 rendered · ElevenLabs voices · 15.9-19.1s (shorter-cut experiment)",
-   "updated": "2026-12-05T05:17:57Z"
+   "summary": "1/1 rendered (3D, ElevenLabs) + 3 backlog",
+   "updated": "2026-12-06T05:22:10Z"
   },
   "review": {
    "state": "done",
-   "summary": "4/4 sheets viewed · 1 pass first time · 3 fix (label off screen, 2 checker false alarms)",
-   "updated": "2026-12-05T05:22:04Z"
+   "summary": "1/1 pass (3D); 3 backlog already QA-passed",
+   "updated": "2026-12-06T05:29:06Z"
   },
   "edit": {
    "state": "done",
-   "summary": "h11 label shortened, w11 subtitle '1st', qa.py GOV.UK word · 4/4 pass after 1 loop",
-   "updated": "2026-12-05T05:22:04Z"
+   "summary": "Nothing to fix",
+   "updated": "2026-12-06T05:29:06Z"
   },
   "package": {
    "state": "done",
-   "summary": "4 MP4s + schedule_final.json in Drive H&W Daily/2026-12-05 (12:15, 15:15, 18:15, 20:15)",
-   "updated": "2026-12-05T05:22:41Z"
+   "summary": "Drive: H&W Daily/2026-12-06 (4 videos)",
+   "updated": "2026-12-06T05:30:07Z"
   },
   "publish": {
    "state": "done",
@@ -57,35 +57,22 @@
  },
  "videos": [
   {
-   "id": "2026-12-05_h11",
+   "id": "2026-12-06_h13",
    "theme": "health",
-   "stage": "packaged",
-   "updated": "2026-12-05T05:22:41Z",
-   "verdict": "pass"
-  },
-  {
-   "id": "2026-12-05_h12",
-   "theme": "health",
-   "stage": "packaged",
-   "updated": "2026-12-05T05:22:41Z",
-   "verdict": "pass"
-  },
-  {
-   "id": "2026-12-05_w11",
-   "theme": "wealth",
-   "stage": "packaged",
-   "updated": "2026-12-05T05:22:41Z",
-   "verdict": "pass"
-  },
-  {
-   "id": "2026-12-05_w12",
-   "theme": "wealth",
-   "stage": "packaged",
-   "updated": "2026-12-05T05:22:41Z",
-   "verdict": "pass"
+   "stage": "passed",
+   "updated": "2026-12-06T05:29:06Z"
   }
  ],
  "problems": [
+  {
+   "text": "No publish report for 5 Dec in H&W Analytics: can't confirm the 4 posts went out",
+   "severity": "fix",
+   "skill": "publish",
+   "opened": "2026-12-06T05:11:44Z",
+   "seen": "2026-12-06T05:11:44Z",
+   "status": "open",
+   "count": 1
+  },
   {
    "text": "Old daily schedule (trig_013RZ...) also ran at 05:10 without Drive/ElevenLabs - duplicate run; owner to confirm pausing it",
    "severity": "fix",
@@ -222,6 +209,24 @@
  ],
  "notifications": [
   {
+   "t": "2026-12-06T05:30:07Z",
+   "text": "No 5 Dec publish report in Drive: if those 4 weren't posted, post them before today's",
+   "severity": "action",
+   "link": null
+  },
+  {
+   "t": "2026-12-06T05:30:07Z",
+   "text": "ElevenLabs credits ~281 left until 9 Dec: enough for about one more new video",
+   "severity": "warn",
+   "link": null
+  },
+  {
+   "t": "2026-12-06T05:30:07Z",
+   "text": "Today's 4 videos are in Drive (H&W Daily/2026-12-06): first post is the new 3D 'Inside your body' video. Open the H&W Publisher chat and type publish",
+   "severity": "action",
+   "link": "https://drive.google.com/drive/folders/1oC3amWBtNjJlkfNhhPNeROK3ocvNepxB"
+  },
+  {
    "t": "2026-12-05T08:08:58Z",
    "text": "New 3D 'Inside your body' style (skin, bloodstream, eye) added; videos now rotate styles daily. 3 prototypes in H&W Daily.",
    "severity": "info",
@@ -307,6 +312,76 @@
   }
  ],
  "log": [
+  {
+   "t": "2026-12-06T05:30:07Z",
+   "skill": "chief",
+   "text": "Run finished: 6 Dec: 4 videos (1 new 3D + 3 backlog), styles body/stick/mascot/stick; 0 followers, no new stats"
+  },
+  {
+   "t": "2026-12-06T05:30:07Z",
+   "skill": "package",
+   "text": "done: Drive: H&W Daily/2026-12-06 (4 videos)"
+  },
+  {
+   "t": "2026-12-06T05:29:06Z",
+   "skill": "package",
+   "text": "running: Uploading to Drive"
+  },
+  {
+   "t": "2026-12-06T05:29:06Z",
+   "skill": "edit",
+   "text": "done: Nothing to fix"
+  },
+  {
+   "t": "2026-12-06T05:29:06Z",
+   "skill": "review",
+   "text": "done: 1/1 pass (3D); 3 backlog already QA-passed"
+  },
+  {
+   "t": "2026-12-06T05:22:10Z",
+   "skill": "review",
+   "text": "running: QA on 3D video"
+  },
+  {
+   "t": "2026-12-06T05:22:10Z",
+   "skill": "create",
+   "text": "done: 1/1 rendered (3D, ElevenLabs) + 3 backlog"
+  },
+  {
+   "t": "2026-12-06T05:12:12Z",
+   "skill": "create",
+   "text": "running: Rendering 3D stop-smoking timeline (ElevenLabs voice)"
+  },
+  {
+   "t": "2026-12-06T05:11:44Z",
+   "skill": "research",
+   "text": "done: 4 briefs: 1 new 3D (stop smoking timeline) + 3 backlog · styles body/stick/mascot/stick"
+  },
+  {
+   "t": "2026-12-06T05:11:44Z",
+   "skill": "research",
+   "text": "running: 4 slots, style mix"
+  },
+  {
+   "t": "2026-12-06T05:11:44Z",
+   "skill": "publish",
+   "text": "problem (fix): No publish report for 5 Dec in H&W Analytics: can't confirm the 4 posts went out"
+  },
+  {
+   "t": "2026-12-06T05:11:44Z",
+   "skill": "analytics",
+   "text": "done: No new stats since 4 Dec (0 followers, ~2.7k views); no 5 Dec publish report"
+  },
+  {
+   "t": "2026-12-06T05:10:39Z",
+   "skill": "analytics",
+   "text": "running: Reading yesterday's posts"
+  },
+  {
+   "t": "2026-12-06T05:10:39Z",
+   "skill": "chief",
+   "text": "Daily run started for 2026-12-06"
+  },
   {
    "t": "2026-12-05T05:25:31Z",
    "skill": "chief",
@@ -708,11 +783,11 @@
    "text": "Daily run started for 2026-12-03"
   }
  ],
- "day": "2026-12-05",
+ "day": "2026-12-06",
  "run": {
-  "started": "2026-12-05T05:10:39Z",
-  "finished": "2026-12-05T05:22:41Z",
-  "summary": "2026-12-05: 4 videos (ElevenLabs, 16-19s) in Drive; 4 posts/day. Followers 0/500. Owner: H&W Publisher chat -> 'publish'."
+  "started": "2026-12-06T05:10:39Z",
+  "finished": "2026-12-06T05:30:07Z",
+  "summary": "6 Dec: 4 videos (1 new 3D + 3 backlog), styles body/stick/mascot/stick; 0 followers, no new stats"
  },
- "updated": "2026-12-05T08:08:58Z"
+ "updated": "2026-12-06T05:30:07Z"
 }

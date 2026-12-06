@@ -1,0 +1,74 @@
+{
+ "videos": [
+  {
+   "id": "2026-12-06_h13",
+   "style": "body",
+   "set": "vessel",
+   "series": "Inside your body",
+   "title": "Stop smoking: what happens next",
+   "titleHighlight": [
+    "what happens next"
+   ],
+   "timeline": {
+    "stages": [
+     "20 MIN",
+     "8 HRS",
+     "48 HRS",
+     "72 HRS"
+    ]
+   },
+   "cta": "Follow for a daily health tip!",
+   "scenes": [
+    {
+     "text": "This is your blood the moment you stop smoking.",
+     "shot": "flow",
+     "molecule": "#9aa3ad"
+    },
+    {
+     "text": "After *20 minutes*, your pulse starts returning to normal.",
+     "say": "After twenty minutes, your pulse starts returning to normal.",
+     "shot": "cell",
+     "stage": 0,
+     "counter": "20",
+     "counterSub": "minutes",
+     "molecule": "#9aa3ad",
+     "label": {
+      "text": "Red blood cell",
+      "sub": "carries oxygen",
+      "at": "cell",
+      "side": "right",
+      "up": 260
+     }
+    },
+    {
+     "text": "After *8 hours*, carbon monoxide in your blood halves.",
+     "say": "After eight hours, carbon monoxide in your blood halves.",
+     "shot": "flow",
+     "stage": 1,
+     "counter": "8",
+     "counterSub": "hours",
+     "molecule": "#7fd0ff"
+    },
+    {
+     "text": "After *48 hours*, carbon monoxide drops to a non-smoker's level.",
+     "say": "After forty eight hours, carbon monoxide drops to a non smoker's level.",
+     "shot": "slow",
+     "stage": 2,
+     "counter": "48",
+     "counterSub": "hours"
+    },
+    {
+     "text": "After *72 hours*, breathing often feels easier.",
+     "say": "After seventy two hours, breathing often feels easier.",
+     "shot": "flow",
+     "stage": 3,
+     "counter": "72",
+     "counterSub": "hours",
+     "note": "Free support: search NHS Quit Smoking"
+    }
+   ],
+   "caption": "Inside your body, Part 1: what happens when you stop smoking ⏱️ Which surprised you? 👇 Source: NHS Better Health #stopsmoking #quitsmoking #nhs #insideyourbody #healthtips",
+   "product": "(value) NHS service"
+  }
+ ]
+}

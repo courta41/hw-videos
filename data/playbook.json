@@ -36,8 +36,8 @@
  },
  "experiments": [
   "Test 'NHS services you're not using' series vs standard tips on follow rate (3 posts each)",
-  "5 Dec: 3-scene 15-19s cuts vs 22-24s (4 Dec) on avg watch time and completion",
-  "6 Dec on: 'Inside your body' 3D videos vs mascot on avg watch time and follow rate"
+  "6 Dec on: 'Inside your body' 3D videos vs mascot on avg watch time and follow rate",
+  "6 Dec: 3D body timeline (12:15) vs mascot/stick on avg watch time and 0:01 drop-off"
  ],
  "posts_per_day": 4,
  "styles": {

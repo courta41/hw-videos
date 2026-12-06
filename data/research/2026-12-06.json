@@ -1,0 +1,64 @@
+{
+ "date": "2026-12-06",
+ "insights": [
+  "Still 0 followers after ~2.7k views (last stats 4 Dec); no newer analytics or 5 Dec publish report in Drive.",
+  "Completion 4-10%, viewers leave at 0:01: trying the new 3D 'Inside your body' style as the first post of the day.",
+  "ElevenLabs credits ~569 until 9 Dec: 1 new video voiced; 3 unposted backlog videos fill the other slots (already QA-passed, in Drive)."
+ ],
+ "products": [],
+ "briefs": [
+  {
+   "slot": 1,
+   "theme": "health",
+   "style": "body",
+   "set": "vessel",
+   "series": "Inside your body (Part 1)",
+   "product": "(value) NHS Quit Smoking service",
+   "hook": "timeline countdown",
+   "stopper": "Stop smoking: what happens next",
+   "beats": [
+    "20 min pulse",
+    "8 hrs CO halves",
+    "48 hrs CO at non-smoker level",
+    "72 hrs breathing easier"
+   ],
+   "payoff": "72 hours: breathing often feels easier; free NHS support",
+   "caption": "Inside your body, Part 1: what happens when you stop smoking ⏱️ Which surprised you? 👇 Source: NHS Better Health #stopsmoking #quitsmoking #nhs #insideyourbody #healthtips",
+   "post_time": "12:15",
+   "takeaway": "Benefits start within 20 minutes; free NHS stop-smoking support exists",
+   "value_score": 5,
+   "sources": [
+    "https://www.nhs.uk/better-health/quit-smoking/ready-to-quit-smoking/what-could-happen-when-you-quit-smoking/"
+   ],
+   "why": "New 3D timeline format to fix 0:01 drop-off; NHS timeline is save/share-worthy",
+   "new": true
+  },
+  {
+   "slot": 2,
+   "theme": "wealth",
+   "style": "stick",
+   "repost_of": "2026-12-04_w10",
+   "drive_id": "19qisLpN8XKlpakCsAhC_GYa55nS3Hhv9",
+   "post_time": "15:15",
+   "why": "Backlog (not posted 4 Dec); style rotation body→stick"
+  },
+  {
+   "slot": 3,
+   "theme": "health",
+   "style": "mascot",
+   "repost_of": "2026-12-04_h7",
+   "drive_id": "1MA8qgVCO7BUVlL2CChXVNhzV6DBT927w",
+   "post_time": "18:15",
+   "why": "Backlog; 7 nights to better sleep Night 1 starts a series"
+  },
+  {
+   "slot": 4,
+   "theme": "wealth",
+   "style": "stick",
+   "repost_of": "2026-12-03_w5",
+   "drive_id": "1STmhi3ySYC9SSVp-gGxFyYt2IahkNTc_",
+   "post_time": "20:15",
+   "why": "Backlog; own-brand swap test before Christmas shop"
+  }
+ ]
+}

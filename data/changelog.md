@@ -19,3 +19,8 @@
 ## 2026-12-05 (later): 3D "Inside your body" style added
 - New stage `studio/stage_body.html` with three 3D sets (skin cross-section, bloodstream, eye macro), typed labels, and a timeline + counter overlay.
 - Style rotation rules in `studio/STYLES.md`; skills 1 and 2 now pick and write a style per video. Playbook gains `styles`.
+
+## 2026-12-06
+- First daily batch with the style mix: 12:15 3D body (bloodstream timeline, stop smoking, NHS Better Health), 15:15 stick, 18:15 mascot, 20:15 stick. Why: new rotation rules; 0:01 drop-off on mascot/stick.
+- Only 1 new video (288 ElevenLabs credits, ~281 left until 9 Dec); 3 unposted backlog videos fill the other slots. "Night 2 tomorrow" removed from the sleep caption (Night 2 isn't made yet).
+- No analytics or publish report since 4 Dec in Drive: follower count unknown beyond 0.
