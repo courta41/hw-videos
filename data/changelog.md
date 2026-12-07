@@ -24,3 +24,8 @@
 - First daily batch with the style mix: 12:15 3D body (bloodstream timeline, stop smoking, NHS Better Health), 15:15 stick, 18:15 mascot, 20:15 stick. Why: new rotation rules; 0:01 drop-off on mascot/stick.
 - Only 1 new video (288 ElevenLabs credits, ~281 left until 9 Dec); 3 unposted backlog videos fill the other slots. "Night 2 tomorrow" removed from the sleep caption (Night 2 isn't made yet).
 - No analytics or publish report since 4 Dec in Drive: follower count unknown beyond 0.
+
+## 2026-12-07
+- 3D stage: removed the fade-in from black at t=0. Why: 6 Dec publish report said video 1's TikTok thumbnail was a black frame.
+- Batch: 12:15 3D skin (keratosis pilaris, NHS), 15:15 mascot, 18:15 stick, 20:15 mascot. Only one wealth video left in the backlog, so health/wealth isn't balanced today. "Part 1" removed from the council-tax caption (Part 2 already went out 5 Dec).
+- ElevenLabs: 253 credits used, ~28 left until 9 Dec.

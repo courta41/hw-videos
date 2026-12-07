@@ -248,7 +248,7 @@ window.render=function(t){
     cam.position.lerpVectors(shot.from[0],shot.to[0],e);const look=shot.from[1].clone().lerp(shot.to[1],e);
     cam.fov=shot.fov[0]+(shot.fov[1]-shot.fov[0])*e;cam.updateProjectionMatrix();
     cam.position.x+=Math.sin(t*0.7)*0.025;cam.position.y+=Math.sin(t*0.9+1)*0.018;cam.lookAt(look)}
-  const dc=Math.min(Math.abs(t-segStart),nxt?Math.abs(segEnd-t):9);$('fade').style.opacity=(k&&dc<0.14)?(1-dc/0.14)*0.9:(t<0.1?1-t/0.1:0);
+  const dc=Math.min(Math.abs(t-segStart),nxt?Math.abs(segEnd-t):9);$('fade').style.opacity=(k&&dc<0.14)?(1-dc/0.14)*0.9:0;
   s._prevFx=k?sc[k-1].fx:null;SET.update(t,s,ct,k);
   R.render(S,cam);
   const hook=k===0;$('title').style.opacity=hook?1:0;$('series').style.opacity=hook?1:0;$('title').style.transform=`scale(${hook?1+0.03*Math.min(1,t/0.3):1})`;

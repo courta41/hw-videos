@@ -16,33 +16,33 @@
  "stages": {
   "analytics": {
    "state": "done",
-   "summary": "No new stats since 4 Dec (0 followers, ~2.7k views); no 5 Dec publish report",
-   "updated": "2026-12-06T05:11:44Z"
+   "summary": "6 Dec: 4/4 scheduled · no new stats since 4 Dec (0 followers)",
+   "updated": "2026-12-07T05:10:48Z"
   },
   "research": {
    "state": "done",
-   "summary": "4 briefs: 1 new 3D (stop smoking timeline) + 3 backlog · styles body/stick/mascot/stick",
-   "updated": "2026-12-06T05:11:44Z"
+   "summary": "1 new 3D (skin: keratosis pilaris, NHS) + 3 backlog",
+   "updated": "2026-12-07T05:11:41Z"
   },
   "create": {
    "state": "done",
-   "summary": "1/1 rendered (3D, ElevenLabs) + 3 backlog",
-   "updated": "2026-12-06T05:22:10Z"
+   "summary": "1/1 rendered (3D skin)",
+   "updated": "2026-12-07T05:21:19Z"
   },
   "review": {
    "state": "done",
-   "summary": "1/1 pass (3D); 3 backlog already QA-passed",
-   "updated": "2026-12-06T05:29:06Z"
+   "summary": "1/1 pass, first frame fixed",
+   "updated": "2026-12-07T05:29:02Z"
   },
   "edit": {
    "state": "done",
    "summary": "Nothing to fix",
-   "updated": "2026-12-06T05:29:06Z"
+   "updated": "2026-12-07T05:29:02Z"
   },
   "package": {
    "state": "done",
-   "summary": "Drive: H&W Daily/2026-12-06 (4 videos)",
-   "updated": "2026-12-06T05:30:07Z"
+   "summary": "Drive: H&W Daily/2026-12-07 (4 videos)",
+   "updated": "2026-12-07T05:30:04Z"
   },
   "publish": {
    "state": "done",
@@ -57,13 +57,23 @@
  },
  "videos": [
   {
-   "id": "2026-12-06_h13",
+   "id": "2026-12-07_h14",
    "theme": "health",
    "stage": "passed",
-   "updated": "2026-12-06T05:29:06Z"
+   "updated": "2026-12-07T05:29:02Z"
   }
  ],
  "problems": [
+  {
+   "text": "6 Dec video 1 thumbnail is a black frame (3D stage faded in from black)",
+   "severity": "fix",
+   "skill": "create",
+   "opened": "2026-12-07T05:10:48Z",
+   "seen": "2026-12-07T05:10:48Z",
+   "status": "resolved",
+   "count": 1,
+   "resolved": "2026-12-07T05:29:02Z"
+  },
   {
    "text": "2026-12-06 batch (4 videos) rendered and QA-passed but not delivered to Drive",
    "severity": "block",
@@ -249,6 +259,18 @@
  ],
  "notifications": [
   {
+   "t": "2026-12-07T05:30:04Z",
+   "text": "ElevenLabs credits ~28 until 9 Dec: no new voiced video possible tomorrow; 8 Dec will use the last backlog video(s) or the backup voice",
+   "severity": "warn",
+   "link": null
+  },
+  {
+   "t": "2026-12-07T05:30:04Z",
+   "text": "Today's 4 videos are in Drive (H&W Daily/2026-12-07), led by 3D 'Inside your body' Part 2. Open the H&W Publisher chat and type publish",
+   "severity": "action",
+   "link": "https://drive.google.com/drive/folders/1-bqr_PBoTo1MbWT__0ErUELYdFcGKoT7"
+  },
+  {
    "t": "2026-12-06T05:30:37Z",
    "text": "The old duplicate 05:10 run fired again and overwrote the dashboard (its 'not in Drive' alerts are wrong: today's 4 videos are in Drive). Reply 'pause the old run' and I'll switch it off",
    "severity": "action",
@@ -358,6 +380,76 @@
   }
  ],
  "log": [
+  {
+   "t": "2026-12-07T05:30:04Z",
+   "skill": "chief",
+   "text": "Run finished: 7 Dec: 4 videos (3D skin + 3 backlog); 6 Dec 4/4 scheduled; 0 followers, no stats since 4 Dec"
+  },
+  {
+   "t": "2026-12-07T05:30:04Z",
+   "skill": "package",
+   "text": "done: Drive: H&W Daily/2026-12-07 (4 videos)"
+  },
+  {
+   "t": "2026-12-07T05:29:02Z",
+   "skill": "package",
+   "text": "running: Uploading"
+  },
+  {
+   "t": "2026-12-07T05:29:02Z",
+   "skill": "chief",
+   "text": "resolved: 6 Dec video 1 thumbnail is a black frame (3D stage faded in from black)"
+  },
+  {
+   "t": "2026-12-07T05:29:02Z",
+   "skill": "edit",
+   "text": "done: Nothing to fix"
+  },
+  {
+   "t": "2026-12-07T05:29:02Z",
+   "skill": "review",
+   "text": "done: 1/1 pass, first frame fixed"
+  },
+  {
+   "t": "2026-12-07T05:21:19Z",
+   "skill": "review",
+   "text": "running: QA"
+  },
+  {
+   "t": "2026-12-07T05:21:19Z",
+   "skill": "create",
+   "text": "done: 1/1 rendered (3D skin)"
+  },
+  {
+   "t": "2026-12-07T05:11:41Z",
+   "skill": "create",
+   "text": "running: Rendering 3D skin video"
+  },
+  {
+   "t": "2026-12-07T05:11:41Z",
+   "skill": "research",
+   "text": "done: 1 new 3D (skin: keratosis pilaris, NHS) + 3 backlog"
+  },
+  {
+   "t": "2026-12-07T05:10:48Z",
+   "skill": "create",
+   "text": "problem (fix): 6 Dec video 1 thumbnail is a black frame (3D stage faded in from black)"
+  },
+  {
+   "t": "2026-12-07T05:10:48Z",
+   "skill": "analytics",
+   "text": "done: 6 Dec: 4/4 scheduled · no new stats since 4 Dec (0 followers)"
+  },
+  {
+   "t": "2026-12-07T05:10:33Z",
+   "skill": "analytics",
+   "text": "running: Checking Drive for new stats"
+  },
+  {
+   "t": "2026-12-07T05:10:33Z",
+   "skill": "chief",
+   "text": "Daily run started for 2026-12-07"
+  },
   {
    "t": "2026-12-06T05:30:37Z",
    "skill": "chief",
@@ -924,11 +1016,11 @@
    "text": "Daily run started for 2026-12-03"
   }
  ],
- "day": "2026-12-06",
+ "day": "2026-12-07",
  "run": {
-  "started": "2026-12-06T05:10:39Z",
-  "finished": "2026-12-06T05:30:07Z",
-  "summary": "6 Dec: 4 videos (1 new 3D + 3 backlog), styles body/stick/mascot/stick; 0 followers, no new stats"
+  "started": "2026-12-07T05:10:33Z",
+  "finished": "2026-12-07T05:30:04Z",
+  "summary": "7 Dec: 4 videos (3D skin + 3 backlog); 6 Dec 4/4 scheduled; 0 followers, no stats since 4 Dec"
  },
- "updated": "2026-12-06T05:30:37Z"
+ "updated": "2026-12-07T05:30:04Z"
 }

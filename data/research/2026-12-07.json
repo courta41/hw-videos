@@ -1,0 +1,44 @@
+{
+ "date": "2026-12-07",
+ "insights": [
+  "6 Dec: 4/4 scheduled (publish report); still no analytics after 4 Dec.",
+  "Second 3D video: skin set (rotation after yesterday's bloodstream).",
+  "Backlog now empty for wealth; next new wealth video needs credits (reset 9 Dec)."
+ ],
+ "products": [],
+ "briefs": [
+  {
+   "slot": 1,
+   "theme": "health",
+   "style": "body",
+   "set": "skin",
+   "series": "Inside your body (Part 2)",
+   "stopper": "What are these bumps?",
+   "takeaway": "Keratosis pilaris is harmless; moisturise and avoid hot showers",
+   "value_score": 5,
+   "sources": [
+    "https://www.nhs.uk/conditions/keratosis-pilaris/"
+   ],
+   "post_time": "12:15",
+   "new": true
+  },
+  {
+   "slot": 2,
+   "repost_of": "2026-12-04_h8",
+   "style": "mascot",
+   "post_time": "15:15"
+  },
+  {
+   "slot": 3,
+   "repost_of": "2026-12-04_w6",
+   "style": "stick",
+   "post_time": "18:15"
+  },
+  {
+   "slot": 4,
+   "repost_of": "2026-12-04_h9",
+   "style": "mascot",
+   "post_time": "20:15"
+  }
+ ]
+}
