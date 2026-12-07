@@ -259,6 +259,12 @@
  ],
  "notifications": [
   {
+   "t": "2026-12-07T05:30:17Z",
+   "text": "The old duplicate 05:10 run fired again and overwrote the dashboard; its alerts are wrong (today's 4 videos are in Drive). Reply 'pause the old run' and I'll switch it off",
+   "severity": "action",
+   "link": null
+  },
+  {
    "t": "2026-12-07T05:30:04Z",
    "text": "ElevenLabs credits ~28 until 9 Dec: no new voiced video possible tomorrow; 8 Dec will use the last backlog video(s) or the backup voice",
    "severity": "warn",
@@ -421,6 +427,26 @@
    "text": "done: 1/1 rendered (3D skin)"
   },
   {
+   "t": "2026-12-07T05:13:43Z",
+   "skill": "create",
+   "text": "running: Rendering 4 videos (Kokoro fallback voice)"
+  },
+  {
+   "t": "2026-12-07T05:13:43Z",
+   "skill": "create",
+   "text": "problem (fix): ElevenLabs connector unavailable - used fallback voice"
+  },
+  {
+   "t": "2026-12-07T05:13:43Z",
+   "skill": "research",
+   "text": "done: 4 briefs (4/day) · body eye/stick/mascot/stick · 2 series Part 3s · product research thin"
+  },
+  {
+   "t": "2026-12-07T05:11:45Z",
+   "skill": "research",
+   "text": "running: Researching 4 briefs (4/day playbook)"
+  },
+  {
    "t": "2026-12-07T05:11:41Z",
    "skill": "create",
    "text": "running: Rendering 3D skin video"
@@ -429,6 +455,26 @@
    "t": "2026-12-07T05:11:41Z",
    "skill": "research",
    "text": "done: 1 new 3D (skin: keratosis pilaris, NHS) + 3 backlog"
+  },
+  {
+   "t": "2026-12-07T05:11:31Z",
+   "skill": "analytics",
+   "text": "done: No new stats: Drive connector not loaded in this run (last data 4 Dec: 0 followers, ~2.7k views)"
+  },
+  {
+   "t": "2026-12-07T05:11:26Z",
+   "skill": "analytics",
+   "text": "running: Checking H&W Analytics"
+  },
+  {
+   "t": "2026-12-07T05:11:12Z",
+   "skill": "package",
+   "text": "problem (block): Drive connector unavailable in scheduled run"
+  },
+  {
+   "t": "2026-12-07T05:11:05Z",
+   "skill": "chief",
+   "text": "Daily run started for 2026-12-07"
   },
   {
    "t": "2026-12-07T05:10:48Z",
@@ -1022,5 +1068,5 @@
   "finished": "2026-12-07T05:30:04Z",
   "summary": "7 Dec: 4 videos (3D skin + 3 backlog); 6 Dec 4/4 scheduled; 0 followers, no stats since 4 Dec"
  },
- "updated": "2026-12-07T05:30:04Z"
+ "updated": "2026-12-07T05:30:17Z"
 }
