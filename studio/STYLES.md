@@ -1,24 +1,30 @@
 # H&W video styles and rotation
 
-Four looks. Mixing them keeps the feed feeling fresh, the way science explainer pages switch between a micro journey, a cross-section, a countdown timeline and an extreme close-up. Use our own topics, facts and wording; never copy another creator's video.
+Everything is 3D now. In Dec 2026 the top UK/US health explainers on TikTok were glossy 3D: fly-throughs inside the throat and gut, molecules in the bloodstream, and see-through "glass" bodies with one organ lit up (100K+ likes). The flat mascot and stick man looked cheap next to them, so they are **fallback only** (use one only if a 3D video fails to render twice). Use our own topics, facts and wording; never copy another creator's video.
 
-| Style | `style` value | Theme | Render time | Best for |
+| Style | `style` / `set` | Theme | Render time | Best for |
 |---|---|---|---|---|
-| Mascot (peach) | *(none)* | health | ~4 min | everyday tips, NHS services |
-| Stick man | `"stick"` | wealth | ~1 min | saving maths, bills |
-| **Inside your body (3D)** | `"body"` | health | ~4–5 min (0.8 s/frame) | what happens inside you; timelines |
-| Body timeline (3D + counter) | `"body"` + `timeline` | health | ~4–5 min | "after 20 min / 8 hrs / 3 days" NHS facts |
+| Skin cross-section | `body` / `skin` | health | ~4–5 min | skin, hair, cold-weather skin |
+| Bloodstream | `body` / `vessel` | health | ~4–5 min | circulation, smoking, alcohol, salt |
+| Eye macro | `body` / `eye` | health | ~4–5 min | eye tests, screens, light |
+| **Glass body** | `body` / `glass` | health | ~4–5 min | what a habit does to an organ (heart, lungs, brain, stomach, liver, gut, kidneys) |
+| **Gut fly-through** | `body` / `gut` | health | ~4–5 min | water, fibre, food, taking tablets |
+| **Airway fly-through** | `body` / `airway` | health | ~4–5 min | smoking and vaping, breathing, colds |
+| Body timeline | any body set + `timeline` | health | same | "after 20 min / 8 hrs / 3 days" NHS facts |
+| **3D money** | `money` | wealth | ~4–5 min | saving maths, bills, challenges |
 
 ## Rotation rules (skill 1 applies these when picking briefs)
-1. **Never the same style twice in a row** in the posting order (`schedule.json`).
-2. **At least 1 "Inside your body" 3D video a day**, and 2 when 4+ health videos are posted.
-3. **Rotate the 3D sets**: don't repeat yesterday's first `set`. Order to cycle: skin → vessel → eye → skin …
-4. At least 1 in 3 body videos uses the **timeline + counter** format.
-5. A topic only goes 3D if there's a real thing to show inside the body. Money topics stay stick man.
-6. Every body video belongs to the series **"Inside your body"** (`"series":"Inside your body"`, Part N in the caption).
+1. **Never the same set twice in a row** in the posting order (`schedule.json`).
+2. Cycle the health sets so the feed keeps changing: glass → vessel → gut → skin → airway → eye → glass … Don't open the day with yesterday's first set.
+3. At least 1 in 3 body videos uses the **timeline + counter** format.
+4. Pick the set that has a real thing to show: an organ (glass), something travelling (gut, airway), or a close-up (skin, eye, vessel). Money topics are always `money`.
+5. Every body video belongs to the series **"Inside your body"** (`"series":"Inside your body"`, Part N in the caption).
+
+## Motion (all 3D sets, automatic)
+Every cut gets a punch-in (quick zoom and shake), a white flash instead of a dip to black, and a slow push for the rest of the scene. Captions pop word by word, the hook title bounces in, and `big` numbers count up. Frame 0 is never dark, so the TikTok thumbnail is always the hook title over the scene.
 
 ## The 3D body stage (`studio/stage_body.html`)
-Script-level fields:
+Script-level fields (body sets):
 ```json
 {"id":"…","style":"body","set":"skin|vessel|eye","series":"Inside your body",
  "title":"Those tiny bumps on your arms","titleHighlight":["tiny bumps"],
@@ -52,7 +58,24 @@ Scene fields (all optional except `text`):
 - shots: `macro`, `angle`, `pupil`, `wide`, `edge`
 - anchors: `pupil`, `iris`, `cornea`, `sclera`
 
+
+**glass**: see-through x-ray body (skin and skeleton glow at the edges) with solid organs inside. Scene `organ` lights one organ (others dim), pulses it (the heart beats) and streams particles into it; `particle` sets their colour (e.g. `"#ff5a6a"` blood, `"#7fd0ff"` oxygen, `"#9aa3ad"` smoke).
+- organs / anchors: `brain`, `heart`, `lungs`, `stomach`, `liver`, `gut`, `kidneys`
+- shots: `full` (whole body, slow orbit; good hook), `torso`, `head`, `focus` (pushes in on the scene's `organ`), `orbit`, `wide`
+- Topics: walking and the heart, alcohol and the liver, smoking and the lungs, sleep and the brain, water and the kidneys, fibre and the gut.
+
+**gut** / **airway**: wet, ridged fly-through (gut = folds, airway = cartilage rings). Scene `object` travels ahead of the camera: `pill`, `water`, `food`, `smoke`.
+- shots: `follow` (behind the object; good hook), `flow` (faster), `close`, `wall` (looks at the wall), `wide`
+- anchors: `object`, `wall`
+- Topics: water and hydration, taking tablets with water, fibre, eating slowly, smoking and vaping, coughs and colds (NHS wording only).
+
+**money** (`"style":"money"`, wealth): glossy 3D coins on a dark green studio floor, a glass jar, falling notes and a big count-up number.
+- scene fields: `coins` (number standing in 4 stacks, 0–160, grows from the previous scene), `rain`, `notes`, `jar` [from, to] (0–1), `big` `{count:[a,b], prefix:"£", suffix, sub}` or `{text, sub}`
+- shots: `hero`, `low`, `top`, `jar`, `wide`, `orbit`; anchors: `stack`, `jar`, `coin`
+- Worked example: `ex_money_coffee` in `studio/scripts/new_sets_examples.json`.
+
 ## Timing
-- Keep body videos **18–24 s** (QA limit is 13–24 s). 5 scenes of 8–12 words works well.
+- Keep 3D videos **14–24 s** (QA limit is 13–24 s). 4–5 scenes of 6–12 words works well.
 - Render each body video on its own (`--only`) and start them first, because they're the slowest. Running 2 in parallel is fine; 3 slows everything.
-- Worked examples: `studio/scripts/body_examples.json`.
+- Worked examples: `studio/scripts/body_examples.json`, `studio/scripts/new_sets_examples.json`.
+- Quick check without a full render: `python3 render2.py scripts/X.json /tmp/pv --only ID --timeline-only` then `node preview.js /tmp/pv/ID.timeline.json /tmp/pv/still 0 3 6` (stills at those seconds).

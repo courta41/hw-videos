@@ -37,29 +37,37 @@
  "experiments": [
   "Test 'NHS services you're not using' series vs standard tips on follow rate (3 posts each)",
   "6 Dec on: 'Inside your body' 3D videos vs mascot on avg watch time and follow rate",
-  "6 Dec: 3D body timeline (12:15) vs mascot/stick on avg watch time and 0:01 drop-off"
+  "6 Dec: 3D body timeline (12:15) vs mascot/stick on avg watch time and 0:01 drop-off",
+  "8 Dec on: all-3D mix (glass/gut/airway/money added) vs 6-8 Dec mascot/stick on 0:01 drop-off and avg watch time"
  ],
  "posts_per_day": 4,
  "styles": {
   "rotation": [
-   "mascot",
-   "stick",
    "body",
-   "stick",
-   "mascot",
-   "body"
+   "money",
+   "body",
+   "money"
   ],
   "body_sets_cycle": [
-   "skin",
+   "glass",
    "vessel",
+   "gut",
+   "skin",
+   "airway",
    "eye"
   ],
+  "fallback": "mascot (health) / stick (wealth) only if a 3D render fails twice",
   "rules": [
-   "never the same style twice in a row",
-   "at least 1 'Inside your body' 3D video a day",
-   "don't repeat yesterday's first 3D set",
-   "1 in 3 body videos uses the timeline counter"
+   "never the same set twice in a row",
+   "don't open the day with yesterday's first set",
+   "1 in 3 body videos uses the timeline counter",
+   "money topics always use style money"
   ],
   "guide": "studio/STYLES.md"
+ },
+ "voice_budget": {
+  "plan_credits_per_month": 10000,
+  "rule": "daily budget = credits left / days to reset; order: scene 00 of every video, scene 01 of every video, then the rest of the 12:15 video; follow lines reused from data/voice_cache",
+  "owner_choice": "2026-12-08: ration rather than upgrade"
  }
 }

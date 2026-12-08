@@ -19,7 +19,7 @@ For each video whose verdict is `block` or `fix`:
 | loudness / clipping | Already handled by `loudnorm` in frames.js. If it's still flagged, check that frames.js has `loudnorm=I=-14`. |
 | visual (wrong icon, maths, pose) | Change the icon, action or `big`, and re-check the maths with python. |
 
-**Stage-level fixes** (`stage.html` / `stage_stick.html`) apply to every future video. So:
+**Stage-level fixes** (`stage_body.html` for all 3D videos; `stage.html` / `stage_stick.html` only for fallback videos) apply to every future video. So:
 1. Make the change.
 2. Re-render **one** affected video and look at its contact sheet.
 3. Only then re-render the rest.
