@@ -29,3 +29,10 @@
 - 3D stage: removed the fade-in from black at t=0. Why: 6 Dec publish report said video 1's TikTok thumbnail was a black frame.
 - Batch: 12:15 3D skin (keratosis pilaris, NHS), 15:15 mascot, 18:15 stick, 20:15 mascot. Only one wealth video left in the backlog, so health/wealth isn't balanced today. "Part 1" removed from the council-tax caption (Part 2 already went out 5 Dec).
 - ElevenLabs: 253 credits used, ~28 left until 9 Dec.
+
+## 2026-12-08
+- Batch: 12:15 3D eye (free NHS eye test, Part 3), 15:15 stick (prescription prepayment certificate, NHSBSA), 18:15 mascot (backlog Winter Body Fix Part 4), 20:15 stick (£5 a week for next Christmas). Health/wealth balanced 2/2.
+- ElevenLabs credits exhausted (28 left until ~9 Dec reset): the 3 new videos use the Kokoro backup voice.
+- qa.py: SAY_FIX maps "PPC" -> "P P C" and "1 December" -> "the first of December" (subtitle-vs-voice false positives on w13, w14).
+- Caption fix: "Part 5 tomorrow" removed from Winter Body Fix Part 4 (no Part 5 exists).
+- Backlog now empty except 2026-12-03_h4 (30 plants). From 9 Dec every slot needs a new video.

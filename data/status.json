@@ -16,33 +16,33 @@
  "stages": {
   "analytics": {
    "state": "done",
-   "summary": "6 Dec: 4/4 scheduled · no new stats since 4 Dec (0 followers)",
-   "updated": "2026-12-07T05:10:48Z"
+   "summary": "7 Dec: 4/4 scheduled · no stats since 4 Dec",
+   "updated": "2026-12-08T05:11:39Z"
   },
   "research": {
    "state": "done",
-   "summary": "1 new 3D (skin: keratosis pilaris, NHS) + 3 backlog",
-   "updated": "2026-12-07T05:11:41Z"
+   "summary": "3 new (3D eye, 2 stick) + 1 backlog · styles body/stick/mascot/stick",
+   "updated": "2026-12-08T05:11:39Z"
   },
   "create": {
    "state": "done",
-   "summary": "1/1 rendered (3D skin)",
-   "updated": "2026-12-07T05:21:19Z"
+   "summary": "3/3 rendered (backup voice)",
+   "updated": "2026-12-08T05:16:43Z"
   },
   "review": {
    "state": "done",
-   "summary": "1/1 pass, first frame fixed",
-   "updated": "2026-12-07T05:29:02Z"
+   "summary": "3/3 pass (2 QA false positives fixed in qa.py)",
+   "updated": "2026-12-08T05:22:36Z"
   },
   "edit": {
    "state": "done",
    "summary": "Nothing to fix",
-   "updated": "2026-12-07T05:29:02Z"
+   "updated": "2026-12-08T05:22:36Z"
   },
   "package": {
    "state": "done",
-   "summary": "Drive: H&W Daily/2026-12-07 (4 videos)",
-   "updated": "2026-12-07T05:30:04Z"
+   "summary": "Drive: H&W Daily/2026-12-08 (4 videos)",
+   "updated": "2026-12-08T05:24:42Z"
   },
   "publish": {
    "state": "done",
@@ -57,13 +57,34 @@
  },
  "videos": [
   {
-   "id": "2026-12-07_h14",
+   "id": "2026-12-08_h15",
    "theme": "health",
    "stage": "passed",
-   "updated": "2026-12-07T05:29:02Z"
+   "updated": "2026-12-08T05:22:36Z"
+  },
+  {
+   "id": "2026-12-08_w13",
+   "theme": "wealth",
+   "stage": "passed",
+   "updated": "2026-12-08T05:22:36Z"
+  },
+  {
+   "id": "2026-12-08_w14",
+   "theme": "wealth",
+   "stage": "passed",
+   "updated": "2026-12-08T05:22:36Z"
   }
  ],
  "problems": [
+  {
+   "text": "ElevenLabs credits used up until 9 Dec: today's 3 new videos use the backup voice",
+   "severity": "fix",
+   "skill": "create",
+   "opened": "2026-12-08T05:11:39Z",
+   "seen": "2026-12-08T05:11:39Z",
+   "status": "open",
+   "count": 1
+  },
   {
    "text": "6 Dec video 1 thumbnail is a black frame (3D stage faded in from black)",
    "severity": "fix",
@@ -259,6 +280,12 @@
  ],
  "notifications": [
   {
+   "t": "2026-12-08T05:24:42Z",
+   "text": "8 Dec batch ready: 4 videos. Open the H&W Publisher chat and type publish.",
+   "severity": "action",
+   "link": "https://drive.google.com/drive/folders/1CDsQM7X2oqN8weX9-EcRfzrKNx-5nxcy"
+  },
+  {
    "t": "2026-12-07T05:30:17Z",
    "text": "The old duplicate 05:10 run fired again and overwrote the dashboard; its alerts are wrong (today's 4 videos are in Drive). Reply 'pause the old run' and I'll switch it off",
    "severity": "action",
@@ -386,6 +413,71 @@
   }
  ],
  "log": [
+  {
+   "t": "2026-12-08T05:24:42Z",
+   "skill": "chief",
+   "text": "Run finished: 8 Dec: 4 videos in Drive (3 new with backup voice, 1 backlog). Waiting for publish."
+  },
+  {
+   "t": "2026-12-08T05:24:42Z",
+   "skill": "package",
+   "text": "done: Drive: H&W Daily/2026-12-08 (4 videos)"
+  },
+  {
+   "t": "2026-12-08T05:22:36Z",
+   "skill": "package",
+   "text": "running: Uploading"
+  },
+  {
+   "t": "2026-12-08T05:22:36Z",
+   "skill": "edit",
+   "text": "done: Nothing to fix"
+  },
+  {
+   "t": "2026-12-08T05:22:36Z",
+   "skill": "review",
+   "text": "done: 3/3 pass (2 QA false positives fixed in qa.py)"
+  },
+  {
+   "t": "2026-12-08T05:16:43Z",
+   "skill": "review",
+   "text": "running: QA"
+  },
+  {
+   "t": "2026-12-08T05:16:43Z",
+   "skill": "create",
+   "text": "done: 3/3 rendered (backup voice)"
+  },
+  {
+   "t": "2026-12-08T05:11:39Z",
+   "skill": "create",
+   "text": "running: Rendering 3 videos (backup voice)"
+  },
+  {
+   "t": "2026-12-08T05:11:39Z",
+   "skill": "create",
+   "text": "problem (fix): ElevenLabs credits used up until 9 Dec: today's 3 new videos use the backup voice"
+  },
+  {
+   "t": "2026-12-08T05:11:39Z",
+   "skill": "research",
+   "text": "done: 3 new (3D eye, 2 stick) + 1 backlog · styles body/stick/mascot/stick"
+  },
+  {
+   "t": "2026-12-08T05:11:39Z",
+   "skill": "analytics",
+   "text": "done: 7 Dec: 4/4 scheduled · no stats since 4 Dec"
+  },
+  {
+   "t": "2026-12-08T05:10:46Z",
+   "skill": "analytics",
+   "text": "running: Checking Drive"
+  },
+  {
+   "t": "2026-12-08T05:10:46Z",
+   "skill": "chief",
+   "text": "Daily run started for 2026-12-08"
+  },
   {
    "t": "2026-12-07T05:30:04Z",
    "skill": "chief",
@@ -1062,11 +1154,11 @@
    "text": "Daily run started for 2026-12-03"
   }
  ],
- "day": "2026-12-07",
+ "day": "2026-12-08",
  "run": {
-  "started": "2026-12-07T05:10:33Z",
-  "finished": "2026-12-07T05:30:04Z",
-  "summary": "7 Dec: 4 videos (3D skin + 3 backlog); 6 Dec 4/4 scheduled; 0 followers, no stats since 4 Dec"
+  "started": "2026-12-08T05:10:46Z",
+  "finished": "2026-12-08T05:24:42Z",
+  "summary": "8 Dec: 4 videos in Drive (3 new with backup voice, 1 backlog). Waiting for publish."
  },
- "updated": "2026-12-07T05:30:17Z"
+ "updated": "2026-12-08T05:24:42Z"
 }

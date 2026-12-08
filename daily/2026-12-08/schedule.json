@@ -1,0 +1,47 @@
+[
+ {
+  "n": 1,
+  "id": "2026-12-08_h15",
+  "file": "01_1215_h_your_eye_test_could_be_free.mp4",
+  "theme": "health",
+  "style": "body",
+  "post_uk": "2026-12-08 12:15",
+  "caption": "Inside your body, Part 3: your eye test could be free 👁️ Did you know? 👇 Source: NHS (England) #eyetest #nhs #opticians #insideyourbody #healthtips",
+  "ai_label": true,
+  "product": "(value) NHS service"
+ },
+ {
+  "n": 2,
+  "id": "2026-12-08_w13",
+  "file": "02_1515_w_the_prescription_money_trick.mp4",
+  "theme": "wealth",
+  "style": "stick",
+  "post_uk": "2026-12-08 15:15",
+  "caption": "Money you might be missing, Part 3: the prescription prepayment certificate 💊 Do you pay for prescriptions? 👇 England only. Source: NHSBSA #prescriptions #moneytips #ukmoney #nhs #savingmoney",
+  "ai_label": true,
+  "product": "(value) entitlement"
+ },
+ {
+  "n": 3,
+  "id": "2026-12-04_h10",
+  "file": "03_1815_h_winter_body_fix_part_4.mp4",
+  "theme": "health",
+  "style": "mascot",
+  "post_uk": "2026-12-08 18:15",
+  "caption": "Winter Body Fix, Part 4 🚶‍♀️ Could you sing on your walk? 👇 Source: NHS #walking #winterhealth #nhs #fitnessuk #healthtips",
+  "ai_label": true,
+  "product": "(value) walking",
+  "repost_of_unposted": true
+ },
+ {
+  "n": 4,
+  "id": "2026-12-08_w14",
+  "file": "04_2015_w_next_christmas_already_paid.mp4",
+  "theme": "wealth",
+  "style": "stick",
+  "post_uk": "2026-12-08 20:15",
+  "caption": "Next Christmas, sorted 🎄 Could you do £5 a week? 👇 Save this for January. #savingchallenge #christmasbudget #moneytips #ukmoney #savingmoney",
+  "ai_label": true,
+  "product": "(value) saving challenge"
+ }
+]

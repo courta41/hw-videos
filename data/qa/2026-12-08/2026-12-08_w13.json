@@ -1,0 +1,20 @@
+{
+  "id": "2026-12-08_w13",
+  "theme": "wealth",
+  "verdict": "pass",
+  "duration": 21.8,
+  "lufs": -15.2,
+  "peak": -1.5,
+  "sync_pct": 100,
+  "issues": [
+    {
+      "severity": "note",
+      "check": "character glitch",
+      "detail": "Character jumps 126px in one frame at 16.1s (3 jumps).",
+      "fix": "Ease the transition (spring/ease) instead of snapping position.",
+      "t": 16.1,
+      "scene": 5
+    }
+  ],
+  "sheet": "2026-12-08_w13_sheet.jpg"
+}

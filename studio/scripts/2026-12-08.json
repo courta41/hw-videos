@@ -1,0 +1,195 @@
+{
+ "videos": [
+  {
+   "id": "2026-12-08_h15",
+   "style": "body",
+   "set": "eye",
+   "series": "Inside your body",
+   "title": "Your eye test could be free",
+   "titleHighlight": [
+    "free"
+   ],
+   "cta": "Follow for a daily health tip!",
+   "scenes": [
+    {
+     "text": "Paying for eye tests? Yours could be *free* on the NHS.",
+     "say": "Paying for eye tests? Yours could be free on the N H S.",
+     "shot": "macro"
+    },
+    {
+     "text": "If you're *60* or over, it's free.",
+     "say": "If you're sixty or over, it's free.",
+     "shot": "angle",
+     "label": {
+      "text": "Iris",
+      "sub": "the coloured part",
+      "at": "iris",
+      "side": "right",
+      "up": 260
+     }
+    },
+    {
+     "text": "Got *diabetes* or glaucoma? Free too.",
+     "shot": "pupil",
+     "label": {
+      "text": "Pupil",
+      "sub": "lets the light in",
+      "at": "pupil",
+      "side": "left",
+      "up": 300
+     }
+    },
+    {
+     "text": "Over 40 with a parent, sibling or child with *glaucoma*? Free.",
+     "say": "Over forty with a parent, sibling or child with glaucoma? Free.",
+     "shot": "edge"
+    },
+    {
+     "text": "Just *tell the optician* when you book.",
+     "shot": "wide",
+     "note": "England rules · Source: NHS"
+    }
+   ],
+   "caption": "Inside your body, Part 3: your eye test could be free 👁️ Did you know? 👇 Source: NHS (England) #eyetest #nhs #opticians #insideyourbody #healthtips",
+   "product": "(value) NHS service"
+  },
+  {
+   "id": "2026-12-08_w13",
+   "style": "stick",
+   "title": "The prescription money trick",
+   "titleHighlight": [
+    "money trick"
+   ],
+   "tease": "Wait for the 12-month maths",
+   "cta": "Follow for daily money tips!",
+   "scenes": [
+    {
+     "text": "Paying *£9.90* for every prescription?",
+     "say": "Paying nine pounds ninety for every prescription?",
+     "stopper": "Paying <em>£9.90</em> a prescription?",
+     "set": "street",
+     "action": "buy",
+     "mood": "shock"
+    },
+    {
+     "text": "A *prepayment certificate* covers all of them.",
+     "set": "stage",
+     "action": "point",
+     "mood": "think",
+     "big": {
+      "text": "PPC",
+      "sub": "one price, every item"
+     }
+    },
+    {
+     "text": "Three months costs *£32.05*.",
+     "say": "Three months costs thirty two pounds and five pence.",
+     "action": "count",
+     "mood": "think",
+     "big": {
+      "text": "3 months = £32.05"
+     }
+    },
+    {
+     "text": "Four items would cost *£39.60* without it.",
+     "say": "Four items would cost thirty nine pounds sixty without it.",
+     "action": "shock",
+     "mood": "shock",
+     "big": {
+      "text": "4 × £9.90",
+      "sub": "= £39.60"
+     }
+    },
+    {
+     "text": "Twelve months is *£114.50* if you get 12 or more.",
+     "say": "Twelve months is a hundred and fourteen pounds fifty if you get twelve or more.",
+     "action": "count",
+     "mood": "money",
+     "big": {
+      "text": "12 months = £114.50",
+      "sub": "12 items = £118.80"
+     }
+    },
+    {
+     "text": "Search *NHS PPC* to check it's worth it.",
+     "say": "Search N H S P P C to check it's worth it.",
+     "set": "sofa",
+     "action": "celebrate",
+     "mood": "money",
+     "coins": "rain",
+     "note": "England only · Source: NHSBSA"
+    }
+   ],
+   "caption": "Money you might be missing, Part 3: the prescription prepayment certificate 💊 Do you pay for prescriptions? 👇 England only. Source: NHSBSA #prescriptions #moneytips #ukmoney #nhs #savingmoney",
+   "product": "(value) entitlement"
+  },
+  {
+   "id": "2026-12-08_w14",
+   "style": "stick",
+   "title": "Next Christmas, already paid",
+   "titleHighlight": [
+    "already paid"
+   ],
+   "tease": "Wait for the total",
+   "cta": "Follow for daily money tips!",
+   "scenes": [
+    {
+     "text": "Want next Christmas *already paid for*?",
+     "stopper": "Next Christmas, <em>already paid</em>",
+     "set": "sofa",
+     "action": "think",
+     "mood": "think"
+    },
+    {
+     "text": "Put *£5* a week in a jar, starting today.",
+     "say": "Put five pounds a week in a jar, starting today.",
+     "set": "kitchen",
+     "action": "drop",
+     "mood": "happy",
+     "coins": "in",
+     "jar": [
+      0,
+      0.1
+     ]
+    },
+    {
+     "text": "From now to 1 December is *51 weeks*.",
+     "say": "From now to the first of December is fifty one weeks.",
+     "set": "stage",
+     "action": "count",
+     "mood": "think",
+     "big": {
+      "text": "51 weeks"
+     }
+    },
+    {
+     "text": "51 lots of £5 is *£255*.",
+     "say": "Fifty one lots of five pounds is two hundred and fifty five pounds.",
+     "action": "shock",
+     "mood": "shock",
+     "big": {
+      "count": [
+       0,
+       255
+      ],
+      "prefix": "£",
+      "size": 170
+     }
+    },
+    {
+     "text": "That's *£255* you won't need to borrow next December.",
+     "say": "That's two hundred and fifty five pounds you won't need to borrow next December.",
+     "action": "celebrate",
+     "mood": "money",
+     "coins": "rain",
+     "jar": [
+      0.1,
+      0.9
+     ]
+    }
+   ],
+   "caption": "Next Christmas, sorted 🎄 Could you do £5 a week? 👇 Save this for January. #savingchallenge #christmasbudget #moneytips #ukmoney #savingmoney",
+   "product": "(value) saving challenge"
+  }
+ ]
+}

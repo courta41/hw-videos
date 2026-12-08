@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-08",
+ "insights": [
+  "7 Dec: 4/4 scheduled; still no analytics after 4 Dec.",
+  "ElevenLabs credits exhausted until 9 Dec reset: backup voice today.",
+  "3D rotation: eye (after vessel, skin)."
+ ],
+ "products": [],
+ "briefs": [
+  {
+   "slot": 1,
+   "theme": "health",
+   "style": "body",
+   "set": "eye",
+   "series": "Inside your body (Part 3)",
+   "takeaway": "Free NHS eye test if 60+, diabetes/glaucoma, or 40+ with close relative with glaucoma",
+   "value_score": 5,
+   "sources": [
+    "https://www.nhs.uk/nhs-services/opticians/free-nhs-eye-tests-and-optical-vouchers/"
+   ],
+   "new": true
+  },
+  {
+   "slot": 2,
+   "theme": "wealth",
+   "style": "stick",
+   "series": "Money you might be missing (Part 3)",
+   "takeaway": "PPC: 3 months £32.05 pays off at 4+ items (£9.90 each); 12 months £114.50 at 12+",
+   "value_score": 5,
+   "sources": [
+    "https://www.nhsbsa.nhs.uk/sites/default/files/2026-04/HC12%20(V24)%2004.2026.pdf",
+    "https://faq.nhsbsa.nhs.uk/knowledgebase/article/KA-03627/en-us"
+   ],
+   "new": true
+  },
+  {
+   "slot": 3,
+   "repost_of": "2026-12-04_h10",
+   "style": "mascot"
+  },
+  {
+   "slot": 4,
+   "theme": "wealth",
+   "style": "stick",
+   "takeaway": "£5/week for 51 weeks (8 Dec 2026 to 1 Dec 2027) = £255",
+   "value_score": 4,
+   "sources": [
+    "maths"
+   ],
+   "new": true
+  }
+ ]
+}
