@@ -123,9 +123,9 @@ def render(script, out_dir):
     pal = {**PALETTES[script.get("palette", 0) % len(PALETTES)], **BODY}
     stick = script.get("style") == "stick"
     if stick: pal = dict(acc="#17924f", hi="#ffd84a")
-    body = script.get("style") == "body"
+    body = script.get("style") in ("body", "money")  # both use the 3D stage; "money" = wealth set
     if body: pal = dict(hi="#ffd84a")
-    tl = dict(stage="stage_body.html" if body else "stage_stick.html" if stick else "stage.html", series=script.get("series"), set=script.get("set", "skin"), timeline=script.get("timeline"), fps=FPS, total=total, palette=pal, titleHtml=title_html(script["title"], script.get("titleHighlight")),
+    tl = dict(stage="stage_body.html" if body else "stage_stick.html" if stick else "stage.html", series=script.get("series"), set=script.get("set", "money" if script.get("style") == "money" else "skin"), timeline=script.get("timeline"), fps=FPS, total=total, palette=pal, titleHtml=title_html(script["title"], script.get("titleHighlight")),
               tease=script.get("tease"), scenes=scenes, env=[round(float(x), 3) for x in env])
     tlp = os.path.join(out_dir, f"{vid}.timeline.json"); json.dump(tl, open(tlp, "w"))
     mp4 = os.path.join(out_dir, f"{vid}.mp4")

@@ -36,3 +36,10 @@
 - qa.py: SAY_FIX maps "PPC" -> "P P C" and "1 December" -> "the first of December" (subtitle-vs-voice false positives on w13, w14).
 - Caption fix: "Part 5 tomorrow" removed from Winter Body Fix Part 4 (no Part 5 exists).
 - Backlog now empty except 2026-12-03_h4 (30 plants). From 9 Dec every slot needs a new video.
+
+## 2026-12-08 (owner request: better animation, ElevenLabs where possible, copy the look of top health explainers)
+- Research: top TikTok health explainers (100K+ likes) are glossy 3D: fly-throughs inside the throat/gut, molecules in the bloodstream, see-through "glass" bodies with one organ lit up, bold hook text. Owner said mascot/stick look cheap and motion is too static.
+- 3D stage (`stage_body.html`): new sets `glass` (x-ray body; `organ` glows with particles streaming in), `gut` and `airway` (wet fly-throughs with a travelling `object`: pill, water, food, smoke) and `money` (wealth: 3D coins, jar, notes, count-up `big` number). Motion on every cut: punch-in zoom and shake, white flash, slow push, bouncing hook title, popping captions.
+- Styles: everything is 3D; health = body sets, wealth = `"style":"money"`. Mascot and stick man are fallback only. New rotation in `studio/STYLES.md` and playbook `styles`.
+- ElevenLabs: owner chose to ration (not upgrade). Plan is 10,000 credits a month (~35 full videos). Skill 2 now sets a daily budget (credits left / days to reset) and spends it on every video's hook line first, then scene 2, then the 12:15 video; follow lines are cached in `data/voice_cache/` and reused.
+- render2.py/qa.py: `"style":"money"` uses the 3D stage and counts as wealth. New `studio/preview.js` renders stills for quick checks. Examples: `studio/scripts/new_sets_examples.json`.

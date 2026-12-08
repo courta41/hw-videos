@@ -49,8 +49,8 @@ Every video must hit three targets. No intros, no "Hi, I'm…". Open on the hook
 ## Topic pillars (rotate daily)
 Posture & desk life · Sleep · Hydration · Vitamins/minerals by symptom · Eyes & screens · Gut health · Energy & caffeine · Stress & breathing · Walking & movement · Seasonal (UK winter, hay fever) · Health & Wealth crossover (cheap healthy swaps, saving money on wellness)
 
-## Wealth series (stick-figure style: `"style": "stick"`)
-- Same three targets and structure as the health videos. The visual style is a stick figure acting in a scene. Sets: cafe, kitchen, street, sofa, board. Actions: walk, buy, hold, sip, shock, celebrate, think, point, drop, pour, sad, shrug, count. Extras: `big` numbers that count up, `coins` (out/in/rain), savings `jar` fill, money-eyes mood.
+## Wealth series (3D money: `"style": "money"`; stick figure is fallback only)
+- Same three targets and structure as the health videos. Default look: 3D coins, jar and count-up numbers (see `studio/STYLES.md`). Fallback stick figure: Sets: cafe, kitchen, street, sofa, board. Actions: walk, buy, hold, sip, shock, celebrate, think, point, drop, pour, sad, shrug, count. Extras: `big` numbers that count up, `coins` (out/in/rain), savings `jar` fill, money-eyes mood.
 - **Topics:** saving money and budgeting habits only, for example the cost of small habits, saving challenges, cheaper swaps, and UK winter energy savings.
 - **Never:** investments, crypto, trading, loans, credit cards, specific financial products or "get rich" claims. That breaks UK FCA financial-promotion rules and TikTok Shop policy. The footer reads "not financial advice".
 - **Products (H&W PICK):** flasks and reusable cups, savings jars and money boxes, savings-challenge books and cash-stuffing binders, meal-prep containers, heated throws and draught excluders, budget planners.

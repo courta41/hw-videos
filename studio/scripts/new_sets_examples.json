@@ -1,0 +1,29 @@
+{"videos":[
+ {"id":"ex_glass_walk","style":"body","set":"glass","series":"Inside your body","title":"What a brisk walk does inside you","titleHighlight":["brisk walk"],
+  "cta":"Follow for a daily health tip!",
+  "scenes":[
+   {"text":"Watch what a *brisk walk* does inside you.","shot":"full"},
+   {"text":"Your *heart* beats faster and pumps more blood.","shot":"focus","organ":"heart","particle":"#ff5a6a","label":{"text":"HEART","sub":"working harder","at":"heart","side":"right"}},
+   {"text":"Your *lungs* pull in more oxygen with every breath.","shot":"focus","organ":"lungs","particle":"#7fd0ff","label":{"text":"LUNGS","sub":"more oxygen in","at":"lungs","side":"left"}},
+   {"text":"The NHS says aim for *150 minutes* a week.","say":"The N H S says aim for a hundred and fifty minutes a week.","shot":"orbit","note":"Source: NHS physical activity guidelines"},
+   {"text":"That's just *22 minutes* a day.","say":"That's just twenty two minutes a day.","shot":"torso","organ":"heart","particle":"#ff5a6a"}
+  ],"caption":"Inside your body: a brisk walk 🚶 How many minutes did you walk today? 👇 Source: NHS #walking #nhs #insideyourbody #healthtips"},
+ {"id":"ex_gut_water","style":"body","set":"gut","series":"Inside your body","title":"Where your water actually goes","titleHighlight":["water"],
+  "cta":"Follow for a daily health tip!",
+  "scenes":[
+   {"text":"This is where your *water* goes.","object":"water","shot":"follow"},
+   {"text":"It slides down to your *stomach* in seconds.","object":"water","shot":"flow","label":{"text":"WATER","sub":"heading down","at":"object","side":"right"}},
+   {"text":"Then your *gut* soaks most of it up.","object":"water","shot":"close"},
+   {"text":"The NHS says *6 to 8* drinks a day.","say":"The N H S says six to eight drinks a day.","object":"water","shot":"wall","note":"Source: NHS Eatwell Guide"},
+   {"text":"Tea and coffee *count* too.","object":"water","shot":"follow"}
+  ],"caption":"Inside your body: where your water goes 💧 How many drinks have you had today? 👇 Source: NHS #hydration #nhs #insideyourbody #healthtips"},
+ {"id":"ex_money_coffee","style":"money","title":"Your coffee habit costs this much","titleHighlight":["costs"],
+  "cta":"Follow for daily money tips!",
+  "scenes":[
+   {"text":"One *£3.50* coffee a day.","say":"One three pound fifty coffee a day.","shot":"low","coins":4,"big":{"count":[0,3.5],"prefix":"£","sub":"per coffee"}},
+   {"text":"Five days a week, that's *£17.50*.","say":"Five days a week, that's seventeen pounds fifty.","shot":"hero","coins":24,"rain":true,"big":{"count":[3.5,17.5],"prefix":"£","sub":"per week"}},
+   {"text":"Over a year, it's *£910*.","say":"Over a year, it's nine hundred and ten pounds.","shot":"wide","coins":96,"rain":true,"notes":true,"big":{"count":[17.5,910],"prefix":"£","sub":"per year"}},
+   {"text":"Make it at home *twice* a week.","shot":"jar","jar":[0,0.45]},
+   {"text":"That's *£364* back in your jar.","say":"That's three hundred and sixty four pounds back in your jar.","shot":"jar","jar":[0.45,0.8],"big":{"count":[0,364],"prefix":"£","sub":"a year saved"}}
+  ],"caption":"Your coffee habit, added up ☕ How many do you buy a week? 👇 #moneytips #ukmoney #savingmoney #coffee"}
+]}

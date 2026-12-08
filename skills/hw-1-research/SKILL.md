@@ -30,10 +30,10 @@ description: H&W research director. Each morning, researches the top trending UK
 
 ## Style mix (pick one per brief)
 Rotate the look so the feed never feels samey. Full rules and the topics that suit each 3D set are in `studio/STYLES.md`.
-- Health: `mascot` or `body` (3D "Inside your body": `set` skin | vessel | eye; add a `timeline` for "after 20 min / 8 hrs / 3 days" facts).
-- Wealth: `stick`.
-- Never the same style twice in a row in the posting order. At least 1 body video a day (2 if 4+ health posts). Don't repeat yesterday's first 3D set. At least 1 in 3 body videos uses the timeline counter.
-- Add `"style"` and, for body, `"set"` and `"shot_idea"` to every brief. Body videos run as the series "Inside your body (Part N)".
+- Health: `body` (3D "Inside your body"; `set` skin | vessel | eye | glass | gut | airway; add a `timeline` for "after 20 min / 8 hrs / 3 days" facts).
+- Wealth: `money` (3D coins, jar and count-up number).
+- Mascot and stick man are fallback only (a 3D render failed twice). Never the same set twice in a row in the posting order; cycle the health sets (see `studio/STYLES.md`). At least 1 in 3 body videos uses the timeline counter.
+- Add `"style"` and, for body, `"set"` and `"shot_idea"` (which organ or object to show) to every brief. Body videos run as the series "Inside your body (Part N)".
 
 ## Usefulness test (every brief must pass all 5, or it is replaced)
 Followers come from videos people **save and share** because they learned something they can use today. Score each brief 0/1 on:

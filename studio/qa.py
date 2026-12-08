@@ -41,7 +41,7 @@ def issue(lst, sev, check, detail, fix, t=None, scene=None):
 
 def qa_video(script, mp4, tlp, voice_wav, qa_dir):
     iss = []
-    vid = script["id"]; stick = script.get("style") == "stick"
+    vid = script["id"]; stick = script.get("style") in ("stick", "money")  # wealth styles
     tl = json.load(open(tlp))
     scenes = tl["scenes"]
 
@@ -67,7 +67,7 @@ def qa_video(script, mp4, tlp, voice_wav, qa_dir):
     tags = re.findall(r"#\w+", cap)
     if not 3 <= len(tags) <= 6:
         issue(iss, "fix", "caption", f"{len(tags)} hashtags (aim for 3–6).", "Use 3–6 niche hashtags.")
-    if not script["scenes"][0].get("stopper") and not (script.get("style") == "body" and script.get("title")):
+    if not script["scenes"][0].get("stopper") and not (script.get("style") in ("body", "money") and script.get("title")):
         issue(iss, "fix", "hook", "No on-screen stopper in the first second.", "Add a 3–6 word 'stopper'.")
 
     # ---------- media basics ----------
