@@ -30,19 +30,19 @@
    "updated": "2026-12-09T05:39:37Z"
   },
   "review": {
-   "state": "running",
-   "summary": "QA",
-   "updated": "2026-12-09T05:39:37Z"
+   "state": "done",
+   "summary": "4/4 pass (2 checker false positives fixed: 1p, 30g)",
+   "updated": "2026-12-09T06:41:36Z"
   },
   "edit": {
-   "state": "waiting",
-   "summary": "",
-   "updated": "2026-12-09T05:11:08Z"
+   "state": "done",
+   "summary": "Nothing to fix",
+   "updated": "2026-12-09T06:41:36Z"
   },
   "package": {
-   "state": "waiting",
-   "summary": "",
-   "updated": "2026-12-09T05:11:08Z"
+   "state": "done",
+   "summary": "Drive: H&W Daily/2026-12-09 (4 videos)",
+   "updated": "2026-12-09T06:41:36Z"
   },
   "publish": {
    "state": "done",
@@ -59,29 +59,42 @@
   {
    "id": "2026-12-09_h16",
    "theme": "health",
-   "stage": "rendered",
-   "updated": "2026-12-09T05:39:37Z"
+   "stage": "passed",
+   "updated": "2026-12-09T06:41:36Z",
+   "verdict": "pass"
   },
   {
    "id": "2026-12-09_w15",
    "theme": "wealth",
-   "stage": "rendered",
-   "updated": "2026-12-09T05:39:37Z"
+   "stage": "passed",
+   "updated": "2026-12-09T06:41:36Z",
+   "verdict": "pass"
   },
   {
    "id": "2026-12-09_h17",
    "theme": "health",
-   "stage": "rendered",
-   "updated": "2026-12-09T05:39:37Z"
+   "stage": "passed",
+   "updated": "2026-12-09T06:41:36Z",
+   "verdict": "pass"
   },
   {
    "id": "2026-12-09_w16",
    "theme": "wealth",
-   "stage": "rendered",
-   "updated": "2026-12-09T05:39:37Z"
+   "stage": "passed",
+   "updated": "2026-12-09T06:41:36Z",
+   "verdict": "pass"
   }
  ],
  "problems": [
+  {
+   "text": "Glass body: the liver is a plain pink sphere; reshape it in stage_body.html so it reads as a liver",
+   "severity": "note",
+   "skill": "create",
+   "opened": "2026-12-09T06:41:43Z",
+   "seen": "2026-12-09T06:41:43Z",
+   "status": "open",
+   "count": 1
+  },
   {
    "text": "ElevenLabs: 28 credits left until reset 23:37 tonight; all 4 videos use backup voice today",
    "severity": "note",
@@ -312,6 +325,12 @@
  ],
  "notifications": [
   {
+   "t": "2026-12-09T06:41:37Z",
+   "text": "9 Dec batch ready: 4 all-3D videos. Open the H&W Publisher chat and type publish.",
+   "severity": "action",
+   "link": "https://drive.google.com/drive/folders/1GWIjd_ROYbYb0hghziPqFhF66QAqBAF1"
+  },
+  {
    "t": "2026-12-08T05:24:42Z",
    "text": "8 Dec batch ready: 4 videos. Open the H&W Publisher chat and type publish.",
    "severity": "action",
@@ -445,6 +464,31 @@
   }
  ],
  "log": [
+  {
+   "t": "2026-12-09T06:41:43Z",
+   "skill": "create",
+   "text": "problem (note): Glass body: the liver is a plain pink sphere; reshape it in stage_body.html so it reads as a liver"
+  },
+  {
+   "t": "2026-12-09T06:41:37Z",
+   "skill": "chief",
+   "text": "Run finished: 9 Dec: 4 all-3D videos in Drive (backup voice). Waiting for publish."
+  },
+  {
+   "t": "2026-12-09T06:41:36Z",
+   "skill": "package",
+   "text": "done: Drive: H&W Daily/2026-12-09 (4 videos)"
+  },
+  {
+   "t": "2026-12-09T06:41:36Z",
+   "skill": "edit",
+   "text": "done: Nothing to fix"
+  },
+  {
+   "t": "2026-12-09T06:41:36Z",
+   "skill": "review",
+   "text": "done: 4/4 pass (2 checker false positives fixed: 1p, 30g)"
+  },
   {
    "t": "2026-12-09T05:39:37Z",
    "skill": "review",
@@ -1279,8 +1323,8 @@
  "day": "2026-12-09",
  "run": {
   "started": "2026-12-09T05:11:08Z",
-  "finished": null,
-  "summary": ""
+  "finished": "2026-12-09T06:41:37Z",
+  "summary": "9 Dec: 4 all-3D videos in Drive (backup voice). Waiting for publish."
  },
- "updated": "2026-12-09T05:39:37Z"
+ "updated": "2026-12-09T06:41:43Z"
 }
