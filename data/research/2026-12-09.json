@@ -1,0 +1,57 @@
+{
+ "date": "2026-12-09",
+ "insights": [
+  "8 Dec: 4/4 scheduled via saved Drive key; no TikTok stats since 4 Dec.",
+  "New all-3D rules (PR #3): 2 body (glass, gut) + 2 money.",
+  "ElevenLabs: 28 credits left, reset 23:37 UTC tonight."
+ ],
+ "products": [],
+ "briefs": [
+  {
+   "slot": 1,
+   "theme": "health",
+   "style": "body",
+   "set": "glass",
+   "organ": "liver",
+   "timeline": true,
+   "series": "Inside your body (Part 4)",
+   "takeaway": "About 1 unit an hour; strong pint 3 units; bottle of wine 10 units; max 14 units a week",
+   "value_score": 5,
+   "sources": [
+    "https://www.nhs.uk/live-well/alcohol-advice/calculating-alcohol-units/"
+   ]
+  },
+  {
+   "slot": 2,
+   "theme": "wealth",
+   "style": "money",
+   "takeaway": "1p challenge: 1p..365p = £667.95 a year; do it backwards if December is tight",
+   "value_score": 5,
+   "sources": [
+    "maths: sum 1..365 = 66,795p"
+   ]
+  },
+  {
+   "slot": 3,
+   "theme": "health",
+   "style": "body",
+   "set": "gut",
+   "series": "Inside your body (Part 5)",
+   "takeaway": "Aim for 30g fibre a day; most adults eat about 20g; keep potato skins on",
+   "value_score": 5,
+   "sources": [
+    "https://www.nhs.uk/live-well/eat-well/digestive-health/how-to-get-more-fibre-into-your-diet/"
+   ]
+  },
+  {
+   "slot": 4,
+   "theme": "wealth",
+   "style": "money",
+   "takeaway": "£20 weekly takeaway = £1,040 a year; swap every other one for an £8 home version = £312 saved (26 x £12)",
+   "value_score": 4,
+   "sources": [
+    "maths"
+   ]
+  }
+ ]
+}

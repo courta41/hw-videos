@@ -1,0 +1,276 @@
+{
+ "videos": [
+  {
+   "id": "2026-12-09_h16",
+   "style": "body",
+   "set": "glass",
+   "series": "Inside your body",
+   "title": "How long your liver needs",
+   "titleHighlight": [
+    "liver"
+   ],
+   "timeline": {
+    "stages": [
+     "1 UNIT",
+     "STRONG PINT",
+     "BOTTLE OF WINE",
+     "A WEEK"
+    ]
+   },
+   "cta": "Follow for a daily health tip!",
+   "scenes": [
+    {
+     "text": "Watch your *liver* deal with a Christmas drink.",
+     "shot": "full",
+     "organ": "liver",
+     "particle": "#ffb347"
+    },
+    {
+     "text": "It clears about *1 unit* an hour.",
+     "say": "It clears about one unit an hour.",
+     "shot": "focus",
+     "organ": "liver",
+     "particle": "#ffb347",
+     "stage": 0,
+     "counter": "1",
+     "counterSub": "hour",
+     "label": {
+      "text": "LIVER",
+      "sub": "about 1 unit an hour",
+      "at": "liver",
+      "side": "right"
+     }
+    },
+    {
+     "text": "A pint of strong lager is *3 units*.",
+     "say": "A pint of strong lager is three units.",
+     "shot": "torso",
+     "organ": "liver",
+     "particle": "#ffb347",
+     "stage": 1,
+     "counter": "3",
+     "counterSub": "hours"
+    },
+    {
+     "text": "A bottle of wine is *10 units*.",
+     "say": "A bottle of wine is ten units.",
+     "shot": "focus",
+     "organ": "liver",
+     "particle": "#ffb347",
+     "stage": 2,
+     "counter": "10",
+     "counterSub": "hours",
+     "note": "Varies person to person · Source: NHS"
+    },
+    {
+     "text": "The NHS says no more than *14 units* a week.",
+     "say": "The N H S says no more than fourteen units a week.",
+     "shot": "orbit",
+     "organ": "liver",
+     "particle": "#ffb347",
+     "stage": 3,
+     "counter": "14",
+     "counterSub": "units a week"
+    }
+   ],
+   "caption": "Inside your body, Part 4: how long your liver needs 🍷 Did you know a bottle of wine is 10 units? 👇 Source: NHS #alcoholunits #nhs #christmas #insideyourbody #healthtips",
+   "product": "(value) NHS guideline"
+  },
+  {
+   "id": "2026-12-09_w15",
+   "style": "money",
+   "title": "The 1p challenge adds up to this",
+   "titleHighlight": [
+    "1p challenge"
+   ],
+   "cta": "Follow for daily money tips!",
+   "scenes": [
+    {
+     "text": "Save *1p* today, 2p tomorrow.",
+     "say": "Save one penny today, two pence tomorrow.",
+     "shot": "low",
+     "coins": 2,
+     "big": {
+      "text": "1p",
+      "sub": "day 1"
+     }
+    },
+    {
+     "text": "Add *1p more* every single day.",
+     "say": "Add one penny more every single day.",
+     "shot": "hero",
+     "coins": 24,
+     "rain": true
+    },
+    {
+     "text": "On day 365 you put in *£3.65*.",
+     "say": "On day three hundred and sixty five, you put in three pounds sixty five.",
+     "shot": "top",
+     "coins": 60,
+     "big": {
+      "count": [
+       0.01,
+       3.65
+      ],
+      "prefix": "£",
+      "sub": "on the last day"
+     }
+    },
+    {
+     "text": "That's *£667.95* saved in a year.",
+     "say": "That's six hundred and sixty seven pounds ninety five saved in a year.",
+     "shot": "wide",
+     "coins": 140,
+     "rain": true,
+     "notes": true,
+     "big": {
+      "count": [
+       0,
+       667.95
+      ],
+      "prefix": "£",
+      "sub": "in one year"
+     }
+    },
+    {
+     "text": "Tight in December? Do it *backwards*.",
+     "shot": "jar",
+     "jar": [
+      0.2,
+      0.85
+     ]
+    }
+   ],
+   "caption": "The 1p saving challenge 🪙 Would you start it in January? 👇 Save this for later. #savingchallenge #1pchallenge #moneytips #ukmoney #savingmoney",
+   "product": "(value) saving challenge"
+  },
+  {
+   "id": "2026-12-09_h17",
+   "style": "body",
+   "set": "gut",
+   "series": "Inside your body",
+   "title": "Your gut is missing 10g of this",
+   "titleHighlight": [
+    "10g"
+   ],
+   "cta": "Follow for a daily health tip!",
+   "scenes": [
+    {
+     "text": "This is where your *fibre* goes.",
+     "shot": "follow",
+     "object": "food"
+    },
+    {
+     "text": "It helps keep food *moving* through your gut.",
+     "shot": "flow",
+     "object": "food",
+     "label": {
+      "text": "FIBRE",
+      "sub": "keeps things moving",
+      "at": "object",
+      "side": "right"
+     }
+    },
+    {
+     "text": "Adults should aim for *30g* a day.",
+     "say": "Adults should aim for thirty grams a day.",
+     "shot": "close",
+     "object": "food",
+     "note": "Source: NHS"
+    },
+    {
+     "text": "Most of us only eat about *20g*.",
+     "say": "Most of us only eat about twenty grams.",
+     "shot": "wall",
+     "object": "food"
+    },
+    {
+     "text": "Easy win: keep the *skins* on your potatoes.",
+     "shot": "follow",
+     "object": "food"
+    }
+   ],
+   "caption": "Inside your body, Part 5: the fibre gap 🥔 Skins on or off at Christmas? 👇 Source: NHS #fibre #guthealth #nhs #insideyourbody #healthtips",
+   "product": "(value) NHS guideline"
+  },
+  {
+   "id": "2026-12-09_w16",
+   "style": "money",
+   "title": "Your weekly takeaway, added up",
+   "titleHighlight": [
+    "takeaway"
+   ],
+   "cta": "Follow for daily money tips!",
+   "scenes": [
+    {
+     "text": "One *£20* takeaway a week.",
+     "say": "One twenty pound takeaway a week.",
+     "shot": "low",
+     "coins": 8,
+     "big": {
+      "count": [
+       0,
+       20
+      ],
+      "prefix": "£",
+      "sub": "per week"
+     }
+    },
+    {
+     "text": "Over a year, that's *£1,040*.",
+     "say": "Over a year, that's one thousand and forty pounds.",
+     "shot": "wide",
+     "coins": 110,
+     "rain": true,
+     "notes": true,
+     "big": {
+      "count": [
+       20,
+       1040
+      ],
+      "prefix": "£",
+      "sub": "per year"
+     }
+    },
+    {
+     "text": "Swap *every other one* for a home version.",
+     "shot": "hero",
+     "coins": 110
+    },
+    {
+     "text": "Say it costs *£8* to make.",
+     "say": "Say it costs eight pounds to make.",
+     "shot": "top",
+     "coins": 110,
+     "big": {
+      "count": [
+       20,
+       8
+      ],
+      "prefix": "£",
+      "sub": "home version"
+     }
+    },
+    {
+     "text": "That's *£312* back in your jar.",
+     "say": "That's three hundred and twelve pounds back in your jar.",
+     "shot": "jar",
+     "jar": [
+      0,
+      0.7
+     ],
+     "big": {
+      "count": [
+       0,
+       312
+      ],
+      "prefix": "£",
+      "sub": "a year saved"
+     }
+    }
+   ],
+   "caption": "Your weekly takeaway, added up 🍕 What's your go-to order? 👇 Save this. #moneytips #ukmoney #savingmoney #budgeting #takeaway",
+   "product": "(value) budgeting"
+  }
+ ]
+}
