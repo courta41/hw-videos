@@ -50,3 +50,9 @@
 - qa.py: number-format check now treats "1p" = "one penny" and "30g" = "thirty grams" (false positives on w15, h17).
 - Drive connector: each call takes about 7.5 MB of file; w15 and w16 re-encoded at CRF 27 (6.5 MB, 6.1 MB) after the CRF 25 files (8.5, 7.9 MB) were refused.
 - Owner saved the Drive key: the 8 Dec publish ran with method "key". Dashboard set-up panel marked done.
+
+## 2026-12-09 (owner request: run analytics, regenerate today's posts on what works)
+- Analytics collected from TikTok Studio (first since 4 Dec): 6.1K views in 7 days, 1 follower, 98.9% For You. Every post drops at 0:01; avg watch 3.4-7.2s; completion 2-10%; 0 follows from any post. Views per post fell ~500 (7 Dec) -> ~175 (8 Dec). See data/analytics/2026-12-09.json.
+- What works: money maths with a big total (lights 10.5% full, 52 week 9.4%, batch cook 9.3%). Worst: self-answering hook (coffee, 3.4s). 3D body no better than mascot/stick.
+- Today's 4 scripts rewritten: number-first stake hook, tease pill, 4 scenes (~12-16s). Titles: "Your liver needs 10 hours", "1p a day = £667.95", "You're missing 10g of this", "Your takeaway costs £1,040". Strong-pint scene cut.
+- playbook do/avoid and FORMULA (12-16s, stake-number line 1) updated so skill 1/2 keep it.

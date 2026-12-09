@@ -5,19 +5,23 @@
   "days": 7
  },
  "followers": {
-  "current": 0,
+  "current": 1,
   "history": [
    {
     "date": "2026-12-05",
     "n": 0
+   },
+   {
+    "date": "2026-12-09",
+    "n": 1
    }
   ]
  },
  "stages": {
   "analytics": {
    "state": "done",
-   "summary": "8 Dec: 4/4 scheduled (Drive key). No TikTok stats since 4 Dec.",
-   "updated": "2026-12-09T05:11:21Z"
+   "summary": "1 follower · 6.1K views/7d · all posts drop at 0:01 · best: money maths totals",
+   "updated": "2026-12-09T08:14:18Z"
   },
   "research": {
    "state": "done",
@@ -41,8 +45,8 @@
   },
   "package": {
    "state": "done",
-   "summary": "Drive: H&W Daily/2026-12-09 (4 videos)",
-   "updated": "2026-12-09T06:41:36Z"
+   "summary": "Drive: H&W Daily/2026-12-09 (4 regenerated videos)",
+   "updated": "2026-12-09T08:14:18Z"
   },
   "publish": {
    "state": "done",
@@ -59,30 +63,34 @@
   {
    "id": "2026-12-09_h16",
    "theme": "health",
-   "stage": "passed",
-   "updated": "2026-12-09T06:41:36Z",
-   "verdict": "pass"
+   "stage": "reviewed",
+   "updated": "2026-12-09T08:14:18Z",
+   "verdict": "pass",
+   "issue": "regenerated: stake-number hook"
   },
   {
    "id": "2026-12-09_w15",
    "theme": "wealth",
-   "stage": "passed",
-   "updated": "2026-12-09T06:41:36Z",
-   "verdict": "pass"
+   "stage": "reviewed",
+   "updated": "2026-12-09T08:14:18Z",
+   "verdict": "pass",
+   "issue": "regenerated: stake-number hook"
   },
   {
    "id": "2026-12-09_h17",
    "theme": "health",
-   "stage": "passed",
-   "updated": "2026-12-09T06:41:36Z",
-   "verdict": "pass"
+   "stage": "reviewed",
+   "updated": "2026-12-09T08:14:18Z",
+   "verdict": "pass",
+   "issue": "regenerated: stake-number hook"
   },
   {
    "id": "2026-12-09_w16",
    "theme": "wealth",
-   "stage": "passed",
-   "updated": "2026-12-09T06:41:36Z",
-   "verdict": "pass"
+   "stage": "reviewed",
+   "updated": "2026-12-09T08:14:18Z",
+   "verdict": "pass",
+   "issue": "regenerated: stake-number hook"
   }
  ],
  "problems": [
@@ -464,6 +472,16 @@
   }
  ],
  "log": [
+  {
+   "t": "2026-12-09T08:14:18Z",
+   "skill": "package",
+   "text": "done: Drive: H&W Daily/2026-12-09 (4 regenerated videos)"
+  },
+  {
+   "t": "2026-12-09T08:14:18Z",
+   "skill": "analytics",
+   "text": "done: 1 follower · 6.1K views/7d · all posts drop at 0:01 · best: money maths totals"
+  },
   {
    "t": "2026-12-09T06:41:43Z",
    "skill": "create",
@@ -1326,5 +1344,5 @@
   "finished": "2026-12-09T06:41:37Z",
   "summary": "9 Dec: 4 all-3D videos in Drive (backup voice). Waiting for publish."
  },
- "updated": "2026-12-09T06:41:43Z"
+ "updated": "2026-12-09T08:14:18Z"
 }

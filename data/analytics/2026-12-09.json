@@ -1,13 +1,276 @@
 {
  "date": "2026-12-09",
- "data": "no data yet",
- "publish_reports": {
-  "2026-12-08": "4/4 scheduled (method: saved Drive key)"
+ "source": "TikTok Studio, read 07:20 UK by Claude in Chrome",
+ "followers": 1,
+ "followers_gained_7d": 0,
+ "video_views_7d": 6100,
+ "profile_views_7d": 37,
+ "likes_7d": 153,
+ "shares_7d": 3,
+ "fyp_pct": 98.9,
+ "posts": [
+  {
+   "posted": "08 20:15",
+   "caption": "Next Christmas, sorted",
+   "vid": "w14",
+   "style": "stick",
+   "views": 176,
+   "avg_watch_s": 5.34,
+   "completion_pct": 5.3,
+   "drop_at": "0:01",
+   "new_followers": 0
+  },
+  {
+   "posted": "08 18:15",
+   "caption": "Winter Body Fix, Part 4",
+   "vid": "h10",
+   "style": "mascot",
+   "views": 175,
+   "avg_watch_s": 4.99,
+   "completion_pct": 3.9,
+   "drop_at": "0:01",
+   "new_followers": 0
+  },
+  {
+   "posted": "08 15:15",
+   "caption": "Money you might be missing, Part 3: prescription",
+   "vid": "w13",
+   "style": "stick",
+   "views": 173,
+   "avg_watch_s": 4.22,
+   "completion_pct": 1.7,
+   "drop_at": "0:01",
+   "new_followers": 0
+  },
+  {
+   "posted": "08 12:15",
+   "caption": "Inside your body, Part 3: eye test",
+   "vid": "h15",
+   "style": "body",
+   "views": 1,
+   "avg_watch_s": 2.67,
+   "completion_pct": 0,
+   "drop_at": "0:03",
+   "new_followers": 0
+  },
+  {
+   "posted": "07 20:15",
+   "caption": "Does your coffee count as water?",
+   "vid": "h9",
+   "style": "mascot",
+   "views": 478,
+   "avg_watch_s": 3.39,
+   "completion_pct": 3.4,
+   "drop_at": "0:01",
+   "new_followers": 0
+  },
+  {
+   "posted": "07 18:15",
+   "caption": "Money you might be missing: council tax",
+   "vid": "w6",
+   "style": "stick",
+   "views": 500,
+   "avg_watch_s": 4.88,
+   "completion_pct": 3.7,
+   "drop_at": "0:01",
+   "new_followers": 0
+  },
+  {
+   "posted": "07 15:15",
+   "caption": "Your juice only counts once",
+   "vid": "h8",
+   "style": "mascot",
+   "views": 563,
+   "avg_watch_s": 5.54,
+   "completion_pct": 4.2,
+   "drop_at": "0:01",
+   "new_followers": 0
+  },
+  {
+   "posted": "07 12:15",
+   "caption": "Inside your body, Part 2: bumps on arms",
+   "vid": "h14",
+   "style": "body",
+   "views": 536,
+   "avg_watch_s": 4.92,
+   "completion_pct": 3.9,
+   "drop_at": "0:01",
+   "new_followers": 0
+  },
+  {
+   "posted": "06 20:15",
+   "caption": "The own-brand swap test",
+   "vid": "w5",
+   "style": "stick",
+   "views": 162,
+   "avg_watch_s": 4.76,
+   "completion_pct": 6.5,
+   "drop_at": "0:01",
+   "new_followers": 0
+  },
+  {
+   "posted": "06 18:15",
+   "caption": "7 nights to better sleep, Night 1",
+   "vid": "h7",
+   "style": "mascot",
+   "views": 172,
+   "avg_watch_s": 5.13,
+   "completion_pct": 6.0,
+   "drop_at": "0:01",
+   "new_followers": 0
+  },
+  {
+   "posted": "06 15:15",
+   "caption": "The kettle habit",
+   "vid": "w10",
+   "style": "stick",
+   "views": 184,
+   "avg_watch_s": 6.02,
+   "completion_pct": 5.2,
+   "drop_at": "0:01",
+   "new_followers": 0
+  },
+  {
+   "posted": "06 12:15",
+   "caption": "Inside your body, Part 1",
+   "vid": "h13",
+   "style": "body",
+   "views": 214,
+   "avg_watch_s": 4.99,
+   "completion_pct": 4.8,
+   "drop_at": "0:01",
+   "new_followers": 0
+  },
+  {
+   "posted": "04 carousel",
+   "caption": "Which one shocked you most (2000s prices)",
+   "vid": "c1",
+   "style": "carousel",
+   "views": 158,
+   "avg_watch_s": 3.9,
+   "completion_pct": 6.5,
+   "drop_at": null,
+   "new_followers": 0
+  },
+  {
+   "posted": "03 16:20",
+   "caption": "Winter Body Fix, Part 1",
+   "vid": "h1",
+   "style": "v1",
+   "views": 475,
+   "avg_watch_s": 4.06,
+   "completion_pct": 4.6,
+   "drop_at": "0:01",
+   "new_followers": 0
+  },
+  {
+   "posted": "03 13:52",
+   "caption": "The 52 week challenge",
+   "vid": "w",
+   "style": "v1",
+   "views": 451,
+   "avg_watch_s": 6.24,
+   "completion_pct": 9.4,
+   "drop_at": "0:01",
+   "new_followers": 0
+  },
+  {
+   "posted": "03 13:49",
+   "caption": "Catch it, bin it, kill it",
+   "vid": "h4",
+   "style": "v1",
+   "views": 489,
+   "avg_watch_s": 5.41,
+   "completion_pct": 5.9,
+   "drop_at": "0:01",
+   "new_followers": 0
+  },
+  {
+   "posted": "03 13:43",
+   "caption": "The batch cook maths",
+   "vid": "w",
+   "style": "v1",
+   "views": 451,
+   "avg_watch_s": 7.22,
+   "completion_pct": 9.3,
+   "drop_at": "0:01",
+   "new_followers": 0
+  },
+  {
+   "posted": "03 12:30",
+   "caption": "What your Christmas lights really cost",
+   "vid": "w5",
+   "style": "v1",
+   "views": 443,
+   "avg_watch_s": 6.1,
+   "completion_pct": 10.5,
+   "drop_at": "0:01",
+   "new_followers": 0
+  }
+ ],
+ "by_style": {
+  "stick": {
+   "n": 5,
+   "avg_watch": 5.04,
+   "completion": 4.5,
+   "views": 239
+  },
+  "mascot": {
+   "n": 4,
+   "avg_watch": 4.76,
+   "completion": 4.4,
+   "views": 347
+  },
+  "body": {
+   "n": 2,
+   "avg_watch": 4.96,
+   "completion": 4.3,
+   "views": 375
+  },
+  "carousel": {
+   "n": 1,
+   "avg_watch": 3.9,
+   "completion": 6.5,
+   "views": 158
+  },
+  "v1": {
+   "n": 5,
+   "avg_watch": 5.81,
+   "completion": 7.9,
+   "views": 462
+  }
  },
- "followers": 0,
+ "by_theme": {
+  "wealth": {
+   "n": 8,
+   "avg_watch": 5.6,
+   "completion": 6.5,
+   "views": 318
+  },
+  "health": {
+   "n": 9,
+   "avg_watch": 4.7,
+   "completion": 4.8,
+   "views": 362
+  }
+ },
+ "findings": [
+  "Every post loses most viewers at 0:01. Avg watch 3.4-7.2s on 17-23s videos; completion 2-10%. 0 followers from 6.1K views: almost nobody reaches the follow line.",
+  "Best retention = money maths with a big surprising total (Christmas lights 10.5%, 52 week challenge 9.4%, batch cook 9.3%, kettle 6.0s avg).",
+  "Worst = hooks that answer themselves ('Does your coffee count as water? Yes, it does': 3.4s, 3.4%) or set the scene ('This is where…').",
+  "3D body (4.9-5.0s, 3.9-4.8%) is no better than mascot/stick; the eye-test 3D post got 1 view. Look is not the bottleneck, the first second is.",
+  "Views per post fell from ~500 (7 Dec) to ~175 (8 Dec): TikTok is shrinking the test pool because of the 0:01 drop.",
+  "Today's 4 scripts open soft ('Watch your liver…', 'This is where your fibre goes', 'Save 1p today'), have no tease, and run 5 scenes."
+ ],
+ "changes_for_today": [
+  "Lead with the payoff number as the stake in line 1 (the number on screen at frame 0)",
+  "Tease pill on every video (open loop for the twist)",
+  "4 scenes, ~12-15s",
+  "Questions only as callouts, never answered in the same line"
+ ],
  "projection": {
-  "value": null,
-  "confidence": "none",
-  "note": "No TikTok analytics export since 4 Dec (0 follows then)."
+  "value": 1,
+  "confidence": "low",
+  "note": "0 net follows in 7 days; 500 target not reachable this week at current follow rate"
  }
 }

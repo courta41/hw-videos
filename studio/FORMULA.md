@@ -3,6 +3,7 @@
 Every video must hit three targets. No intros, no "Hi, I'm…". Open on the hook.
 
 ## 1. Stop the scroll (0–1.5s)
+- **Analytics rule (9 Dec):** every post so far loses most viewers at 0:01. Line 1 must carry the **stake as a number** (the payoff total or the surprising figure), and the title shows that number from frame 0. Never answer your own question in line 1, and never open by setting the scene.
 - **`stopper`**: 3–6 huge words on screen from frame 0, shaking and punching in. An impact sound plays on frame 0.
 - The character opens with a **surprised** face and both arms up.
 - The first spoken line delivers the hook in 1.5s or less. Use one of these patterns:
@@ -28,7 +29,7 @@ Every video must hit three targets. No intros, no "Hi, I'm…". Open on the hook
 - **Re-hook** about 60% of the way through: "But #3 is the one everyone misses…"
 - Something changes on screen every 2–3s, which the renderer handles: new card, whoosh, camera punch, caption pop.
 - Each scene is one idea and at most 15 words. Mark one key word per line with `*word*` and it gets highlighted.
-- Total length **15–22s**. Every line gets straight to the point, with no setup sentences.
+- Total length **12–16s** (4 scenes). Every line gets straight to the point, with no setup sentences.
 - **Payoff last:** the teased item is the final fact. Nothing comes after it except the follow line.
 - Safety lines ("ask your GP", "short spells only") go on screen as a **`note`**, not as an extra spoken line.
 - End with a short spoken **"Follow for a daily health tip!"** (about 1.5s).

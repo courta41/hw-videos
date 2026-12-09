@@ -8,6 +8,10 @@
   "how": "Designed with creative_design_voice on 2026-12-03 (creative_list_voices not available) from the skill-2 descriptions; fastest-paced of 3 previews saved with creative_save_designed_voice. Do not change without the owner's OK."
  },
  "do": [
+  "Line 1 states the stake as a number (the payoff total or the surprising figure) and it is on screen from frame 0 (9 Dec analytics: every post loses most viewers at 0:01)",
+  "Money maths with a big surprising total: best retention so far (Christmas lights 10.5% full, 52 week challenge 9.4%, batch cook 9.3%)",
+  "Every video has a tease pill for the twist ('Wait for the backwards trick 👀'); the twist is the last scene",
+  "4 scenes, 12-16s total",
   "One concrete takeaway per video, with a number from an official UK source (cite in caption)",
   "Lead with 'most people don't know they can…' (free NHS services, discounts, entitlements)",
   "Run follow-driving series: NHS services you're not using, Money you might be missing, 7 nights to better sleep, January bill audit",
@@ -17,6 +21,9 @@
   "Saving challenges with an exact total (52 week challenge: best engagement 4.9%)"
  ],
  "avoid": [
+  "Hooks that answer their own question ('Does coffee count as water? Yes, it does': 3.4s avg watch, worst)",
+  "Scene-setting openers with no number ('Watch your liver…', 'This is where your fibre goes')",
+  "Assuming the 3D look fixes retention: 3D body 4.9-5.0s avg watch vs mascot/stick 4.8-5.0s (9 Dec)",
   "Generic advice with no number or step ('drink more water', 'save more')",
   "Product-first videos where the product isn't the real fix",
   "Unsourced statistics or figures from blogs",
@@ -38,7 +45,8 @@
   "Test 'NHS services you're not using' series vs standard tips on follow rate (3 posts each)",
   "6 Dec on: 'Inside your body' 3D videos vs mascot on avg watch time and follow rate",
   "6 Dec: 3D body timeline (12:15) vs mascot/stick on avg watch time and 0:01 drop-off",
-  "8 Dec on: all-3D mix (glass/gut/airway/money added) vs 6-8 Dec mascot/stick on 0:01 drop-off and avg watch time"
+  "8 Dec on: all-3D mix (glass/gut/airway/money added) vs 6-8 Dec mascot/stick on 0:01 drop-off and avg watch time",
+  "9 Dec on: number-first stake hook + tease + 4 scenes vs 6-8 Dec scripts on 0:01 drop-off, avg watch and completion"
  ],
  "posts_per_day": 4,
  "styles": {
