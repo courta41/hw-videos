@@ -43,3 +43,10 @@
 - Styles: everything is 3D; health = body sets, wealth = `"style":"money"`. Mascot and stick man are fallback only. New rotation in `studio/STYLES.md` and playbook `styles`.
 - ElevenLabs: owner chose to ration (not upgrade). Plan is 10,000 credits a month (~35 full videos). Skill 2 now sets a daily budget (credits left / days to reset) and spends it on every video's hook line first, then scene 2, then the 12:15 video; follow lines are cached in `data/voice_cache/` and reused.
 - render2.py/qa.py: `"style":"money"` uses the 3D stage and counts as wealth. New `studio/preview.js` renders stills for quick checks. Examples: `studio/scripts/new_sets_examples.json`.
+
+## 2026-12-09
+- First all-3D day (PR #3 rules): 12:15 glass body / liver with timeline counter (NHS alcohol units), 15:15 money (1p challenge, £667.95), 18:15 gut fly-through (NHS fibre 30g vs ~20g), 20:15 money (weekly takeaway, £312 saved). Sets: glass and gut (cycle restarts after yesterday's eye); timeline used to keep 1 in 3 body videos.
+- ElevenLabs budget: 28 credits left, reset 23:37 UTC tonight -> budget 28 chars; first hook line is 45 chars, so 0 credits used, all lines Kokoro.
+- qa.py: number-format check now treats "1p" = "one penny" and "30g" = "thirty grams" (false positives on w15, h17).
+- Drive connector: each call takes about 7.5 MB of file; w15 and w16 re-encoded at CRF 27 (6.5 MB, 6.1 MB) after the CRF 25 files (8.5, 7.9 MB) were refused.
+- Owner saved the Drive key: the 8 Dec publish ran with method "key". Dashboard set-up panel marked done.

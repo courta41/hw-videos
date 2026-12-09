@@ -26,12 +26,12 @@ def norm(t):
     return re.sub(r"[^a-z0-9£%]+", " ", t.lower()).strip()
 
 
-NUMW = r"\b(zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety|hundred|thousand|and|pounds?|pence|pee|p|a|point|percent|ml|mil|first|st)\b"
+NUMW = r"\b(zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety|hundred|thousand|and|pounds?|pence|penny|pee|p|grams?|g|a|point|percent|ml|mil|first|st)\b"
 
 
 def strip_nums(t):
     """Compare subtitle vs speech ignoring how numbers are written (£1,300 vs 'thirteen hundred pounds')."""
-    t = norm(t); t = re.sub(r"£?[\d][\d,.]*p?%?", " ", t); t = re.sub(NUMW, " ", t)
+    t = norm(t); t = re.sub(r"£?[\d][\d,.]*(?:p|g|ml)?%?", " ", t); t = re.sub(NUMW, " ", t)
     return re.sub(r"\s+", " ", t).strip()
 
 
