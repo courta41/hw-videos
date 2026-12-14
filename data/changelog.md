@@ -50,3 +50,10 @@
 - qa.py: number-format check now treats "1p" = "one penny" and "30g" = "thirty grams" (false positives on w15, h17).
 - Drive connector: each call takes about 7.5 MB of file; w15 and w16 re-encoded at CRF 27 (6.5 MB, 6.1 MB) after the CRF 25 files (8.5, 7.9 MB) were refused.
 - Owner saved the Drive key: the 8 Dec publish ran with method "key". Dashboard set-up panel marked done.
+
+## 2026-12-14
+- No daily runs 10-13 Dec: the scheduled 05:10 run did not reach this session on those days (no commits, no Drive folders). Logged as a block problem.
+- 9 Dec publish report: the owner's Publisher chat regenerated that batch with "stake-number hooks" (old_ files not posted). Applied today: every title leads with the number (Day 10, £910, 20-second, £311.64).
+- ElevenLabs reset (10,000 credits, ~30 days to next reset): budget 333 chars. Spent 296 credits (1 take each, 1 credit/char): scene 00 of all 4 videos and scene 01 of h18, w17, h19; w18 scene 01 (47 chars) would have gone over. Rest of the lines use the backup voice.
+- Voice cache seeded: the follow lines "Follow for a daily health tip!" and "Follow for daily money tips!" copied from the 5 Dec ElevenLabs clips into data/voice_cache/<voice_id>/ (free from now on).
+- Sets: airway (timeline) and skin, after 9 Dec's glass and gut.

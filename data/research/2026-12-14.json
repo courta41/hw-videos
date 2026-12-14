@@ -1,0 +1,57 @@
+{
+ "date": "2026-12-14",
+ "insights": [
+  "No runs 10-13 Dec (scheduled runs did not reach this session); 9 Dec 4/4 scheduled.",
+  "9 Dec publish note: owner's Publisher chat regenerated the batch with stake-number hooks: today every title leads with the number.",
+  "ElevenLabs reset: 10,000 credits, ~30 days -> 333 chars today."
+ ],
+ "products": [],
+ "briefs": [
+  {
+   "slot": 1,
+   "theme": "health",
+   "style": "body",
+   "set": "airway",
+   "timeline": true,
+   "series": "Inside your body (Part 6)",
+   "takeaway": "Colds: build over 2-3 days, better in 1-2 weeks; rest and fluids; see a GP if not better after 10 days",
+   "value_score": 5,
+   "sources": [
+    "https://www.nhs.uk/conditions/common-cold/"
+   ]
+  },
+  {
+   "slot": 2,
+   "theme": "wealth",
+   "style": "money",
+   "takeaway": "£5 lunch x 5 x 52 = £1,300; packed £1.50 = £390; saves £910",
+   "value_score": 5,
+   "sources": [
+    "maths"
+   ]
+  },
+  {
+   "slot": 3,
+   "theme": "health",
+   "style": "body",
+   "set": "skin",
+   "series": "Inside your body (Part 7)",
+   "takeaway": "Wash hands ~20 seconds (Happy Birthday twice), dry completely, sanitiser if no soap",
+   "value_score": 4,
+   "sources": [
+    "https://www.nhs.uk/live-well/healthy-body/best-way-to-wash-your-hands/"
+   ]
+  },
+  {
+   "slot": 4,
+   "theme": "wealth",
+   "style": "money",
+   "series": "January bill audit",
+   "takeaway": "£10.99+£8.99+£5.99 = £25.97/month = £311.64/year; cancelling the £10.99 one = £131.88",
+   "value_score": 5,
+   "sources": [
+    "maths"
+   ]
+  }
+ ]
+}

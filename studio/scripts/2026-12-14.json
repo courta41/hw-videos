@@ -1,0 +1,283 @@
+{
+ "videos": [
+  {
+   "id": "2026-12-14_h18",
+   "style": "body",
+   "set": "airway",
+   "series": "Inside your body",
+   "title": "Day 10 is the one to watch",
+   "titleHighlight": [
+    "Day 10"
+   ],
+   "timeline": {
+    "stages": [
+     "DAY 3",
+     "DAY 7",
+     "DAY 10",
+     "DAY 14"
+    ]
+   },
+   "cta": "Follow for a daily health tip!",
+   "scenes": [
+    {
+     "text": "Your cold has a *timeline*.",
+     "shot": "follow",
+     "object": "water"
+    },
+    {
+     "text": "Symptoms build over *2 to 3 days*.",
+     "say": "Symptoms build over two to three days.",
+     "shot": "flow",
+     "object": "water",
+     "stage": 0,
+     "counter": "3",
+     "counterSub": "days"
+    },
+    {
+     "text": "Rest, and drink plenty of *water*.",
+     "shot": "close",
+     "object": "water",
+     "stage": 1,
+     "counter": "7",
+     "counterSub": "days",
+     "label": {
+      "text": "FLUIDS",
+      "sub": "water helps you stay hydrated",
+      "at": "object",
+      "side": "right"
+     }
+    },
+    {
+     "text": "Not getting better after *10 days*? See a GP.",
+     "say": "Not getting better after ten days? See a G P.",
+     "shot": "wall",
+     "object": "water",
+     "stage": 2,
+     "counter": "10",
+     "counterSub": "days"
+    },
+    {
+     "text": "Most people feel better in *1 to 2 weeks*.",
+     "say": "Most people feel better in one to two weeks.",
+     "shot": "follow",
+     "object": "water",
+     "stage": 3,
+     "counter": "14",
+     "counterSub": "days",
+     "note": "Source: NHS"
+    }
+   ],
+   "caption": "Inside your body, Part 6: your cold, day by day 🤧 What day are you on? 👇 Source: NHS #coldseason #nhs #wintercold #insideyourbody #healthtips",
+   "product": "(value) NHS guidance"
+  },
+  {
+   "id": "2026-12-14_w17",
+   "style": "money",
+   "title": "£910 a year in your lunchbox",
+   "titleHighlight": [
+    "£910"
+   ],
+   "cta": "Follow for daily money tips!",
+   "scenes": [
+    {
+     "text": "A *£5* lunch every workday.",
+     "say": "A five pound lunch every workday.",
+     "shot": "low",
+     "coins": 6,
+     "big": {
+      "count": [
+       0,
+       5
+      ],
+      "prefix": "£",
+      "sub": "per lunch"
+     }
+    },
+    {
+     "text": "That's *£1,300* a year.",
+     "say": "That's one thousand three hundred pounds a year.",
+     "shot": "wide",
+     "coins": 110,
+     "rain": true,
+     "notes": true,
+     "big": {
+      "count": [
+       5,
+       1300
+      ],
+      "prefix": "£",
+      "sub": "per year"
+     }
+    },
+    {
+     "text": "Pack your own for about *£1.50*.",
+     "say": "Pack your own for about one pound fifty.",
+     "shot": "top",
+     "coins": 110,
+     "big": {
+      "text": "£1.50",
+      "sub": "per lunch"
+     }
+    },
+    {
+     "text": "That's *£390* a year.",
+     "say": "That's three hundred and ninety pounds a year.",
+     "shot": "hero",
+     "coins": 40,
+     "big": {
+      "count": [
+       0,
+       390
+      ],
+      "prefix": "£",
+      "sub": "per year"
+     }
+    },
+    {
+     "text": "*£910* stays in your pocket.",
+     "say": "Nine hundred and ten pounds stays in your pocket.",
+     "shot": "jar",
+     "jar": [
+      0,
+      0.8
+     ],
+     "big": {
+      "count": [
+       0,
+       910
+      ],
+      "prefix": "£",
+      "sub": "a year saved"
+     }
+    }
+   ],
+   "caption": "Your lunch, added up 🥪 Bought or packed? 👇 Save this for January. #moneytips #ukmoney #savingmoney #packedlunch #budgeting",
+   "product": "(value) budgeting"
+  },
+  {
+   "id": "2026-12-14_h19",
+   "style": "body",
+   "set": "skin",
+   "series": "Inside your body",
+   "title": "Your 20-second winter habit",
+   "titleHighlight": [
+    "20-second"
+   ],
+   "cta": "Follow for a daily health tip!",
+   "scenes": [
+    {
+     "text": "How long do you *really* wash your hands?",
+     "shot": "surface"
+    },
+    {
+     "text": "The NHS says about *20 seconds*.",
+     "say": "The N H S says about twenty seconds.",
+     "shot": "dive",
+     "label": {
+      "text": "SKIN",
+      "sub": "soap needs time",
+      "at": "surface",
+      "side": "right"
+     }
+    },
+    {
+     "text": "That's *Happy Birthday*, sung twice.",
+     "shot": "cells"
+    },
+    {
+     "text": "Then dry them *completely*.",
+     "shot": "section",
+     "fx": "moist",
+     "label": {
+      "text": "DRY",
+      "sub": "with a clean towel",
+      "at": "corneum",
+      "side": "left"
+     }
+    },
+    {
+     "text": "No soap? Use alcohol-based *hand sanitiser*.",
+     "shot": "wide",
+     "note": "Source: NHS"
+    }
+   ],
+   "caption": "Inside your body, Part 7: the 20-second habit 🧼 Do you sing while you wash? 👇 Source: NHS #handwashing #nhs #winterhealth #insideyourbody #healthtips",
+   "product": "(value) NHS guidance"
+  },
+  {
+   "id": "2026-12-14_w18",
+   "style": "money",
+   "title": "£311.64 a year on 3 subscriptions",
+   "titleHighlight": [
+    "£311.64"
+   ],
+   "cta": "Follow for daily money tips!",
+   "scenes": [
+    {
+     "text": "Three subscriptions: *£10.99*, £8.99 and £5.99.",
+     "say": "Three subscriptions: ten ninety nine, eight ninety nine and five ninety nine.",
+     "shot": "low",
+     "coins": 10,
+     "big": {
+      "text": "3 subs",
+      "sub": "every month"
+     }
+    },
+    {
+     "text": "That's *£25.97* a month.",
+     "say": "That's twenty five pounds ninety seven a month.",
+     "shot": "hero",
+     "coins": 30,
+     "big": {
+      "count": [
+       0,
+       25.97
+      ],
+      "prefix": "£",
+      "sub": "per month"
+     }
+    },
+    {
+     "text": "Or *£311.64* a year.",
+     "say": "Or three hundred and eleven pounds sixty four a year.",
+     "shot": "wide",
+     "coins": 120,
+     "rain": true,
+     "notes": true,
+     "big": {
+      "count": [
+       25.97,
+       311.64
+      ],
+      "prefix": "£",
+      "sub": "per year"
+     }
+    },
+    {
+     "text": "Cancel the one you *forgot* you had.",
+     "shot": "top",
+     "coins": 80
+    },
+    {
+     "text": "That's up to *£131.88* back.",
+     "say": "That's up to one hundred and thirty one pounds eighty eight back.",
+     "shot": "jar",
+     "jar": [
+      0,
+      0.6
+     ],
+     "big": {
+      "count": [
+       0,
+       131.88
+      ],
+      "prefix": "£",
+      "sub": "a year back"
+     }
+    }
+   ],
+   "caption": "Your subscriptions, added up 📺 How many do you pay for? 👇 Save this for your January bill check. #moneytips #ukmoney #subscriptions #budgeting #savingmoney",
+   "product": "(value) budgeting"
+  }
+ ]
+}
