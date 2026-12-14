@@ -16,33 +16,33 @@
  "stages": {
   "analytics": {
    "state": "done",
-   "summary": "8 Dec: 4/4 scheduled (Drive key). No TikTok stats since 4 Dec.",
-   "updated": "2026-12-09T05:11:21Z"
+   "summary": "9 Dec 4/4 scheduled (regenerated with stake-number hooks). No runs 10-13 Dec. No stats since 4 Dec.",
+   "updated": "2026-12-14T05:12:17Z"
   },
   "research": {
    "state": "done",
-   "summary": "4 briefs: glass liver (timeline), 1p challenge, gut fibre, takeaway maths",
-   "updated": "2026-12-09T05:12:23Z"
+   "summary": "4 briefs: airway cold timeline, lunch £910, skin handwashing, subscriptions £311.64",
+   "updated": "2026-12-14T05:12:17Z"
   },
   "create": {
-   "state": "done",
-   "summary": "4 x 3D rendered (backup voice)",
-   "updated": "2026-12-09T05:39:37Z"
+   "state": "running",
+   "summary": "ElevenLabs hooks + 4 x 3D renders",
+   "updated": "2026-12-14T05:12:17Z"
   },
   "review": {
-   "state": "done",
-   "summary": "4/4 pass (2 checker false positives fixed: 1p, 30g)",
-   "updated": "2026-12-09T06:41:36Z"
+   "state": "waiting",
+   "summary": "",
+   "updated": "2026-12-14T05:10:43Z"
   },
   "edit": {
-   "state": "done",
-   "summary": "Nothing to fix",
-   "updated": "2026-12-09T06:41:36Z"
+   "state": "waiting",
+   "summary": "",
+   "updated": "2026-12-14T05:10:43Z"
   },
   "package": {
-   "state": "done",
-   "summary": "Drive: H&W Daily/2026-12-09 (4 videos)",
-   "updated": "2026-12-09T06:41:36Z"
+   "state": "waiting",
+   "summary": "",
+   "updated": "2026-12-14T05:10:43Z"
   },
   "publish": {
    "state": "done",
@@ -55,37 +55,17 @@
    "updated": "2026-12-03T09:53:26Z"
   }
  },
- "videos": [
-  {
-   "id": "2026-12-09_h16",
-   "theme": "health",
-   "stage": "passed",
-   "updated": "2026-12-09T06:41:36Z",
-   "verdict": "pass"
-  },
-  {
-   "id": "2026-12-09_w15",
-   "theme": "wealth",
-   "stage": "passed",
-   "updated": "2026-12-09T06:41:36Z",
-   "verdict": "pass"
-  },
-  {
-   "id": "2026-12-09_h17",
-   "theme": "health",
-   "stage": "passed",
-   "updated": "2026-12-09T06:41:36Z",
-   "verdict": "pass"
-  },
-  {
-   "id": "2026-12-09_w16",
-   "theme": "wealth",
-   "stage": "passed",
-   "updated": "2026-12-09T06:41:36Z",
-   "verdict": "pass"
-  }
- ],
+ "videos": [],
  "problems": [
+  {
+   "text": "No daily runs 10-13 Dec: the scheduled run did not reach this session",
+   "severity": "block",
+   "skill": "chief",
+   "opened": "2026-12-14T05:12:17Z",
+   "seen": "2026-12-14T05:12:17Z",
+   "status": "open",
+   "count": 1
+  },
   {
    "text": "Glass body: the liver is a plain pink sphere; reshape it in stage_body.html so it reads as a liver",
    "severity": "note",
@@ -464,6 +444,46 @@
   }
  ],
  "log": [
+  {
+   "t": "2026-12-14T05:12:17Z",
+   "skill": "create",
+   "text": "running: ElevenLabs hooks + 4 x 3D renders"
+  },
+  {
+   "t": "2026-12-14T05:12:17Z",
+   "skill": "research",
+   "text": "done: 4 briefs: airway cold timeline, lunch £910, skin handwashing, subscriptions £311.64"
+  },
+  {
+   "t": "2026-12-14T05:12:17Z",
+   "skill": "chief",
+   "text": "problem (block): No daily runs 10-13 Dec: the scheduled run did not reach this session"
+  },
+  {
+   "t": "2026-12-14T05:12:17Z",
+   "skill": "analytics",
+   "text": "done: 9 Dec 4/4 scheduled (regenerated with stake-number hooks). No runs 10-13 Dec. No stats since 4 Dec."
+  },
+  {
+   "t": "2026-12-14T05:11:16Z",
+   "skill": "analytics",
+   "text": "[old duplicate run] running: Checking Drive for analytics/publish reports"
+  },
+  {
+   "t": "2026-12-14T05:11:15Z",
+   "skill": "chief",
+   "text": "[old duplicate run] Daily run started for 2026-12-14"
+  },
+  {
+   "t": "2026-12-14T05:10:43Z",
+   "skill": "analytics",
+   "text": "running: Checking Drive for publish reports and stats since 9 Dec"
+  },
+  {
+   "t": "2026-12-14T05:10:43Z",
+   "skill": "chief",
+   "text": "Daily run started for 2026-12-14"
+  },
   {
    "t": "2026-12-09T06:41:43Z",
    "skill": "create",
@@ -1320,11 +1340,11 @@
    "text": "Daily run started for 2026-12-03"
   }
  ],
- "day": "2026-12-09",
+ "day": "2026-12-14",
  "run": {
-  "started": "2026-12-09T05:11:08Z",
-  "finished": "2026-12-09T06:41:37Z",
-  "summary": "9 Dec: 4 all-3D videos in Drive (backup voice). Waiting for publish."
+  "started": "2026-12-14T05:10:43Z",
+  "finished": null,
+  "summary": ""
  },
- "updated": "2026-12-09T06:41:43Z"
+ "updated": "2026-12-14T05:12:17Z"
 }

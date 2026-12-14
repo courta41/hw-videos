@@ -465,6 +465,16 @@
    "text": "done: 9 Dec 4/4 scheduled (regenerated with stake-number hooks). No runs 10-13 Dec. No stats since 4 Dec."
   },
   {
+   "t": "2026-12-14T05:11:16Z",
+   "skill": "analytics",
+   "text": "[old duplicate run] running: Checking Drive for analytics/publish reports"
+  },
+  {
+   "t": "2026-12-14T05:11:15Z",
+   "skill": "chief",
+   "text": "[old duplicate run] Daily run started for 2026-12-14"
+  },
+  {
    "t": "2026-12-14T05:10:43Z",
    "skill": "analytics",
    "text": "running: Checking Drive for publish reports and stats since 9 Dec"
