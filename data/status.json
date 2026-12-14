@@ -25,14 +25,14 @@
    "updated": "2026-12-14T05:12:17Z"
   },
   "create": {
-   "state": "running",
-   "summary": "ElevenLabs hooks + 4 x 3D renders",
-   "updated": "2026-12-14T05:12:17Z"
+   "state": "done",
+   "summary": "4 x 3D rendered (hooks in ElevenLabs, 296 credits)",
+   "updated": "2026-12-14T05:37:34Z"
   },
   "review": {
-   "state": "waiting",
-   "summary": "",
-   "updated": "2026-12-14T05:10:43Z"
+   "state": "running",
+   "summary": "QA",
+   "updated": "2026-12-14T05:37:34Z"
   },
   "edit": {
    "state": "waiting",
@@ -55,7 +55,32 @@
    "updated": "2026-12-03T09:53:26Z"
   }
  },
- "videos": [],
+ "videos": [
+  {
+   "id": "2026-12-14_h18",
+   "theme": "health",
+   "stage": "rendered",
+   "updated": "2026-12-14T05:37:34Z"
+  },
+  {
+   "id": "2026-12-14_w17",
+   "theme": "wealth",
+   "stage": "rendered",
+   "updated": "2026-12-14T05:37:34Z"
+  },
+  {
+   "id": "2026-12-14_h19",
+   "theme": "health",
+   "stage": "rendered",
+   "updated": "2026-12-14T05:37:34Z"
+  },
+  {
+   "id": "2026-12-14_w18",
+   "theme": "wealth",
+   "stage": "rendered",
+   "updated": "2026-12-14T05:37:34Z"
+  }
+ ],
  "problems": [
   {
    "text": "No daily runs 10-13 Dec: the scheduled run did not reach this session",
@@ -444,6 +469,16 @@
   }
  ],
  "log": [
+  {
+   "t": "2026-12-14T05:37:34Z",
+   "skill": "review",
+   "text": "running: QA"
+  },
+  {
+   "t": "2026-12-14T05:37:34Z",
+   "skill": "create",
+   "text": "done: 4 x 3D rendered (hooks in ElevenLabs, 296 credits)"
+  },
   {
    "t": "2026-12-14T05:12:17Z",
    "skill": "create",
@@ -1346,5 +1381,5 @@
   "finished": null,
   "summary": ""
  },
- "updated": "2026-12-14T05:12:17Z"
+ "updated": "2026-12-14T05:37:34Z"
 }
