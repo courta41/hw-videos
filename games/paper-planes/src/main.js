@@ -184,7 +184,21 @@ function land(p, kind) {
   pulseAll(0.3, 40);
 }
 
-const _a = new THREE.Vector3(), _b = new THREE.Vector3();
+const _a = new THREE.Vector3(), _b = new THREE.Vector3(), _c = new THREE.Vector3(), _ax = new THREE.Vector3();
+// Gentle aim assist: a plane already heading close to a hoop curves into it.
+function steerToRing(p, dt) {
+  const r = rings.ahead(p.pos, p.vel);
+  if (!r) return;
+  _c.copy(r.obj.position).sub(p.pos).normalize();
+  const sp = p.vel.length(); if (sp < 0.1) return;
+  _a.copy(p.vel).divideScalar(sp);
+  const ang = _a.angleTo(_c); if (ang < 1e-4) return;
+  _ax.crossVectors(_a, _c).normalize();
+  const turn = Math.min(ang, 0.9 * dt);
+  p.vel.applyAxisAngle(_ax, turn);
+  p.quat.premultiply(new THREE.Quaternion().setFromAxisAngle(_ax, turn));
+}
+
 function updatePlanes(dt, t) {
   for (let i = flying.length - 1; i >= 0; i--) {
     const p = flying[i];
@@ -194,6 +208,7 @@ function updatePlanes(dt, t) {
       const h = dt / steps;
       for (let s = 0; s < steps && p.state === 'flying'; s++) {
         p.step(h, world.wind, t);
+        steerToRing(p, h);
         const r = rings.test(p.prev, p.pos); if (r) onRing(p, r);
         // collisions
         const gh = world.heightAt(p.pos.x, p.pos.z);
@@ -236,6 +251,34 @@ function updatePlanes(dt, t) {
   }
 }
 
+// ---------------------------------------------------------------- aiming guide
+function dotTexture() {
+  const c = document.createElement('canvas'); c.width = c.height = 32;
+  const g = c.getContext('2d'); g.fillStyle = '#fff'; g.beginPath(); g.arc(16, 16, 13, 0, Math.PI * 2); g.fill();
+  const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; return t;
+}
+// A faint dotted line from the nose of a held plane, so you can see where it is pointing.
+const guide = (() => {
+  const n = 14, pos = new Float32Array(n * 3);
+  const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.BufferAttribute(pos, 3));
+  const m = new THREE.Points(g, new THREE.PointsMaterial({ color: '#ffffff', size: 0.04, transparent: true, opacity: 0.8, depthWrite: false, fog: false, map: dotTexture() }));
+  m.frustumCulled = false; m.visible = false; scene.add(m);
+  return m;
+})();
+const _gp = new THREE.Vector3(), _gq = new THREE.Quaternion();
+function updateGuide(mesh, t) {
+  mesh.getWorldPosition(_gp); mesh.getWorldQuaternion(_gq);
+  const v = launchVelocity(new THREE.Vector3(), _gq).normalize();
+  const arr = guide.geometry.attributes.position.array;
+  const off = (t * 1.5) % 1;
+  for (let k = 0; k < 14; k++) {
+    const d = (k + off) * 0.35;
+    arr[k * 3] = _gp.x + v.x * d; arr[k * 3 + 1] = _gp.y + v.y * d - d * d * 0.004; arr[k * 3 + 2] = _gp.z + v.z * d;
+  }
+  guide.geometry.attributes.position.needsUpdate = true;
+  guide.visible = true;
+}
+
 // ---------------------------------------------------------------- VR hands
 function controllerModel() {
   const g = new THREE.Group();
@@ -269,12 +312,10 @@ const hands = [0, 1].map((i) => {
   };
   const release = () => {
     if (!h.plane) return;
-    const p = h.plane; h.plane = null;
+    const p = h.plane; h.plane = null; guide.visible = false;
     const pos = new THREE.Vector3(), quat = new THREE.Quaternion();
     p.mesh.getWorldPosition(pos); p.mesh.getWorldQuaternion(quat);
-    const vel = handVelocity(h);
-    vel.multiplyScalar(1.45);
-    if (vel.length() < 2.5) vel.add(new THREE.Vector3(0, 0, -1).applyQuaternion(quat).multiplyScalar(2.5));
+    const vel = launchVelocity(handVelocity(h), quat);
     throwPlane(p, pos, quat, vel);
   };
   ctrl.addEventListener('selectstart', grab); ctrl.addEventListener('squeezestart', grab);
@@ -282,23 +323,44 @@ const hands = [0, 1].map((i) => {
   return h;
 });
 
+// The hand's fastest moment in the last ~0.12 s. People slow their hand just before letting go,
+// so the speed at the instant of release is too low.
 function handVelocity(h) {
-  if (h.ctrl.hasLinearVelocity && h.ctrl.linearVelocity.lengthSq() > 0.01) return h.ctrl.linearVelocity.clone();
   const hist = h.hist;
   if (hist.length < 2) return new THREE.Vector3();
-  // average over the last ~70 ms
   const last = hist[hist.length - 1];
-  let first = hist[0];
-  for (let k = hist.length - 1; k >= 0; k--) { if (last.t - hist[k].t > 0.07) { first = hist[k]; break; } }
-  const dt = Math.max(last.t - first.t, 1e-3);
-  return last.p.clone().sub(first.p).divideScalar(dt);
+  let best = new THREE.Vector3();
+  for (let k = hist.length - 1; k > 0; k--) {
+    const a = hist[k - 1], b = hist[k];
+    if (last.t - b.t > 0.12) break;
+    const dt = b.t - a.t; if (dt <= 1e-4) continue;
+    const v = b.v || b.p.clone().sub(a.p).divideScalar(dt);
+    if (v.lengthSq() > best.lengthSq()) best = v.clone();
+  }
+  return best;
+}
+
+// Turn a hand movement into a satisfying launch: generous speed, aimed partly where the
+// controller points, and kept within a sensible climb/dive angle.
+function launchVelocity(hv, quat) {
+  const hs = hv.length();
+  const fwd = new THREE.Vector3(0, 0, 1).applyQuaternion(quat); // plane nose
+  const dir = hs > 0.6 ? hv.clone().normalize().lerp(fwd, 0.35) : fwd.clone();
+  dir.normalize();
+  const flat = Math.hypot(dir.x, dir.z);
+  const heading = flat > 1e-3 ? Math.atan2(dir.x, dir.z) : Math.atan2(fwd.x, fwd.z);
+  const pitch = clamp(Math.atan2(dir.y, flat) + 0.06, -0.12, 0.32);
+  const speed = clamp(8 + hs * 1.6, 8, 20);
+  return new THREE.Vector3(Math.sin(heading) * Math.cos(pitch), Math.sin(pitch), Math.cos(heading) * Math.cos(pitch)).multiplyScalar(speed);
 }
 
 function updateHands(t) {
   for (const h of hands) {
     if (!h.plane) continue;
     const p = new THREE.Vector3(); h.plane.mesh.getWorldPosition(p);
-    h.hist.push({ t, p }); if (h.hist.length > 12) h.hist.shift();
+    const v = h.ctrl.hasLinearVelocity && h.ctrl.linearVelocity.lengthSq() > 0 ? h.ctrl.linearVelocity.clone() : null;
+    h.hist.push({ t, p, v }); if (h.hist.length > 20) h.hist.shift();
+    updateGuide(h.plane.mesh, t);
     h.plane.mesh.userData.flex.value = Math.sin(t * 20) * 0.15;
   }
 }

@@ -55,16 +55,33 @@ export class Rings {
     this.clear();
     const rnd = mulberry32(seed);
     const count = 8;
+    // Heights follow the path of an average throw, so a decent throw lines up with them.
+    const path = [[0, 1.5], [10, 2.0], [20, 1.2], [30, -1.5], [40, -5], [60, -10.5], [80, -15], [100, -19.5], [140, -27]];
+    const pathY = (d) => { for (let k = 1; k < path.length; k++) if (d <= path[k][0]) { const [d0, y0] = path[k - 1], [d1, y1] = path[k]; return y0 + ((d - d0) / (d1 - d0)) * (y1 - y0); } return -27; };
     for (let i = 0; i < count; i++) {
-      const dist = 12 + i * 11 + rnd() * 8 + wave * 6;
-      const side = (i % 2 ? 1 : -1) * (3 + rnd() * (6 + dist * 0.45));
+      const dist = 11 + i * 9 + rnd() * 5 + wave * 5;
+      const side = (i % 2 ? 1 : -1) * (1 + rnd() * (3 + dist * 0.3));
       const x = side, z = -dist;
-      const y = 1.0 - dist * 0.2 + (rnd() - 0.5) * 5;
+      const y = pathY(dist) + (rnd() - 0.5) * (2 + wave);
       const gold = (i >= 5 && rnd() < 0.35) || (i === count - 1);
-      const r = gold ? 1.8 + dist * 0.012 : 2.3 + dist * 0.018;
+      const r = gold ? 2.2 + dist * 0.015 : 2.8 + dist * 0.02;
       const moving = wave > 0 && rnd() < 0.5;
-      this.add(new THREE.Vector3(x, Math.max(y, heightAt(x, z) + r + 7.5), z), r, gold, moving, rnd);
+      this.add(new THREE.Vector3(x, Math.max(y, heightAt(x, z) + r + 5), z), r, gold, moving, rnd);
     }
+  }
+
+  // The live hoop the plane is heading for, if it is close to its line of flight.
+  ahead(pos, vel, maxAngle = 0.32, maxDist = 70) {
+    let best = null, bestA = maxAngle;
+    const v = vel.clone().normalize(), d = new THREE.Vector3();
+    for (const r of this.list) {
+      if (r.state !== 'live') continue;
+      d.copy(r.obj.position).sub(pos);
+      const len = d.length(); if (len > maxDist || len < 0.5) continue;
+      const a = v.angleTo(d.divideScalar(len));
+      if (a < bestA) { bestA = a; best = r; }
+    }
+    return best;
   }
 
   add(pos, radius, gold, moving, rnd) {

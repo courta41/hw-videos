@@ -171,7 +171,8 @@ export class PaperPlane {
     const clf = clamp(0.62 + aoa * 5.5, -0.5, 1.5);
     _ld.copy(_u).addScaledVector(vd, -_u.dot(vd));
     if (_ld.lengthSq() > 1e-6) _ld.normalize();
-    const lift = CL * clf * s * s;
+    // Lift grows only gently with speed, so hard throws don't balloon up and loop.
+    const lift = G * clf * Math.pow(s / CRUISE, 0.9);
     const drag = (0.014 + 0.017 * clf * clf) * s * s;
     this.vel.addScaledVector(_ld, lift * dt);
     this.vel.addScaledVector(vd, -drag * dt);
