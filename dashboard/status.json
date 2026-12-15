@@ -16,33 +16,33 @@
  "stages": {
   "analytics": {
    "state": "done",
-   "summary": "9 Dec 4/4 scheduled (regenerated with stake-number hooks). No runs 10-13 Dec. No stats since 4 Dec.",
-   "updated": "2026-12-14T05:12:17Z"
+   "summary": "No 14 Dec publish report (batch looks unposted). No stats since 4 Dec.",
+   "updated": "2026-12-15T05:11:59Z"
   },
   "research": {
    "state": "done",
-   "summary": "4 briefs: airway cold timeline, lunch £910, skin handwashing, subscriptions £311.64",
-   "updated": "2026-12-14T05:12:17Z"
+   "summary": "4 briefs: eye dry heating, 52-week £1,378, glass brain sleep, 50/30/20 £4,800",
+   "updated": "2026-12-15T05:11:59Z"
   },
   "create": {
    "state": "done",
-   "summary": "4 x 3D rendered (hooks in ElevenLabs, 296 credits)",
-   "updated": "2026-12-14T05:37:34Z"
+   "summary": "4 x 3D rendered (hooks in ElevenLabs, 291 credits)",
+   "updated": "2026-12-15T05:33:08Z"
   },
   "review": {
    "state": "done",
-   "summary": "4/4 pass",
-   "updated": "2026-12-14T06:10:25Z"
+   "summary": "4/4 pass, 0 issues, sync 100%",
+   "updated": "2026-12-15T06:01:26Z"
   },
   "edit": {
    "state": "done",
    "summary": "Nothing to fix",
-   "updated": "2026-12-14T06:10:25Z"
+   "updated": "2026-12-15T06:01:26Z"
   },
   "package": {
    "state": "done",
-   "summary": "Drive: H&W Daily/2026-12-14 (4 videos)",
-   "updated": "2026-12-14T06:10:25Z"
+   "summary": "Drive: H&W Daily/2026-12-15 (4 videos)",
+   "updated": "2026-12-15T06:01:26Z"
   },
   "publish": {
    "state": "done",
@@ -57,35 +57,44 @@
  },
  "videos": [
   {
-   "id": "2026-12-14_h18",
+   "id": "2026-12-15_h20",
    "theme": "health",
-   "stage": "passed",
-   "updated": "2026-12-14T06:10:25Z",
+   "stage": "packaged",
+   "updated": "2026-12-15T06:01:26Z",
    "verdict": "pass"
   },
   {
-   "id": "2026-12-14_w17",
+   "id": "2026-12-15_w19",
    "theme": "wealth",
-   "stage": "passed",
-   "updated": "2026-12-14T06:10:25Z",
+   "stage": "packaged",
+   "updated": "2026-12-15T06:01:26Z",
    "verdict": "pass"
   },
   {
-   "id": "2026-12-14_h19",
+   "id": "2026-12-15_h21",
    "theme": "health",
-   "stage": "passed",
-   "updated": "2026-12-14T06:10:25Z",
+   "stage": "packaged",
+   "updated": "2026-12-15T06:01:26Z",
    "verdict": "pass"
   },
   {
-   "id": "2026-12-14_w18",
+   "id": "2026-12-15_w20",
    "theme": "wealth",
-   "stage": "passed",
-   "updated": "2026-12-14T06:10:25Z",
+   "stage": "packaged",
+   "updated": "2026-12-15T06:01:26Z",
    "verdict": "pass"
   }
  ],
  "problems": [
+  {
+   "text": "No publish report for 14 Dec: batch looks unposted",
+   "severity": "fix",
+   "skill": "publish",
+   "opened": "2026-12-15T05:11:59Z",
+   "seen": "2026-12-15T05:11:59Z",
+   "status": "open",
+   "count": 1
+  },
   {
    "text": "No daily runs 10-13 Dec: the scheduled run did not reach this session",
    "severity": "block",
@@ -96,13 +105,13 @@
    "count": 1
   },
   {
-   "text": "Glass body: the liver is a plain pink sphere; reshape it in stage_body.html so it reads as a liver",
+   "text": "Glass body: the liver and brain are plain pink spheres; reshape them in stage_body.html so they read as organs",
    "severity": "note",
    "skill": "create",
    "opened": "2026-12-09T06:41:43Z",
-   "seen": "2026-12-09T06:41:43Z",
+   "seen": "2026-12-15T05:34:14Z",
    "status": "open",
-   "count": 1
+   "count": 2
   },
   {
    "text": "ElevenLabs: 28 credits left until reset 23:37 tonight; all 4 videos use backup voice today",
@@ -350,9 +359,35 @@
    "status": "resolved",
    "count": 1,
    "resolution": "From the old duplicate 05:10 run; the main run delivered today's batch to Drive."
+  },
+  {
+   "text": "Scheduled run can't push to GitHub: courta41/hw-videos not in the routine's authorised repos (no add_repo tool). 15 Dec commit and videos are not saved",
+   "severity": "block",
+   "skill": "chief",
+   "opened": "2026-12-15T05:50:34Z",
+   "seen": "2026-12-15T05:50:34Z",
+   "status": "resolved",
+   "count": 1,
+   "resolved": "2026-12-15T06:01:00Z"
+  },
+  {
+   "text": "Glass body: the liver is a plain pink sphere; reshape it in stage_body.html so it reads as a liver",
+   "severity": "note",
+   "skill": "create",
+   "opened": "2026-12-09T06:41:43Z",
+   "seen": "2026-12-09T06:41:43Z",
+   "status": "resolved",
+   "count": 1,
+   "resolved": "2026-12-15T06:01:00Z"
   }
  ],
  "notifications": [
+  {
+   "t": "2026-12-15T06:01:26Z",
+   "text": "15 Dec: 4 videos ready. Open the H&W Publisher chat and type publish",
+   "severity": "action",
+   "link": "https://drive.google.com/drive/folders/1tgdHQjBqJYXoTY1GnRjQHBfLJemS7R32"
+  },
   {
    "t": "2026-12-14T06:10:25Z",
    "text": "14 Dec batch ready: 4 all-3D videos with stake-number hooks. Open the H&W Publisher chat and type publish.",
@@ -499,6 +534,151 @@
   }
  ],
  "log": [
+  {
+   "t": "2026-12-15T06:01:26Z",
+   "skill": "chief",
+   "text": "Run finished: 4 videos in Drive (2 health 3D, 2 money). ElevenLabs hooks 291 credits. 14 Dec batch looks unposted."
+  },
+  {
+   "t": "2026-12-15T06:01:26Z",
+   "skill": "package",
+   "text": "done: Drive: H&W Daily/2026-12-15 (4 videos)"
+  },
+  {
+   "t": "2026-12-15T06:01:26Z",
+   "skill": "edit",
+   "text": "done: Nothing to fix"
+  },
+  {
+   "t": "2026-12-15T06:01:26Z",
+   "skill": "review",
+   "text": "done: 4/4 pass, 0 issues, sync 100%"
+  },
+  {
+   "t": "2026-12-15T05:50:34Z",
+   "skill": "chief",
+   "text": "[old duplicate run] problem (block): Scheduled run can't push to GitHub: courta41/hw-videos not in the routine's authorised repos (no add_repo tool). 15 Dec commit and videos are not saved"
+  },
+  {
+   "t": "2026-12-15T05:50:20Z",
+   "skill": "chief",
+   "text": "[old duplicate run] Run finished: 15 Dec: 4 all-3D videos rendered and QA-passed, NOT in Drive (connector unavailable). Followers: no data since 4 Dec."
+  },
+  {
+   "t": "2026-12-15T05:50:20Z",
+   "skill": "package",
+   "text": "[old duplicate run] error: 4/4 passed and packaged locally (zip 57 MB); Drive upload impossible: Google Drive connector unavailable in scheduled run"
+  },
+  {
+   "t": "2026-12-15T05:50:04Z",
+   "skill": "package",
+   "text": "[old duplicate run] running: local package; Drive upload blocked"
+  },
+  {
+   "t": "2026-12-15T05:50:04Z",
+   "skill": "publish",
+   "text": "[old duplicate run] waiting: waiting for Drive upload (connector unavailable)"
+  },
+  {
+   "t": "2026-12-15T05:49:57Z",
+   "skill": "edit",
+   "text": "[old duplicate run] done: 1 fixed · 0 dropped"
+  },
+  {
+   "t": "2026-12-15T05:49:57Z",
+   "skill": "review",
+   "text": "[old duplicate run] done: 4/4 reviewed · 3 pass, 1 fix (title wrap)"
+  },
+  {
+   "t": "2026-12-15T05:34:14Z",
+   "skill": "create",
+   "text": "problem (note): Glass body: the liver is a plain pink sphere; reshape it in stage_body.html so it reads as a liver"
+  },
+  {
+   "t": "2026-12-15T05:33:08Z",
+   "skill": "review",
+   "text": "running: QA"
+  },
+  {
+   "t": "2026-12-15T05:33:08Z",
+   "skill": "create",
+   "text": "done: 4 x 3D rendered (hooks in ElevenLabs, 291 credits)"
+  },
+  {
+   "t": "2026-12-15T05:30:11Z",
+   "skill": "edit",
+   "text": "[old duplicate run] running: h21: title rewrap, re-render loop 1"
+  },
+  {
+   "t": "2026-12-15T05:30:11Z",
+   "skill": "create",
+   "text": "[old duplicate run] done: 4/4 rendered (all 3D, Kokoro voice)"
+  },
+  {
+   "t": "2026-12-15T05:22:19Z",
+   "skill": "review",
+   "text": "[old duplicate run] running: h20 pass, h21 fix; wealth renders in progress"
+  },
+  {
+   "t": "2026-12-15T05:13:15Z",
+   "skill": "create",
+   "text": "[old duplicate run] running: 4 scripts written; rendering (Kokoro voice: ElevenLabs connector unavailable)"
+  },
+  {
+   "t": "2026-12-15T05:12:42Z",
+   "skill": "research",
+   "text": "[old duplicate run] done: 4 briefs (2 health, 2 wealth) · top product: humidifier (future pick)"
+  },
+  {
+   "t": "2026-12-15T05:12:22Z",
+   "skill": "research",
+   "text": "[old duplicate run] running: 4 briefs: verifying NHS / Ofcom facts"
+  },
+  {
+   "t": "2026-12-15T05:12:22Z",
+   "skill": "analytics",
+   "text": "[old duplicate run] done: no data yet (Drive unavailable) · followers 0 last known"
+  },
+  {
+   "t": "2026-12-15T05:11:59Z",
+   "skill": "create",
+   "text": "running: ElevenLabs hooks + 4 x 3D renders"
+  },
+  {
+   "t": "2026-12-15T05:11:59Z",
+   "skill": "research",
+   "text": "done: 4 briefs: eye dry heating, 52-week £1,378, glass brain sleep, 50/30/20 £4,800"
+  },
+  {
+   "t": "2026-12-15T05:11:59Z",
+   "skill": "publish",
+   "text": "problem (fix): No publish report for 14 Dec: batch looks unposted"
+  },
+  {
+   "t": "2026-12-15T05:11:59Z",
+   "skill": "analytics",
+   "text": "done: No 14 Dec publish report (batch looks unposted). No stats since 4 Dec."
+  },
+  {
+   "t": "2026-12-15T05:11:28Z",
+   "skill": "analytics",
+   "text": "[old duplicate run] running: no new analytics (Drive unavailable)"
+  },
+  {
+   "t": "2026-12-15T05:10:58Z",
+   "skill": "analytics",
+   "text": "[old duplicate run] running: checking local analytics (Drive unavailable)"
+  },
+  {
+   "t": "2026-12-15T05:10:42Z",
+   "skill": "analytics",
+   "text": "running: Checking Drive for 14 Dec publish report and stats"
+  },
+  {
+   "t": "2026-12-15T05:10:42Z",
+   "skill": "chief",
+   "text": "Daily run started for 2026-12-15"
+  },
   {
    "t": "2026-12-14T06:10:25Z",
    "skill": "chief",
@@ -1353,133 +1533,13 @@
    "t": "2026-12-03T11:01:21Z",
    "skill": "chief",
    "text": "resolved: Stopper covers the mascot's face"
-  },
-  {
-   "t": "2026-12-03T11:01:20Z",
-   "skill": "edit",
-   "text": "done: Fixed: w2 kW wording, w2 big card vs figure, stick title wrap, glide speed, mascot drop"
-  },
-  {
-   "t": "2026-12-03T11:01:20Z",
-   "skill": "review",
-   "text": "done: 10/10 pass after 1 fix loop: stopper clear of face, title fit, £ cards on-screen, subtitles match"
-  },
-  {
-   "t": "2026-12-03T11:01:20Z",
-   "skill": "create",
-   "text": "done: 10 videos rendered (Kokoro voice; ElevenLabs pending reconnect)"
-  },
-  {
-   "t": "2026-12-03T10:34:24Z",
-   "skill": "create",
-   "text": "running: Rendering 10 videos (Kokoro voice - ElevenLabs needs reconnecting)"
-  },
-  {
-   "t": "2026-12-03T10:34:24Z",
-   "skill": "research",
-   "text": "done: 10 briefs · top product: heated throw (#1 UK, £4.41m/30d) · series: Winter Body Fix, Christmas on a budget"
-  },
-  {
-   "t": "2026-12-03T10:34:24Z",
-   "skill": "analytics",
-   "text": "done: No posts live yet - nothing to analyse"
-  },
-  {
-   "t": "2026-12-03T10:34:24Z",
-   "skill": "chief",
-   "text": "Daily run started for 2026-12-03"
-  },
-  {
-   "t": "2026-12-03T10:30:33Z",
-   "skill": "create",
-   "text": "problem (fix): ElevenLabs connector needs reconnecting with full access (voiceover tools unavailable) - Kokoro voice used until then"
-  },
-  {
-   "t": "2026-12-03T09:56:38Z",
-   "skill": "edit",
-   "text": "running: Loudness + subtitle timing fixed in renderer; face-cover and set-transition fixes run in tomorrow's edit stage"
-  },
-  {
-   "t": "2026-12-03T09:53:26Z",
-   "skill": "collect",
-   "text": "waiting: Starts once posts are live"
-  },
-  {
-   "t": "2026-12-03T09:53:26Z",
-   "skill": "publish",
-   "text": "waiting: Needs first Chromebook run of skill 6 (Drive token method - untested on TikTok)"
-  },
-  {
-   "t": "2026-12-03T09:53:26Z",
-   "skill": "package",
-   "text": "waiting: Waiting for edits"
-  },
-  {
-   "t": "2026-12-03T09:53:26Z",
-   "skill": "edit",
-   "text": "running: Loudness fixed in renderer · stage fixes for face cover + set transitions queued"
-  },
-  {
-   "t": "2026-12-03T09:53:26Z",
-   "skill": "publish",
-   "text": "problem (note): Canva route dropped: TikTok scheduling needs a TikTok Business account"
-  },
-  {
-   "t": "2026-12-03T09:53:26Z",
-   "skill": "publish",
-   "text": "problem (note): TikTok Studio blocks fetching videos from GitHub (CSP) - switched publish route to Google Drive API"
-  },
-  {
-   "t": "2026-12-03T09:53:26Z",
-   "skill": "review",
-   "text": "problem (fix): Big number cards run off-screen at times in wealth videos"
-  },
-  {
-   "t": "2026-12-03T09:53:26Z",
-   "skill": "review",
-   "text": "problem (fix): Stick-man set changes show a white sliding panel and the figure snaps ~1000px (10 wealth videos)"
-  },
-  {
-   "t": "2026-12-03T09:53:26Z",
-   "skill": "review",
-   "text": "problem (fix): Mascot stopper card covers 40-70% of the face for first 3s (10 health videos)"
-  },
-  {
-   "t": "2026-12-03T09:53:26Z",
-   "skill": "review",
-   "text": "problem (fix): All 20 videos too quiet: -23 LUFS vs TikTok ~-14"
-  },
-  {
-   "t": "2026-12-03T09:53:26Z",
-   "skill": "review",
-   "text": "done: 20 checked · 0 blocked · 20 need fixes (loudness on all)"
-  },
-  {
-   "t": "2026-12-03T09:53:25Z",
-   "skill": "create",
-   "text": "done: 20/20 rendered (launch batch)"
-  },
-  {
-   "t": "2026-12-03T09:53:25Z",
-   "skill": "research",
-   "text": "done: Launch set: 10 health + 10 wealth topics from PLAN.md (pre-skill)"
-  },
-  {
-   "t": "2026-12-03T09:53:25Z",
-   "skill": "analytics",
-   "text": "done: No posts live yet - nothing to analyse"
-  },
-  {
-   "t": "2026-12-03T09:53:25Z",
-   "skill": "chief",
-   "text": "Daily run started for 2026-12-03"
   }
  ],
- "day": "2026-12-14",
+ "day": "2026-12-15",
  "run": {
-  "started": "2026-12-14T05:10:43Z",
-  "finished": "2026-12-14T06:10:25Z",
-  "summary": "14 Dec: 4 all-3D videos in Drive (ElevenLabs hooks). No runs 10-13 Dec. Waiting for publish."
+  "started": "2026-12-15T05:10:42Z",
+  "finished": "2026-12-15T06:01:26Z",
+  "summary": "4 videos in Drive (2 health 3D, 2 money). ElevenLabs hooks 291 credits. 14 Dec batch looks unposted."
  },
- "updated": "2026-12-14T06:10:25Z"
+ "updated": "2026-12-15T06:01:26Z"
 }
