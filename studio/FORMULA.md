@@ -2,6 +2,14 @@
 
 Every video must hit three targets. No intros, no "Hi, I'm…". Open on the hook.
 
+## 0. Rules from the 15 Dec analytics (these win over anything below that disagrees)
+Still watching at 3 s: glass body 47%, gut fly-through 44%, big coin stacks 38%, one coin on black 30%, mascot 19%. (About 170–480 views each: a strong hint, not proof.)
+1. **Opening shot:** bright and moving from frame 0, filling the frame. Health: rush into a glowing organ, a fly-through, or the blinking eye (`rush`). Money: full stacks crashing in (`hook` + `rain` + `notes`, 120+ `coins`) or a filling `jar`. **Never** one coin or a few coins on black, and never `low` with under 40 coins.
+2. **Line 1 is a statement with the stake or the number in it**, and the title says the same thing. No questions, no scene-setting, never "Save £1 in week one".
+3. **Follow line is scene 3 (about 5–8 s in), not the end.** Health: "Follow for one *body fact* a day." Money: "Follow for daily *money tips*." Set `"cta": ""` so nothing is added at the end. Only promise a named next video if it is already made.
+4. **One voice per video.** All lines ElevenLabs or all lines the backup voice. Never mix.
+5. **13–17 s, 5 short scenes** including the follow line. The useful step or twist comes last.
+
 ## 1. Stop the scroll (0–1.5s)
 - **`stopper`**: 3–6 huge words on screen from frame 0, shaking and punching in. An impact sound plays on frame 0.
 - The character opens with a **surprised** face and both arms up.
@@ -28,10 +36,10 @@ Every video must hit three targets. No intros, no "Hi, I'm…". Open on the hook
 - **Re-hook** about 60% of the way through: "But #3 is the one everyone misses…"
 - Something changes on screen every 2–3s, which the renderer handles: new card, whoosh, camera punch, caption pop.
 - Each scene is one idea and at most 15 words. Mark one key word per line with `*word*` and it gets highlighted.
-- Total length **15–22s**. Every line gets straight to the point, with no setup sentences.
-- **Payoff last:** the teased item is the final fact. Nothing comes after it except the follow line.
+- Total length **13–17s**. Every line gets straight to the point, with no setup sentences.
+- **Payoff last:** the teased item is the final fact. Nothing comes after it.
 - Safety lines ("ask your GP", "short spells only") go on screen as a **`note`**, not as an extra spoken line.
-- End with a short spoken **"Follow for a daily health tip!"** (about 1.5s).
+- The follow line goes in scene 3, not at the end (see section 0).
 - Put the comment question in the **TikTok caption** ("Which one is you? 👇"), not in the voiceover.
 
 ## Products (pre-affiliate phase)
@@ -55,4 +63,4 @@ Posture & desk life · Sleep · Hydration · Vitamins/minerals by symptom · Eye
 - **Never:** investments, crypto, trading, loans, credit cards, specific financial products or "get rich" claims. That breaks UK FCA financial-promotion rules and TikTok Shop policy. The footer reads "not financial advice".
 - **Products (H&W PICK):** flasks and reusable cups, savings jars and money boxes, savings-challenge books and cash-stuffing binders, meal-prep containers, heated throws and draught excluders, budget planners.
 - Show the maths on screen (£3 × 5 × 52 = £780) so the numbers are checkable and easy to share.
-- End with "Follow for daily money tips!"
+- The follow line "Follow for daily money tips." goes in scene 3 (see section 0).

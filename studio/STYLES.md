@@ -23,13 +23,15 @@ Everything is 3D now. In Dec 2026 the top UK/US health explainers on TikTok were
 ## Motion (all 3D sets, automatic)
 Every cut gets a punch-in (quick zoom and shake), a white flash instead of a dip to black, and a slow push for the rest of the scene. Captions pop word by word, the hook title bounces in, and `big` numbers count up. Frame 0 is never dark, so the TikTok thumbnail is always the hook title over the scene.
 
+The hook scene also **rushes in** during its first second on the glass, skin, eye and money sets (15 Dec), because half the viewers leave by 0:01.
+
 ## The 3D body stage (`studio/stage_body.html`)
 Script-level fields (body sets):
 ```json
 {"id":"…","style":"body","set":"skin|vessel|eye","series":"Inside your body",
  "title":"Those tiny bumps on your arms","titleHighlight":["tiny bumps"],
  "timeline":{"stages":["20 MIN","8 HRS","48 HRS","72 HRS"]},
- "cta":"Follow for a daily health tip!","scenes":[…],"caption":"…","product":"…"}
+ "cta":"","scenes":[…],"caption":"…","product":"…"}
 ```
 - `title` is plain text (no HTML); `titleHighlight` lists the words to colour yellow. Shown on the hook scene only. It is the stopper for body videos (3–6 words), so no scene `stopper` is needed; QA accepts it.
 - `timeline` is optional: 3–5 short stage names. It draws a progress bar from scene 2 on.
@@ -55,7 +57,8 @@ Scene fields (all optional except `text`):
 - anchors: `cell`
 
 **eye**: extreme macro of an iris and pupil. Topics: 20-20-20 screen rule, bright light in the morning, blue light and sleep (NHS wording), dry eyes and heating, free NHS eye tests (who qualifies).
-- shots: `macro`, `angle`, `pupil`, `wide`, `edge`
+- shots: `rush` (starts on the whole eye and dives in; **use for the hook**), `macro`, `angle`, `pupil`, `wide`, `edge`
+- `"blink": true` shows eyelids and lashes and blinks; use with `rush`. `fx: "dry"` reddens the white of the eye.
 - anchors: `pupil`, `iris`, `cornea`, `sclera`
 
 
@@ -71,11 +74,11 @@ Scene fields (all optional except `text`):
 
 **money** (`"style":"money"`, wealth): glossy 3D coins on a dark green studio floor, a glass jar, falling notes and a big count-up number.
 - scene fields: `coins` (number standing in 4 stacks, 0–160, grows from the previous scene), `rain`, `notes`, `jar` [from, to] (0–1), `big` `{count:[a,b], prefix:"£", suffix, sub}` or `{text, sub}`
-- shots: `hero`, `low`, `top`, `jar`, `wide`, `orbit`; anchors: `stack`, `jar`, `coin`
+- shots: `hook` (full stacks crash in; **use for the hook** with 120+ `coins`, `rain`, `notes`), `hero`, `low`, `top`, `jar`, `wide`, `orbit`; anchors: `stack`, `jar`, `coin`
 - Worked example: `ex_money_coffee` in `studio/scripts/new_sets_examples.json`.
 
 ## Timing
-- Keep 3D videos **14–24 s** (QA limit is 13–24 s). 4–5 scenes of 6–12 words works well.
+- Keep 3D videos **13–17 s** (QA limit is 13–24 s). 5 scenes of 5–12 words, with the follow line as scene 3.
 - Render each body video on its own (`--only`) and start them first, because they're the slowest. Running 2 in parallel is fine; 3 slows everything.
 - Worked examples: `studio/scripts/body_examples.json`, `studio/scripts/new_sets_examples.json`.
 - Quick check without a full render: `python3 render2.py scripts/X.json /tmp/pv --only ID --timeline-only` then `node preview.js /tmp/pv/ID.timeline.json /tmp/pv/still 0 3 6` (stills at those seconds).

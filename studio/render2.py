@@ -42,14 +42,19 @@ def load_audio(path, sr=24000):
 
 def voice_clip(script, i, sc, voice, speed):
     """ElevenLabs first: use <voice-dir>/<id>/NN.(mp3|wav|m4a) if present (NN = scene index, the follow line is last).
-    Falls back to the offline Kokoro voice so a video is never lost."""
+    Falls back to the offline Kokoro voice for the whole video if any clip is missing."""
     vd = VOICE_DIR_ARG or script.get("voice_dir")
+    if vd:  # one voice per video: use the clips only if every line has one
+        n = len(script["scenes"]) + (1 if script.get("cta", "x") else 0)
+        have = [any(os.path.exists(os.path.join(vd, script["id"], f"{k:02d}.{e}")) for e in ("mp3", "wav", "m4a")) for k in range(n)]
+        if not all(have):
+            if i == 0: print(f"  [voice] {sum(have)}/{n} ElevenLabs clips for {script['id']} - using Kokoro for the whole video", flush=True)
+            vd = None
     if vd:
         for ext in ("mp3", "wav", "m4a"):
             f = os.path.join(vd, script["id"], f"{i:02d}.{ext}")
             if os.path.exists(f):
                 return load_audio(f)
-        print(f"  [voice] no ElevenLabs clip for scene {i} of {script['id']} - using Kokoro fallback", flush=True)
     return tts(sc.get("say", sc["text"]).replace("*", ""), voice, speed)
 
 
@@ -117,7 +122,8 @@ def render(script, out_dir):
     os.makedirs(out_dir, exist_ok=True)
     wavp = os.path.join(out_dir, f"{vid}.wav"); sf.write(wavp, wav, sr)
     hop = sr // FPS; nf = int(math.ceil(total * FPS))
-    env = np.array([np.sqrt(np.mean(voice_wav[k * hop:(k + 1) * hop] ** 2) + 1e-9) for k in range(nf)])
+    pad = np.pad(voice_wav, (0, hop))  # nf can round up one frame past the audio; an empty slice would make every value NaN
+    env = np.array([np.sqrt(np.mean(pad[k * hop:(k + 1) * hop] ** 2) + 1e-9) for k in range(nf)])
     env = np.clip(env / (np.percentile(env, 95) + 1e-6), 0, 1)
     env = np.convolve(env, [0.25, 0.5, 0.25], "same")
     pal = {**PALETTES[script.get("palette", 0) % len(PALETTES)], **BODY}

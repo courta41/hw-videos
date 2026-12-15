@@ -12,7 +12,7 @@ For each video whose verdict is `block` or `fix`:
 | compliance | Rewrite the line with approved wording (skill 1 guardrails). If it can't be made safe, replace the video with a reserve brief from today's research file. |
 | subtitle vs voice / subtitle text | Make `say` equal `text` (numbers may be words in `say`). |
 | subtitle sync < 85% | Shorten long lines and add a comma at natural pauses. Timing comes from `render2.py align_words` (voice-aligned). |
-| line length / length | Split or trim lines. Aim for 15–22s overall. |
+| line length / length | Split or trim lines. Aim for 13–17s overall. |
 | covers face (stopper) | Shorten the stopper to 3–5 words. If it's still covering the face, fix the stage (see below). |
 | overlap / text off screen | Shorten the text; reduce `big.size`; move `note` / `pickTag` (stage CSS). |
 | character glitch / frozen picture | Give the scene a gesture or action, avoid two set changes in a row, and ease positions in the stage instead of snapping. |

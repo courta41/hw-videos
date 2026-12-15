@@ -29,6 +29,7 @@ description: H&W research director. Each morning, researches the top trending UK
 5. **Write 10 briefs** that pass the usefulness test below. Each brief must include: one-line takeaway, value_score, official sources, theme, series (if any), target product category, hook pattern, a 3–6 word stopper, 4–5 beat outline, payoff, caption question, 3–6 hashtags, suggested posting slot and why (evidence).
 
 ## Style mix (pick one per brief)
+**Until 31 Dec 2026: 4 videos a day, 3 body + 1 money.** The money slot is always a saving challenge or cost-maths video with a big total, because those get found in search (the 52-week video got 8% of its views that way). From 1 January, set the mix from follower numbers. Prefer the glass, gut and airway sets: they hold viewers best.
 Rotate the look so the feed never feels samey. Full rules and the topics that suit each 3D set are in `studio/STYLES.md`.
 - Health: `body` (3D "Inside your body"; `set` skin | vessel | eye | glass | gut | airway; add a `timeline` for "after 20 min / 8 hrs / 3 days" facts).
 - Wealth: `money` (3D coins, jar and count-up number).

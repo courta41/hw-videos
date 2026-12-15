@@ -12,6 +12,7 @@ description: H&W analytics. Collects per-post stats for the H&W TikTok account f
      - post time and caption (first 40 characters)
      - views, likes, comments, shares, saves
      - average watch time, watched full video %
+     - still watching at 0:01 and 0:03 (Retention rate slider), as `ret_1s` and `ret_3s`
      - new followers from the post, if shown
      - traffic source (For You %)
 2. With the **Google Drive connector**, create `analytics_YYYY-MM-DD.json` in **H&W Analytics** (folder id `1odfGFTn9Aic08K2TkA7VG1ofj29M4v2g`):
@@ -26,6 +27,7 @@ description: H&W analytics. Collects per-post stats for the H&W TikTok account f
    - `engagement = (likes + comments + shares + saves) / views`
    - `share_rate`
    - completion
+   - **3-second retention** (on each post's analytics page, move the Retention rate slider to 0:01 and 0:03). This is the main score for hooks. Compare it by opening shot and by voice (ElevenLabs or backup, see `data/changelog.md`).
 4. Group the results by theme, series, hook pattern, product category, palette or set, and post hour.
 5. Write `data/analytics/DATE.json` containing: totals, per-post table, top 3 and bottom 3 posts with reasons, the `followers` trend, and a projection to day 7.
    - Projection = current followers + (average daily gain of the last 2 days × days left). Mark it "low confidence" if fewer than 2 days of data.
