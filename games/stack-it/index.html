@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<meta name="theme-color" content="#bfe6ff">
+<title>Stack-It</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #bfe6ff; font-family: "Trebuchet MS", "Segoe UI", system-ui, sans-serif; color: #20304a; }
+  #app canvas { display: block; touch-action: none; }
+  .hidden { display: none !important; }
+  #overlay { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center;
+    background: radial-gradient(ellipse at 50% 30%, rgba(255,255,255,0.2), rgba(30,50,90,0.45)); }
+  .card { width: min(520px, 90vw); background: #fbf8f1; border-radius: 22px; padding: 30px 32px 26px; text-align: center;
+    box-shadow: 0 30px 80px rgba(20,40,80,0.35); position: relative; overflow: hidden; }
+  .card::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 10px;
+    background: linear-gradient(90deg, #e65c4f 0 16.6%, #f2b134 16.6% 33.3%, #7cc47f 33.3% 50%, #4fa3c7 50% 66.6%, #f08fb0 66.6% 83.3%, #9b7ad8 83.3%); }
+  h1 { margin: 4px 0 4px; font-size: 46px; color: #2f5d8a; letter-spacing: 1px; }
+  .sub { margin: 0 0 20px; color: #5b6574; font-size: 17px; }
+  button { font: inherit; font-weight: 800; font-size: 19px; border: 0; border-radius: 14px; padding: 15px 22px; width: 100%; margin: 7px 0; cursor: pointer; transition: transform .12s; }
+  button:hover:not(:disabled) { transform: translateY(-2px); }
+  #playVR { background: #e65c4f; color: #fff; box-shadow: 0 6px 0 #b9443a; }
+  #playVR:disabled { background: #d9d3cc; color: #7d7684; box-shadow: none; cursor: default; }
+  #playHere { background: #2f5d8a; color: #fff; box-shadow: 0 6px 0 #22466a; }
+  .how { margin-top: 16px; text-align: left; font-size: 15px; color: #3b4555; line-height: 1.5; }
+  .how b { color: #2f5d8a; }
+  .art { display: flex; gap: 4px; justify-content: center; align-items: flex-end; height: 76px; }
+  .art i { display: block; border-radius: 4px; animation: wob 3s ease-in-out infinite; }
+  @keyframes wob { 0%,100% { transform: rotate(-2deg); } 50% { transform: rotate(2deg); } }
+  #hud { position: fixed; left: 16px; top: 14px; right: 16px; display: flex; gap: 12px; pointer-events: none; flex-wrap: wrap; }
+  .pill { background: rgba(251,248,241,0.9); border-radius: 14px; padding: 8px 14px; font-weight: 800; box-shadow: 0 4px 14px rgba(20,40,80,0.15); }
+  .pill small { display: block; font-size: 11px; letter-spacing: 1px; color: #7a8494; font-weight: 700; }
+  .pill span { font-size: 22px; color: #2f5d8a; }
+  #msg { position: fixed; left: 0; right: 0; bottom: 92px; text-align: center; font-weight: 800; font-size: 20px; color: #fff; text-shadow: 0 2px 8px rgba(20,40,80,0.7); pointer-events: none; padding: 0 12px; }
+  #turns { position: fixed; left: 0; right: 0; bottom: 18px; display: flex; gap: 12px; justify-content: center; }
+  #turns button { width: auto; min-width: 64px; font-size: 24px; padding: 10px 18px; background: rgba(251,248,241,0.92); color: #2f5d8a; box-shadow: 0 4px 0 rgba(20,40,80,0.25); margin: 0; }
+  #turns small { display: block; font-size: 11px; color: #7a8494; }
+  #loading { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; font-size: 22px; font-weight: 800; color: #2f5d8a; background: #bfe6ff; }
+</style>
+</head>
+<body>
+<div id="app"></div>
+
+<div id="overlay">
+  <div class="card">
+    <div class="art" aria-hidden="true">
+      <div>
+        <i style="width:22px;height:22px;background:#f2b134;margin:0 auto 3px"></i>
+        <i style="width:60px;height:12px;background:#e65c4f;margin:0 auto 3px"></i>
+        <i style="width:30px;height:24px;background:#4fa3c7;margin:0 auto 3px;animation-delay:.4s"></i>
+        <i style="width:70px;height:10px;background:#7cc47f;animation-delay:.8s"></i>
+      </div>
+    </div>
+    <h1>Stack-It</h1>
+    <p class="sub">Build the tallest tower you can, high above the clouds.</p>
+    <button id="playVR" disabled>Checking for VR…</button>
+    <button id="playHere">Play on this screen</button>
+    <div class="how">
+      <b>VR:</b> pull a trigger (or grip) to take the next block, place it on the plinth and let go.<br>
+      <b>Screen:</b> click to pick up the block, move it over the plinth and let go. Scroll or <b>Q</b>/<b>E</b> to turn it, right-click or <b>R</b> to tip it over.<br>
+      15 blocks per game. Every 4 blocks there's an <b>earthquake</b>, the wind picks up as you go, and a final quake decides your height.
+    </div>
+  </div>
+</div>
+
+<div id="hud" class="hidden">
+  <div class="pill"><small>HEIGHT</small><span id="height">0 cm</span></div>
+  <div class="pill"><small>BEST</small><span id="best">0 cm</span></div>
+  <div class="pill"><small>BLOCKS LEFT</small><span id="left">15</span></div>
+  <div class="pill"><small>THIS BLOCK</small><span id="next"></span></div>
+</div>
+<div id="msg"></div>
+<div id="turns" class="hidden">
+  <button id="turnL">⟲<small>turn</small></button>
+  <button id="tip">⤵<small>tip over</small></button>
+  <button id="turnR">⟳<small>turn</small></button>
+</div>
+<div id="loading">Loading…</div>
+
+<script src="game.js"></script>
+</body>
+</html>
