@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<meta name="theme-color" content="#f2cfae">
+<title>Paper Planes</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #f2cfae; font-family: "Trebuchet MS", "Segoe UI", system-ui, sans-serif; color: #2b2a33; }
+  #app canvas { display: block; touch-action: none; }
+  .hidden { display: none !important; }
+  #overlay { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center;
+    background: radial-gradient(ellipse at 50% 30%, rgba(255,240,220,0.25), rgba(60,40,60,0.45)); }
+  .card { width: min(520px, 90vw); background: #fbf8f1; border-radius: 22px; padding: 34px 34px 28px; text-align: center;
+    box-shadow: 0 30px 80px rgba(40,20,40,0.35); position: relative; overflow: hidden; }
+  .card::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 10px;
+    background: repeating-linear-gradient(90deg, #e65c4f 0 40px, #2f5d8a 40px 80px); }
+  h1 { margin: 6px 0 4px; font-size: 46px; letter-spacing: 1px; color: #2f5d8a; }
+  .sub { margin: 0 0 22px; color: #6b6574; font-size: 17px; }
+  button { font: inherit; font-weight: 800; font-size: 19px; border: 0; border-radius: 14px; padding: 15px 22px; width: 100%; margin: 7px 0; cursor: pointer; transition: transform .12s, box-shadow .12s; }
+  button:hover:not(:disabled) { transform: translateY(-2px); }
+  #playVR { background: #e65c4f; color: #fff; box-shadow: 0 6px 0 #b9443a; }
+  #playVR:disabled { background: #d9d3cc; color: #7d7684; box-shadow: none; cursor: default; }
+  #playHere { background: #2f5d8a; color: #fff; box-shadow: 0 6px 0 #22466a; }
+  .how { margin-top: 18px; text-align: left; font-size: 15px; color: #4b4655; line-height: 1.5; }
+  .how b { color: #2f5d8a; }
+  .plane-art { width: 120px; height: 60px; margin: 0 auto; animation: drift 4s ease-in-out infinite; }
+  @keyframes drift { 0%,100% { transform: translate(-10px, 4px) rotate(-6deg); } 50% { transform: translate(10px, -6px) rotate(4deg); } }
+  #hud { position: fixed; left: 16px; top: 14px; right: 16px; display: flex; gap: 12px; pointer-events: none; flex-wrap: wrap; }
+  .pill { background: rgba(251,248,241,0.88); border-radius: 14px; padding: 8px 14px; font-weight: 800; box-shadow: 0 4px 14px rgba(40,20,40,0.15); }
+  .pill small { display: block; font-size: 11px; letter-spacing: 1px; color: #8a8494; font-weight: 700; }
+  .pill span { font-size: 22px; color: #2f5d8a; }
+  #windArrow { display: inline-block; font-size: 20px; color: #e65c4f; margin-left: 6px; }
+  #msg { position: fixed; left: 0; right: 0; bottom: 30px; text-align: center; font-weight: 800; font-size: 20px; color: #fff; text-shadow: 0 2px 8px rgba(40,20,40,0.6); pointer-events: none; }
+  #charge { position: fixed; left: 50%; bottom: 72px; width: 220px; height: 12px; margin-left: -110px; background: rgba(255,255,255,0.5); border-radius: 8px; overflow: hidden; opacity: 0; transition: opacity .2s; }
+  #chargeBar { height: 100%; width: 0; background: linear-gradient(90deg, #7cc47f, #f2b134, #e65c4f); }
+</style>
+</head>
+<body>
+<div id="app"></div>
+
+<div id="overlay">
+  <div class="card">
+    <svg class="plane-art" viewBox="0 0 120 60" aria-hidden="true">
+      <polygon points="4,34 116,8 46,40" fill="#fff" stroke="#2f5d8a" stroke-width="2" stroke-linejoin="round"/>
+      <polygon points="46,40 116,8 54,54" fill="#e9eef5" stroke="#2f5d8a" stroke-width="2" stroke-linejoin="round"/>
+      <polygon points="46,40 54,54 40,46" fill="#d6dde8" stroke="#2f5d8a" stroke-width="2" stroke-linejoin="round"/>
+    </svg>
+    <h1>Paper Planes</h1>
+    <p class="sub">Fold, throw and glide over a seaside town.</p>
+    <button id="playVR" disabled>Checking for VR…</button>
+    <button id="playHere">Play on this screen</button>
+    <div class="how">
+      <b>VR:</b> hold a trigger to grab a plane, throw it and let go.<br>
+      <b>Screen:</b> aim with the mouse or a finger, hold to wind up, release to throw.<br>
+      Fly through hoops for points (chain them for a combo), go for distance, and try to land on the beach target.
+    </div>
+  </div>
+</div>
+
+<div id="hud" class="hidden">
+  <div class="pill"><small>SCORE</small><span id="score">0</span></div>
+  <div class="pill"><small>PLANES</small><span id="left">10</span></div>
+  <div class="pill"><small>BEST</small><span id="best">0</span></div>
+  <div class="pill"><small>WIND</small><span id="wind">0</span><b id="windArrow">→</b></div>
+</div>
+<div id="msg"></div>
+<div id="charge"><div id="chargeBar"></div></div>
+
+<script src="game.js"></script>
+</body>
+</html>
