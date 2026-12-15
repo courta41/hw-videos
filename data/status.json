@@ -25,14 +25,14 @@
    "updated": "2026-12-15T05:11:59Z"
   },
   "create": {
-   "state": "running",
-   "summary": "ElevenLabs hooks + 4 x 3D renders",
-   "updated": "2026-12-15T05:11:59Z"
+   "state": "done",
+   "summary": "4 x 3D rendered (hooks in ElevenLabs, 291 credits)",
+   "updated": "2026-12-15T05:33:08Z"
   },
   "review": {
-   "state": "waiting",
-   "summary": "",
-   "updated": "2026-12-15T05:10:42Z"
+   "state": "running",
+   "summary": "QA",
+   "updated": "2026-12-15T05:33:08Z"
   },
   "edit": {
    "state": "waiting",
@@ -55,7 +55,32 @@
    "updated": "2026-12-03T09:53:26Z"
   }
  },
- "videos": [],
+ "videos": [
+  {
+   "id": "2026-12-15_h20",
+   "theme": "health",
+   "stage": "rendered",
+   "updated": "2026-12-15T05:33:08Z"
+  },
+  {
+   "id": "2026-12-15_w19",
+   "theme": "wealth",
+   "stage": "rendered",
+   "updated": "2026-12-15T05:33:08Z"
+  },
+  {
+   "id": "2026-12-15_h21",
+   "theme": "health",
+   "stage": "rendered",
+   "updated": "2026-12-15T05:33:08Z"
+  },
+  {
+   "id": "2026-12-15_w20",
+   "theme": "wealth",
+   "stage": "rendered",
+   "updated": "2026-12-15T05:33:08Z"
+  }
+ ],
  "problems": [
   {
    "text": "No publish report for 14 Dec: batch looks unposted",
@@ -76,13 +101,13 @@
    "count": 1
   },
   {
-   "text": "Glass body: the liver is a plain pink sphere; reshape it in stage_body.html so it reads as a liver",
+   "text": "Glass body: the liver and brain are plain pink spheres; reshape them in stage_body.html so they read as organs",
    "severity": "note",
    "skill": "create",
    "opened": "2026-12-09T06:41:43Z",
-   "seen": "2026-12-09T06:41:43Z",
+   "seen": "2026-12-15T05:34:14Z",
    "status": "open",
-   "count": 1
+   "count": 2
   },
   {
    "text": "ElevenLabs: 28 credits left until reset 23:37 tonight; all 4 videos use backup voice today",
@@ -479,6 +504,21 @@
   }
  ],
  "log": [
+  {
+   "t": "2026-12-15T05:34:14Z",
+   "skill": "create",
+   "text": "problem (note): Glass body: the liver is a plain pink sphere; reshape it in stage_body.html so it reads as a liver"
+  },
+  {
+   "t": "2026-12-15T05:33:08Z",
+   "skill": "review",
+   "text": "running: QA"
+  },
+  {
+   "t": "2026-12-15T05:33:08Z",
+   "skill": "create",
+   "text": "done: 4 x 3D rendered (hooks in ElevenLabs, 291 credits)"
+  },
   {
    "t": "2026-12-15T05:11:59Z",
    "skill": "create",
@@ -1463,21 +1503,6 @@
    "t": "2026-12-03T09:53:26Z",
    "skill": "review",
    "text": "done: 20 checked · 0 blocked · 20 need fixes (loudness on all)"
-  },
-  {
-   "t": "2026-12-03T09:53:25Z",
-   "skill": "create",
-   "text": "done: 20/20 rendered (launch batch)"
-  },
-  {
-   "t": "2026-12-03T09:53:25Z",
-   "skill": "research",
-   "text": "done: Launch set: 10 health + 10 wealth topics from PLAN.md (pre-skill)"
-  },
-  {
-   "t": "2026-12-03T09:53:25Z",
-   "skill": "analytics",
-   "text": "done: No posts live yet - nothing to analyse"
   }
  ],
  "day": "2026-12-15",
@@ -1486,5 +1511,5 @@
   "finished": null,
   "summary": ""
  },
- "updated": "2026-12-15T05:11:59Z"
+ "updated": "2026-12-15T05:34:14Z"
 }
