@@ -1,0 +1,57 @@
+{
+ "date": "2026-12-15",
+ "insights": [
+  "No publish report for 14 Dec: batch looks unposted.",
+  "Stake-number hooks continue.",
+  "ElevenLabs budget 334 chars."
+ ],
+ "products": [],
+ "briefs": [
+  {
+   "slot": 1,
+   "theme": "health",
+   "style": "body",
+   "set": "eye",
+   "series": "Inside your body (Part 8)",
+   "takeaway": "Heated rooms and screens dry eyes; screen breaks, humidifier; optician/GP if still dry after a few weeks",
+   "value_score": 4,
+   "sources": [
+    "https://www.nhs.uk/conditions/dry-eyes/"
+   ]
+  },
+  {
+   "slot": 2,
+   "theme": "wealth",
+   "style": "money",
+   "takeaway": "52-week challenge: £1..£52 = £1,378",
+   "value_score": 5,
+   "sources": [
+    "maths: sum 1..52 = 1,378"
+   ]
+  },
+  {
+   "slot": 3,
+   "theme": "health",
+   "style": "body",
+   "set": "glass",
+   "organ": "brain",
+   "series": "Inside your body (Part 9)",
+   "takeaway": "No screens 1 hour before bed; regular times even on days off; get up after ~20 minutes awake",
+   "value_score": 4,
+   "sources": [
+    "https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/how-to-fall-asleep-faster-and-sleep-better/"
+   ]
+  },
+  {
+   "slot": 4,
+   "theme": "wealth",
+   "style": "money",
+   "series": "January bill audit",
+   "takeaway": "50/30/20 on £2,000: £1,000 needs, £600 wants, £400 savings = £4,800 a year",
+   "value_score": 4,
+   "sources": [
+    "maths"
+   ]
+  }
+ ]
+}

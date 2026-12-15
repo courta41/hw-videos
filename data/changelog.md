@@ -57,3 +57,9 @@
 - ElevenLabs reset (10,000 credits, ~30 days to next reset): budget 333 chars. Spent 296 credits (1 take each, 1 credit/char): scene 00 of all 4 videos and scene 01 of h18, w17, h19; w18 scene 01 (47 chars) would have gone over. Rest of the lines use the backup voice.
 - Voice cache seeded: the follow lines "Follow for a daily health tip!" and "Follow for daily money tips!" copied from the 5 Dec ElevenLabs clips into data/voice_cache/<voice_id>/ (free from now on).
 - Sets: airway (timeline) and skin, after 9 Dec's glass and gut.
+
+## 2026-12-15
+- No publish report for 14 Dec in H&W Analytics and the 14 Dec Drive files are untouched: that batch looks unposted (problem logged, owner told).
+- Batch: 12:15 eye (dry eyes and central heating, NHS), 15:15 money (52-week challenge, £1,378), 18:15 glass/brain (phones down 1 hour before bed, NHS Every Mind Matters), 20:15 money (50/30/20 rule on £2,000, £4,800 a year). Sets eye then glass follow the cycle after 14 Dec's airway/skin.
+- ElevenLabs: budget 334 chars (9,704 left, ~29 days); spent 291 on 7 lines (all hooks; scene 01 of h20, w19, h21). Follow lines from the cache.
+- qa.py: SAY_FIX maps "1 January" -> "the first of January".

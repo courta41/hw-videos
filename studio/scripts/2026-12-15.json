@@ -1,0 +1,259 @@
+{
+ "videos": [
+  {
+   "id": "2026-12-15_h20",
+   "style": "body",
+   "set": "eye",
+   "series": "Inside your body",
+   "title": "Your heating is drying your eyes",
+   "titleHighlight": [
+    "heating"
+   ],
+   "cta": "Follow for a daily health tip!",
+   "scenes": [
+    {
+     "text": "Gritty eyes every winter? *Central heating* could be why.",
+     "shot": "macro"
+    },
+    {
+     "text": "Heated rooms and *screens* can dry your eyes out.",
+     "shot": "angle",
+     "label": {
+      "text": "CORNEA",
+      "sub": "needs a moist surface",
+      "at": "cornea",
+      "side": "right",
+      "up": 260
+     }
+    },
+    {
+     "text": "Take *breaks* from your screen to rest them.",
+     "shot": "pupil"
+    },
+    {
+     "text": "A *humidifier* stops the air getting so dry.",
+     "shot": "edge"
+    },
+    {
+     "text": "Still dry after *a few weeks*? See an optician or GP.",
+     "say": "Still dry after a few weeks? See an optician or G P.",
+     "shot": "wide",
+     "note": "Source: NHS"
+    }
+   ],
+   "caption": "Inside your body, Part 8: why your eyes feel gritty in winter 👁️ Is your heating on full? 👇 Source: NHS #dryeyes #nhs #winterhealth #insideyourbody #healthtips",
+   "product": "(value) NHS guidance"
+  },
+  {
+   "id": "2026-12-15_w19",
+   "style": "money",
+   "title": "£1,378 by next Christmas",
+   "titleHighlight": [
+    "£1,378"
+   ],
+   "cta": "Follow for daily money tips!",
+   "scenes": [
+    {
+     "text": "Save *£1* in week one.",
+     "say": "Save one pound in week one.",
+     "shot": "low",
+     "coins": 2,
+     "big": {
+      "text": "£1",
+      "sub": "week 1"
+     }
+    },
+    {
+     "text": "*£2* in week two, £3 in week three.",
+     "say": "Two pounds in week two, three pounds in week three.",
+     "shot": "hero",
+     "coins": 20,
+     "rain": true
+    },
+    {
+     "text": "In week 52, you put in *£52*.",
+     "say": "In week fifty two, you put in fifty two pounds.",
+     "shot": "top",
+     "coins": 60,
+     "big": {
+      "count": [
+       3,
+       52
+      ],
+      "prefix": "£",
+      "sub": "week 52"
+     }
+    },
+    {
+     "text": "That's *£1,378* by next Christmas.",
+     "say": "That's one thousand three hundred and seventy eight pounds by next Christmas.",
+     "shot": "wide",
+     "coins": 150,
+     "rain": true,
+     "notes": true,
+     "big": {
+      "count": [
+       0,
+       1378
+      ],
+      "prefix": "£",
+      "sub": "in 52 weeks"
+     }
+    },
+    {
+     "text": "Start on *1 January*.",
+     "say": "Start on the first of January.",
+     "shot": "jar",
+     "jar": [
+      0,
+      0.85
+     ]
+    }
+   ],
+   "caption": "The 52-week challenge 🎄 Starting it in January? 👇 Save this. #52weekchallenge #savingchallenge #moneytips #ukmoney #savingmoney",
+   "product": "(value) saving challenge"
+  },
+  {
+   "id": "2026-12-15_h21",
+   "style": "body",
+   "set": "glass",
+   "series": "Inside your body",
+   "title": "1 hour before bed: put it down",
+   "titleHighlight": [
+    "1 hour"
+   ],
+   "cta": "Follow for a daily health tip!",
+   "scenes": [
+    {
+     "text": "Your *brain* needs this before bed.",
+     "shot": "head",
+     "organ": "brain",
+     "particle": "#7fd0ff"
+    },
+    {
+     "text": "Put your phone down *1 hour* before bed.",
+     "say": "Put your phone down one hour before bed.",
+     "shot": "focus",
+     "organ": "brain",
+     "particle": "#7fd0ff",
+     "label": {
+      "text": "BRAIN",
+      "sub": "winding down",
+      "at": "brain",
+      "side": "right"
+     }
+    },
+    {
+     "text": "*Blue light* from screens can make it harder to fall asleep.",
+     "shot": "focus",
+     "organ": "brain",
+     "particle": "#5b82ff"
+    },
+    {
+     "text": "Same bedtime and wake time, *even on days off*.",
+     "shot": "orbit",
+     "organ": "brain",
+     "particle": "#7fd0ff"
+    },
+    {
+     "text": "Still awake after *20 minutes*? Get up and relax.",
+     "say": "Still awake after twenty minutes? Get up and relax.",
+     "shot": "full",
+     "organ": "brain",
+     "particle": "#7fd0ff",
+     "note": "Source: NHS Every Mind Matters"
+    }
+   ],
+   "caption": "Inside your body, Part 9: the 1-hour wind-down 🧠 What time do you put your phone down? 👇 Source: NHS #sleeptips #nhs #sleep #insideyourbody #healthtips",
+   "product": "(value) NHS guidance"
+  },
+  {
+   "id": "2026-12-15_w20",
+   "style": "money",
+   "title": "£400 a month with one rule",
+   "titleHighlight": [
+    "£400"
+   ],
+   "cta": "Follow for daily money tips!",
+   "scenes": [
+    {
+     "text": "Take home *£2,000* a month?",
+     "say": "Take home two thousand pounds a month?",
+     "shot": "low",
+     "coins": 40,
+     "big": {
+      "count": [
+       0,
+       2000
+      ],
+      "prefix": "£",
+      "sub": "per month"
+     }
+    },
+    {
+     "text": "*50%* on needs: that's £1,000.",
+     "say": "Fifty percent on needs: that's one thousand pounds.",
+     "shot": "hero",
+     "coins": 80,
+     "big": {
+      "count": [
+       0,
+       1000
+      ],
+      "prefix": "£",
+      "sub": "needs"
+     }
+    },
+    {
+     "text": "*30%* on wants: £600.",
+     "say": "Thirty percent on wants: six hundred pounds.",
+     "shot": "top",
+     "coins": 80,
+     "big": {
+      "count": [
+       0,
+       600
+      ],
+      "prefix": "£",
+      "sub": "wants"
+     }
+    },
+    {
+     "text": "*20%* to savings: £400.",
+     "say": "Twenty percent to savings: four hundred pounds.",
+     "shot": "jar",
+     "jar": [
+      0,
+      0.45
+     ],
+     "big": {
+      "count": [
+       0,
+       400
+      ],
+      "prefix": "£",
+      "sub": "savings"
+     }
+    },
+    {
+     "text": "That's *£4,800* saved in a year.",
+     "say": "That's four thousand eight hundred pounds saved in a year.",
+     "shot": "wide",
+     "coins": 150,
+     "rain": true,
+     "notes": true,
+     "big": {
+      "count": [
+       400,
+       4800
+      ],
+      "prefix": "£",
+      "sub": "a year"
+     }
+    }
+   ],
+   "caption": "The 50/30/20 rule, added up 💷 What would your 20% be? 👇 Save this for January. #budgeting #503020 #moneytips #ukmoney #savingmoney",
+   "product": "(value) budgeting"
+  }
+ ]
+}

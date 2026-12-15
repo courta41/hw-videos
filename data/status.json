@@ -16,33 +16,33 @@
  "stages": {
   "analytics": {
    "state": "done",
-   "summary": "9 Dec 4/4 scheduled (regenerated with stake-number hooks). No runs 10-13 Dec. No stats since 4 Dec.",
-   "updated": "2026-12-14T05:12:17Z"
+   "summary": "No 14 Dec publish report (batch looks unposted). No stats since 4 Dec.",
+   "updated": "2026-12-15T05:11:59Z"
   },
   "research": {
    "state": "done",
-   "summary": "4 briefs: airway cold timeline, lunch £910, skin handwashing, subscriptions £311.64",
-   "updated": "2026-12-14T05:12:17Z"
+   "summary": "4 briefs: eye dry heating, 52-week £1,378, glass brain sleep, 50/30/20 £4,800",
+   "updated": "2026-12-15T05:11:59Z"
   },
   "create": {
-   "state": "done",
-   "summary": "4 x 3D rendered (hooks in ElevenLabs, 296 credits)",
-   "updated": "2026-12-14T05:37:34Z"
+   "state": "running",
+   "summary": "ElevenLabs hooks + 4 x 3D renders",
+   "updated": "2026-12-15T05:11:59Z"
   },
   "review": {
-   "state": "done",
-   "summary": "4/4 pass",
-   "updated": "2026-12-14T06:10:25Z"
+   "state": "waiting",
+   "summary": "",
+   "updated": "2026-12-15T05:10:42Z"
   },
   "edit": {
-   "state": "done",
-   "summary": "Nothing to fix",
-   "updated": "2026-12-14T06:10:25Z"
+   "state": "waiting",
+   "summary": "",
+   "updated": "2026-12-15T05:10:42Z"
   },
   "package": {
-   "state": "done",
-   "summary": "Drive: H&W Daily/2026-12-14 (4 videos)",
-   "updated": "2026-12-14T06:10:25Z"
+   "state": "waiting",
+   "summary": "",
+   "updated": "2026-12-15T05:10:42Z"
   },
   "publish": {
    "state": "done",
@@ -55,37 +55,17 @@
    "updated": "2026-12-03T09:53:26Z"
   }
  },
- "videos": [
-  {
-   "id": "2026-12-14_h18",
-   "theme": "health",
-   "stage": "passed",
-   "updated": "2026-12-14T06:10:25Z",
-   "verdict": "pass"
-  },
-  {
-   "id": "2026-12-14_w17",
-   "theme": "wealth",
-   "stage": "passed",
-   "updated": "2026-12-14T06:10:25Z",
-   "verdict": "pass"
-  },
-  {
-   "id": "2026-12-14_h19",
-   "theme": "health",
-   "stage": "passed",
-   "updated": "2026-12-14T06:10:25Z",
-   "verdict": "pass"
-  },
-  {
-   "id": "2026-12-14_w18",
-   "theme": "wealth",
-   "stage": "passed",
-   "updated": "2026-12-14T06:10:25Z",
-   "verdict": "pass"
-  }
- ],
+ "videos": [],
  "problems": [
+  {
+   "text": "No publish report for 14 Dec: batch looks unposted",
+   "severity": "fix",
+   "skill": "publish",
+   "opened": "2026-12-15T05:11:59Z",
+   "seen": "2026-12-15T05:11:59Z",
+   "status": "open",
+   "count": 1
+  },
   {
    "text": "No daily runs 10-13 Dec: the scheduled run did not reach this session",
    "severity": "block",
@@ -499,6 +479,36 @@
   }
  ],
  "log": [
+  {
+   "t": "2026-12-15T05:11:59Z",
+   "skill": "create",
+   "text": "running: ElevenLabs hooks + 4 x 3D renders"
+  },
+  {
+   "t": "2026-12-15T05:11:59Z",
+   "skill": "research",
+   "text": "done: 4 briefs: eye dry heating, 52-week £1,378, glass brain sleep, 50/30/20 £4,800"
+  },
+  {
+   "t": "2026-12-15T05:11:59Z",
+   "skill": "publish",
+   "text": "problem (fix): No publish report for 14 Dec: batch looks unposted"
+  },
+  {
+   "t": "2026-12-15T05:11:59Z",
+   "skill": "analytics",
+   "text": "done: No 14 Dec publish report (batch looks unposted). No stats since 4 Dec."
+  },
+  {
+   "t": "2026-12-15T05:10:42Z",
+   "skill": "analytics",
+   "text": "running: Checking Drive for 14 Dec publish report and stats"
+  },
+  {
+   "t": "2026-12-15T05:10:42Z",
+   "skill": "chief",
+   "text": "Daily run started for 2026-12-15"
+  },
   {
    "t": "2026-12-14T06:10:25Z",
    "skill": "chief",
@@ -1468,18 +1478,13 @@
    "t": "2026-12-03T09:53:25Z",
    "skill": "analytics",
    "text": "done: No posts live yet - nothing to analyse"
-  },
-  {
-   "t": "2026-12-03T09:53:25Z",
-   "skill": "chief",
-   "text": "Daily run started for 2026-12-03"
   }
  ],
- "day": "2026-12-14",
+ "day": "2026-12-15",
  "run": {
-  "started": "2026-12-14T05:10:43Z",
-  "finished": "2026-12-14T06:10:25Z",
-  "summary": "14 Dec: 4 all-3D videos in Drive (ElevenLabs hooks). No runs 10-13 Dec. Waiting for publish."
+  "started": "2026-12-15T05:10:42Z",
+  "finished": null,
+  "summary": ""
  },
- "updated": "2026-12-14T06:10:25Z"
+ "updated": "2026-12-15T05:11:59Z"
 }
