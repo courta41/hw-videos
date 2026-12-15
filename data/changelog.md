@@ -63,3 +63,11 @@
 - Batch: 12:15 eye (dry eyes and central heating, NHS), 15:15 money (52-week challenge, £1,378), 18:15 glass/brain (phones down 1 hour before bed, NHS Every Mind Matters), 20:15 money (50/30/20 rule on £2,000, £4,800 a year). Sets eye then glass follow the cycle after 14 Dec's airway/skin.
 - ElevenLabs: budget 334 chars (9,704 left, ~29 days); spent 291 on 7 lines (all hooks; scene 01 of h20, w19, h21). Follow lines from the cache.
 - qa.py: SAY_FIX maps "1 January" -> "the first of January".
+
+## 2026-12-15 (owner request: analytics first, then remake today's four)
+- Analytics (data/analytics/2026-12-15.json): 3.7K views, 27 profile views, 1 follower in 7 days. Left at 3 s: glass body 47%, gut 44%, coin stacks 38%, one coin on black 30%, mascot 19%.
+- The 9 Dec rules (PR #4) were never merged, so the 14 and 15 Dec runs went back to soft openings. They are replaced by FORMULA.md section 0 and the playbook do/avoid lists.
+- Today's four remade: statement hooks, rush-in openings, follow line in scene 3, 13-17 s. All four use the backup voice throughout.
+- stage_body.html: hook scenes rush in; new money shot `hook`; eye `rush`, `blink` and `dry`; brain has folds. The "plain pink brain and liver" problem was update() resetting scale every frame; shapes are now baked into the geometry.
+- render2.py: one voice per video (a part-recorded clip set is ignored). Fixed a rounding bug that could fill `env` with NaN and stop a render.
+- ElevenLabs: 209 credits spent on all 5 lines of h21 (flow DkKI3jJVPeE27oBRYJvj) but not used: that session could not download from elevenlabsusercontent.com. The line "Follow for one body fact a day." (generation m80p7lzNNUo9S2csgdWU) can be downloaded into the health voice cache for free by a session that can reach it.

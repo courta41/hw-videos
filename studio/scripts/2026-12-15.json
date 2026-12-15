@@ -5,30 +5,26 @@
    "style": "body",
    "set": "eye",
    "series": "Inside your body",
-   "title": "Your heating is drying your eyes",
+   "title": "Your heating dries your eyes out",
    "titleHighlight": [
     "heating"
    ],
-   "cta": "Follow for a daily health tip!",
+   "cta": "",
    "scenes": [
     {
-     "text": "Gritty eyes every winter? *Central heating* could be why.",
-     "shot": "macro"
+     "text": "Central *heating* can dry your eyes out.",
+     "shot": "rush",
+     "fx": "dry",
+     "blink": true
     },
     {
-     "text": "Heated rooms and *screens* can dry your eyes out.",
-     "shot": "angle",
-     "label": {
-      "text": "CORNEA",
-      "sub": "needs a moist surface",
-      "at": "cornea",
-      "side": "right",
-      "up": 260
-     }
+     "text": "*Screens* make it worse. Take breaks.",
+     "shot": "pupil",
+     "fx": "constrict"
     },
     {
-     "text": "Take *breaks* from your screen to rest them.",
-     "shot": "pupil"
+     "text": "Follow for one *body fact* a day.",
+     "shot": "angle"
     },
     {
      "text": "A *humidifier* stops the air getting so dry.",
@@ -37,47 +33,59 @@
     {
      "text": "Still dry after *a few weeks*? See an optician or GP.",
      "say": "Still dry after a few weeks? See an optician or G P.",
-     "shot": "wide",
+     "shot": "rush",
+     "blink": true,
      "note": "Source: NHS"
     }
    ],
-   "caption": "Inside your body, Part 8: why your eyes feel gritty in winter 👁️ Is your heating on full? 👇 Source: NHS #dryeyes #nhs #winterhealth #insideyourbody #healthtips",
+   "caption": "Is your heating drying your eyes out? 👁️ What temperature is yours on? 👇 Source: NHS #dryeyes #nhs #winterhealth #insideyourbody #healthtips",
    "product": "(value) NHS guidance"
   },
   {
    "id": "2026-12-15_w19",
    "style": "money",
-   "title": "£1,378 by next Christmas",
+   "title": "£1 can become £1,378 in a year",
    "titleHighlight": [
     "£1,378"
    ],
-   "cta": "Follow for daily money tips!",
+   "cta": "",
    "scenes": [
     {
-     "text": "Save *£1* in week one.",
-     "say": "Save one pound in week one.",
-     "shot": "low",
-     "coins": 2,
+     "text": "Start with £1. End the year with *£1,378*.",
+     "say": "Start with one pound. End the year with one thousand three hundred and seventy eight pounds.",
+     "shot": "hook",
+     "coins": 150,
+     "rain": true,
+     "notes": true
+    },
+    {
+     "text": "Week one, save *£1*. Week two, £2.",
+     "say": "Week one, save one pound. Week two, two pounds.",
+     "shot": "hero",
+     "coins": 12,
+     "rain": true,
      "big": {
-      "text": "£1",
+      "count": [
+       0,
+       1
+      ],
+      "prefix": "£",
       "sub": "week 1"
      }
     },
     {
-     "text": "*£2* in week two, £3 in week three.",
-     "say": "Two pounds in week two, three pounds in week three.",
-     "shot": "hero",
-     "coins": 20,
-     "rain": true
+     "text": "Follow for daily *money tips*.",
+     "shot": "orbit",
+     "coins": 40
     },
     {
-     "text": "In week 52, you put in *£52*.",
-     "say": "In week fifty two, you put in fifty two pounds.",
+     "text": "By week 52, you put in *£52*.",
+     "say": "By week fifty two, you put in fifty two pounds.",
      "shot": "top",
-     "coins": 60,
+     "coins": 80,
      "big": {
       "count": [
-       3,
+       2,
        52
       ],
       "prefix": "£",
@@ -85,24 +93,8 @@
      }
     },
     {
-     "text": "That's *£1,378* by next Christmas.",
-     "say": "That's one thousand three hundred and seventy eight pounds by next Christmas.",
-     "shot": "wide",
-     "coins": 150,
-     "rain": true,
-     "notes": true,
-     "big": {
-      "count": [
-       0,
-       1378
-      ],
-      "prefix": "£",
-      "sub": "in 52 weeks"
-     }
-    },
-    {
-     "text": "Start on *1 January*.",
-     "say": "Start on the first of January.",
+     "text": "Skint in December? Start at £52 and go *backwards*.",
+     "say": "Skint in December? Start at fifty two pounds and go backwards.",
      "shot": "jar",
      "jar": [
       0,
@@ -110,7 +102,7 @@
      ]
     }
    ],
-   "caption": "The 52-week challenge 🎄 Starting it in January? 👇 Save this. #52weekchallenge #savingchallenge #moneytips #ukmoney #savingmoney",
+   "caption": "£1 can become £1,378 🎄 The 52-week challenge. Starting it in January? 👇 Save this. #52weekchallenge #savingchallenge #moneytips #ukmoney #savingmoney",
    "product": "(value) saving challenge"
   },
   {
@@ -118,42 +110,42 @@
    "style": "body",
    "set": "glass",
    "series": "Inside your body",
-   "title": "1 hour before bed: put it down",
+   "title": "Your brain needs 1 hour without this",
    "titleHighlight": [
     "1 hour"
    ],
-   "cta": "Follow for a daily health tip!",
+   "cta": "",
    "scenes": [
     {
-     "text": "Your *brain* needs this before bed.",
+     "text": "Your *brain* needs 1 hour without this.",
+     "say": "Your brain needs one hour without this.",
      "shot": "head",
      "organ": "brain",
      "particle": "#7fd0ff"
     },
     {
-     "text": "Put your phone down *1 hour* before bed.",
-     "say": "Put your phone down one hour before bed.",
+     "text": "Your *phone*. Put it down an hour before bed.",
      "shot": "focus",
      "organ": "brain",
-     "particle": "#7fd0ff",
+     "particle": "#5b82ff",
      "label": {
-      "text": "BRAIN",
-      "sub": "winding down",
+      "text": "BLUE LIGHT",
+      "sub": "from your screen",
       "at": "brain",
       "side": "right"
      }
     },
     {
-     "text": "*Blue light* from screens can make it harder to fall asleep.",
+     "text": "Follow for one *body fact* a day.",
+     "shot": "orbit",
+     "organ": "heart",
+     "particle": "#ff5a6a"
+    },
+    {
+     "text": "*Blue light* can make it harder to fall asleep.",
      "shot": "focus",
      "organ": "brain",
      "particle": "#5b82ff"
-    },
-    {
-     "text": "Same bedtime and wake time, *even on days off*.",
-     "shot": "orbit",
-     "organ": "brain",
-     "particle": "#7fd0ff"
     },
     {
      "text": "Still awake after *20 minutes*? Get up and relax.",
@@ -164,36 +156,33 @@
      "note": "Source: NHS Every Mind Matters"
     }
    ],
-   "caption": "Inside your body, Part 9: the 1-hour wind-down 🧠 What time do you put your phone down? 👇 Source: NHS #sleeptips #nhs #sleep #insideyourbody #healthtips",
+   "caption": "Your brain needs 1 hour without this 🧠 What time do you put your phone down? 👇 Source: NHS #sleeptips #nhs #sleep #insideyourbody #healthtips",
    "product": "(value) NHS guidance"
   },
   {
    "id": "2026-12-15_w20",
    "style": "money",
-   "title": "£400 a month with one rule",
+   "title": "One rule. £4,800 a year.",
    "titleHighlight": [
-    "£400"
+    "£4,800"
    ],
-   "cta": "Follow for daily money tips!",
+   "cta": "",
    "scenes": [
     {
-     "text": "Take home *£2,000* a month?",
-     "say": "Take home two thousand pounds a month?",
-     "shot": "low",
-     "coins": 40,
-     "big": {
-      "count": [
-       0,
-       2000
-      ],
-      "prefix": "£",
-      "sub": "per month"
-     }
+     "text": "On £2,000 a month, this rule saves *£4,800* a year.",
+     "say": "On two thousand pounds a month, this rule saves four thousand eight hundred pounds a year.",
+     "shot": "jar",
+     "coins": 60,
+     "notes": true,
+     "jar": [
+      0.3,
+      1
+     ]
     },
     {
-     "text": "*50%* on needs: that's £1,000.",
-     "say": "Fifty percent on needs: that's one thousand pounds.",
-     "shot": "hero",
+     "text": "*50%* on needs. That's £1,000.",
+     "say": "Fifty percent on needs. That's one thousand pounds.",
+     "shot": "low",
      "coins": 80,
      "big": {
       "count": [
@@ -205,8 +194,13 @@
      }
     },
     {
-     "text": "*30%* on wants: £600.",
-     "say": "Thirty percent on wants: six hundred pounds.",
+     "text": "Follow for daily *money tips*.",
+     "shot": "orbit",
+     "coins": 80
+    },
+    {
+     "text": "*30%* on wants. That's £600.",
+     "say": "Thirty percent on wants. That's six hundred pounds.",
      "shot": "top",
      "coins": 80,
      "big": {
@@ -219,40 +213,23 @@
      }
     },
     {
-     "text": "*20%* to savings: £400.",
-     "say": "Twenty percent to savings: four hundred pounds.",
-     "shot": "jar",
-     "jar": [
-      0,
-      0.45
-     ],
+     "text": "*20%* saved. That's £400 a month.",
+     "say": "Twenty percent saved. That's four hundred pounds a month.",
+     "shot": "wide",
      "big": {
       "count": [
        0,
        400
       ],
       "prefix": "£",
-      "sub": "savings"
-     }
-    },
-    {
-     "text": "That's *£4,800* saved in a year.",
-     "say": "That's four thousand eight hundred pounds saved in a year.",
-     "shot": "wide",
+      "sub": "saved every month"
+     },
      "coins": 150,
      "rain": true,
-     "notes": true,
-     "big": {
-      "count": [
-       400,
-       4800
-      ],
-      "prefix": "£",
-      "sub": "a year"
-     }
+     "notes": true
     }
    ],
-   "caption": "The 50/30/20 rule, added up 💷 What would your 20% be? 👇 Save this for January. #budgeting #503020 #moneytips #ukmoney #savingmoney",
+   "caption": "The 50/30/20 rule on £2,000 take-home 💷 What would your 20% be? 👇 Save this for January. #budgeting #503020 #moneytips #ukmoney #savingmoney",
    "product": "(value) budgeting"
   }
  ]
