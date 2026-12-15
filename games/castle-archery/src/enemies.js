@@ -63,12 +63,12 @@ function buildGoblin(type) {
     const disk = new THREE.Mesh(new THREE.CylinderGeometry(0.42, 0.42, 0.06, 12), lam('#8a5a34')); disk.rotation.x = Math.PI / 2; shield.add(disk);
     const rim = new THREE.Mesh(new THREE.TorusGeometry(0.42, 0.03, 4, 16), SHARED.metal); shield.add(rim);
     const boss = new THREE.Mesh(new THREE.SphereGeometry(0.09, 8, 6), SHARED.metal); boss.position.z = 0.04; shield.add(boss);
-    shield.position.set(0, 0.3, 0.33); hips.add(shield);
+    shield.position.set(0, 0.3, 0.33); shield.userData.shield = true; hips.add(shield);
     const spear = new THREE.Mesh(new THREE.CylinderGeometry(0.025, 0.025, 1.6, 5), SHARED.wood); spear.position.set(0, -0.4, 0.1); arms[1].add(spear);
     const tip = new THREE.Mesh(new THREE.ConeGeometry(0.06, 0.2, 4), SHARED.metal); tip.position.set(0, 0.4, 0.1); arms[1].add(tip);
   }
   rig.traverse((o) => { if (o.isMesh) o.castShadow = true; });
-  return { group: g, rig, hips, head, arms, legs, mats: [skin, cloth] };
+  return { group: g, rig, hips, head, arms, legs, mats: [skin, cloth], shield: hips.children.find((c) => c.userData.shield) };
 }
 
 function buildBalloon() {
@@ -142,7 +142,7 @@ export class Horde {
   spawn(type, rnd = Math.random) {
     const T = TYPES[type];
     const sx = (rnd() - 0.5) * 56, sz = -98 - rnd() * 10;
-    const e = { type, T, hp: T.hp, speed: T.speed * (0.9 + rnd() * 0.2), scale: T.scale, state: 'walk', t: 0, phase: rnd() * 6, flash: 0, attackT: 0.8 + rnd(), stuck: [] };
+    const e = { type, T, hp: T.hp, speed: T.speed * (0.9 + rnd() * 0.2), scale: T.scale, state: 'walk', t: 0, phase: rnd() * 6, flash: 0, attackT: 0.8 + rnd(), stuck: [], shieldHp: type === 'shield' ? 2 : 0 };
     e.pos = new THREE.Vector3(sx, heightAt(sx, sz), sz);
     e.target = new THREE.Vector3((rnd() - 0.5) * GATE_HALF * 1.7, FIELD_Y, PALISADE_Z - 0.75 - rnd() * 0.4 - (type === 'brute' ? 0.4 : 0));
     e.sway = (rnd() - 0.5) * 2;
@@ -198,7 +198,7 @@ export class Horde {
     out.push({ c: new THREE.Vector3(p.x, p.y + 1.62 * s, p.z), r: 0.27 * s, part: 'head' });
     out.push({ c: new THREE.Vector3(p.x, p.y + 1.05 * s, p.z), r: 0.38 * s, part: 'body' });
     out.push({ c: new THREE.Vector3(p.x, p.y + 0.45 * s, p.z), r: 0.3 * s, part: 'body' });
-    if (e.type === 'shield') out.push({ c: new THREE.Vector3(p.x + fx * 0.36 * s, p.y + 1.0 * s, p.z + fz * 0.36 * s), r: 0.44 * s, part: 'shield' });
+    if (e.type === 'shield' && e.shieldHp > 0) out.push({ c: new THREE.Vector3(p.x + fx * 0.36 * s, p.y + 1.0 * s, p.z + fz * 0.36 * s), r: 0.44 * s, part: 'shield' });
     return out;
   }
 

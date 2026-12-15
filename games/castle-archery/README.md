@@ -14,7 +14,7 @@ Open `index.html` from any web host that serves this folder over HTTPS. On the Q
 ## The game
 
 - Waves get bigger and faster. The gate has 20 health; the game ends when it breaks.
-- Enemies: goblins (1 hit), runners (fast), shield goblins (the shield blocks arrows, so aim for the head), balloon bombers (pop the balloon before it reaches the wall) and brutes (4 hits, or 2 headshots).
+- Enemies: goblins (1 hit), runners (fast), shield goblins (aim for the head, or put two arrows into the shield to smash it), balloon bombers (pop the balloon before it reaches the wall) and brutes (4 hits, or 2 headshots).
 - Scoring: points per kill, ×1.5 for headshots, and a combo multiplier (up to ×5) for hits in a row without a miss. Bonus for clearing a wave with the gate in good shape.
 - Golden crow: hit it for 5 fire arrows, which explode where they land.
 - TNT barrels: shoot one to blow up everything nearby (and set off other barrels).

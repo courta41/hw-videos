@@ -13,7 +13,7 @@
   .hidden { display: none !important; }
   #overlay { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center;
     background: radial-gradient(ellipse at 50% 30%, rgba(255,255,255,0.2), rgba(30,50,90,0.45)); }
-  .card { width: min(520px, 90vw); background: #fbf8f1; border-radius: 22px; padding: 30px 32px 26px; text-align: center;
+  .card { width: min(540px, 92vw); max-height: 94vh; overflow-y: auto; box-sizing: border-box; background: #fbf8f1; border-radius: 22px; padding: 30px 32px 26px; text-align: center;
     box-shadow: 0 30px 80px rgba(20,40,80,0.35); position: relative; overflow: hidden; }
   .card::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 10px;
     background: linear-gradient(90deg, #e65c4f 0 16.6%, #f2b134 16.6% 33.3%, #7cc47f 33.3% 50%, #4fa3c7 50% 66.6%, #f08fb0 66.6% 83.3%, #9b7ad8 83.3%); }
@@ -26,7 +26,7 @@
   #playHere { background: #2f5d8a; color: #fff; box-shadow: 0 6px 0 #22466a; }
   .how { margin-top: 16px; text-align: left; font-size: 15px; color: #3b4555; line-height: 1.5; }
   .how b { color: #2f5d8a; }
-  .art { display: flex; gap: 4px; justify-content: center; align-items: flex-end; height: 76px; }
+  .art { display: flex; gap: 4px; justify-content: center; align-items: flex-end; height: 60px; transform: scale(0.8); }
   .art i { display: block; border-radius: 4px; animation: wob 3s ease-in-out infinite; }
   @keyframes wob { 0%,100% { transform: rotate(-2deg); } 50% { transform: rotate(2deg); } }
   #hud { position: fixed; left: 16px; top: 14px; right: 16px; display: flex; gap: 12px; pointer-events: none; flex-wrap: wrap; }
@@ -37,6 +37,17 @@
   #turns { position: fixed; left: 0; right: 0; bottom: 18px; display: flex; gap: 12px; justify-content: center; }
   #turns button { width: auto; min-width: 64px; font-size: 24px; padding: 10px 18px; background: rgba(251,248,241,0.92); color: #2f5d8a; box-shadow: 0 4px 0 rgba(20,40,80,0.25); margin: 0; }
   #turns small { display: block; font-size: 11px; color: #7a8494; }
+  #levels { display: grid; grid-template-columns: repeat(auto-fill, minmax(92px, 1fr)); gap: 6px; margin: 4px 0 6px; }
+  .lv { margin: 0; padding: 7px 4px; font-size: 13px; background: #eef3f8; color: #2f5d8a; box-shadow: 0 3px 0 #c9d6e4; border-radius: 10px; display: flex; flex-direction: column; align-items: center; line-height: 1.2; }
+  .lv b { font-size: 17px; } .lv span { font-size: 11.5px; font-weight: 700; } .lv em { font-style: normal; color: #e0a21f; font-size: 13px; letter-spacing: 1px; }
+  .lv.sel { background: #2f5d8a; color: #fff; box-shadow: 0 3px 0 #1d3d5c; } .lv.sel em { color: #ffd36b; }
+  .lv:disabled { opacity: 0.45; cursor: default; }
+  #lvTip { font-size: 14px; color: #3b4555; margin: 2px 0 8px; min-height: 18px; }
+  #endBtns { position: fixed; left: 0; right: 0; bottom: 18px; display: flex; gap: 12px; justify-content: center; }
+  #endBtns button { width: auto; padding: 12px 22px; font-size: 18px; margin: 0; }
+  #retry { background: #fbf8f1; color: #2f5d8a; box-shadow: 0 5px 0 #c9d6e4; }
+  #nextLevel { background: #7cc47f; color: #fff; box-shadow: 0 5px 0 #4f9a52; }
+  #allLevels { background: #2f5d8a; color: #fff; box-shadow: 0 5px 0 #1d3d5c; }
   #loading { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; font-size: 22px; font-weight: 800; color: #2f5d8a; background: #bfe6ff; }
 </style>
 </head>
@@ -55,20 +66,24 @@
     </div>
     <h1>Stack-It</h1>
     <p class="sub">Build the tallest tower you can, high above the clouds.</p>
+    <div id="levels"></div>
+    <div id="lvTip"></div>
     <button id="playVR" disabled>Checking for VR…</button>
     <button id="playHere">Play on this screen</button>
     <div class="how">
       <b>VR:</b> pull a trigger (or grip) to take the next block, place it on the plinth and let go.<br>
       <b>Screen:</b> click to pick up the block, move it over the plinth and let go. Scroll or <b>Q</b>/<b>E</b> to turn it, right-click or <b>R</b> to tip it over.<br>
-      15 blocks per game. Every 4 blocks there's an <b>earthquake</b>, the wind picks up as you go, and a final quake decides your height.
+      Each level has a twist (quakes, wind, a narrow plinth, slippery blocks, a time limit…). Reach the first star height to pass and unlock the next level; go higher for 2 or 3 stars.
     </div>
   </div>
 </div>
 
 <div id="hud" class="hidden">
+  <div class="pill"><small>LEVEL</small><span id="level"></span></div>
   <div class="pill"><small>HEIGHT</small><span id="height">0 cm</span></div>
+  <div class="pill"><small>STARS AT (cm)</small><span id="target"></span></div>
   <div class="pill"><small>BEST</small><span id="best">0 cm</span></div>
-  <div class="pill"><small>BLOCKS LEFT</small><span id="left">15</span></div>
+  <div class="pill"><small id="leftLabel">BLOCKS LEFT</small><span id="left"></span></div>
   <div class="pill"><small>THIS BLOCK</small><span id="next"></span></div>
 </div>
 <div id="msg"></div>
@@ -77,6 +92,7 @@
   <button id="tip">⤵<small>tip over</small></button>
   <button id="turnR">⟳<small>turn</small></button>
 </div>
+<div id="endBtns" class="hidden"><button id="retry">Try again</button><button id="nextLevel">Next level ▶</button><button id="allLevels">All levels</button></div>
 <div id="loading">Loading…</div>
 
 <script src="game.js"></script>

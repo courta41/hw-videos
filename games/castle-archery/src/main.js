@@ -90,7 +90,7 @@ function nextWave() {
   state.crowT = state.wave === 1 ? 14 : 6 + Math.random() * 14;
   horde.placeBarrels(state.wave === 1 ? 1 : 2);
   state.message = state.wave === 1 ? (isVR() ? 'Pull the string back with your other hand' : 'Hold to draw, release to shoot') : '';
-  const names = { 2: 'Runners are fast!', 3: 'Shields: aim for the head', 4: 'Pop the balloons!', 5: 'Brutes take 4 hits' };
+  const names = { 2: 'Runners are fast!', 3: 'Shields break after 2 hits', 4: 'Pop the balloons!', 5: 'Brutes take 4 hits' };
   popups.spawn(`WAVE ${state.wave}`, new THREE.Vector3(0, -1, -22), viewer, { color: '#ffd36b', big: true, sub: names[state.wave] || '' });
   sound.horn();
   refresh();
@@ -201,10 +201,27 @@ function arrowImpact(a, hit) {
   if (hit.kind === 'enemy') {
     const e = hit.e;
     if (hit.part === 'shield') {
+      // Shields take two arrows: the first sticks and cracks it, the second smashes it.
+      e.shieldHp--;
       sound.clank(panX);
-      particles.emit(a.pos, { n: 10, speed: 3, size: 0.08, colors: ['#ffe9a0', '#ffffff'], up: 1, grav: 6, flutter: 0, life: 0.6 });
-      a.vel.multiplyScalar(-0.2); a.vel.y = 2; a.bounced = true;
-      return 'bounce';
+      const sh = e.parts.shield;
+      if (e.shieldHp > 0) {
+        particles.emit(a.pos, { n: 12, speed: 3, size: 0.1, colors: ['#ffe9a0', '#b8865a', '#ffffff'], up: 1, grav: 6, flutter: 0, life: 0.6 });
+        popups.spawn('CRACK!', e.pos.clone().add(new THREE.Vector3(0, 2.4 * e.scale, 0)), viewer, { color: '#ffd36b' });
+        if (sh) { sh.children[0].material.color.set('#5e3c22'); sh.rotation.z = 0.25; }
+        a.state = 'stuck'; (sh || e.group).attach(a.mesh);
+        pulse(0.4, 30);
+        return 'stuck';
+      }
+      sound.thunk(panX, true);
+      particles.emit(a.pos, { n: 30, speed: 5, size: 0.16, colors: ['#8a5a34', '#5e3c22', '#c9c9c9'], up: 2, grav: 9, flutter: 0, life: 1.0 });
+      popups.spawn('SHIELD SMASHED!', e.pos.clone().add(new THREE.Vector3(0, 2.4 * e.scale, 0)), viewer, { color: '#ffd36b' });
+      if (sh) sh.visible = false;
+      e.flash = 0.25; state.combo++;
+      a.state = 'gone'; a.mesh.visible = false;
+      pulse(0.6, 50);
+      refresh();
+      return 'stuck';
     }
     if (hit.part === 'balloon') {
       sound.pop(panX);

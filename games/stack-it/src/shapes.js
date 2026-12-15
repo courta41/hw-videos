@@ -22,12 +22,17 @@ export const SHAPES = {
   plus: { name: 'Cross', parts: [{ box: [0.26, 0.06, 0.08] }, { box: [0.08, 0.06, 0.26] }] },
 };
 
-// The order blocks come in: easy ones first, then a shuffled bag.
-export function makeBag(rnd) {
-  const first = ['slab', 'cube', 'brick'];
-  const rest = ['cube', 'brick', 'plank', 'pillar', 'drum', 'hex', 'roof', 'ell', 'tee', 'arch', 'plus', 'tiny', 'slab', 'brick', 'cube', 'roof', 'drum', 'plank', 'arch', 'ell'];
-  for (let i = rest.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [rest[i], rest[j]] = [rest[j], rest[i]]; }
-  return first.concat(rest);
+// The order blocks come in: easy ones first, then shuffled bags of the pool, as many as needed.
+const ALL = ['cube', 'brick', 'plank', 'pillar', 'drum', 'hex', 'roof', 'ell', 'tee', 'arch', 'plus', 'tiny', 'slab', 'brick', 'cube', 'roof', 'drum', 'plank', 'arch', 'ell'];
+export function makeBag(rnd, pool, count = 30) {
+  const out = pool ? ['slab'] : ['slab', 'cube', 'brick'];
+  const src = pool || ALL;
+  while (out.length < count) {
+    const bag = src.slice();
+    for (let i = bag.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [bag[i], bag[j]] = [bag[j], bag[i]]; }
+    out.push(...bag);
+  }
+  return out;
 }
 
 function prismGeo(w, h, d) {
@@ -65,7 +70,7 @@ export function buildMesh(key, color) {
   return g;
 }
 
-export function buildColliders(key) {
+export function buildColliders(key, friction = 0.9) {
   const out = [];
   for (const p of SHAPES[key].parts) {
     let c;
@@ -74,7 +79,7 @@ export function buildColliders(key) {
     else if (p.hex) c = RAPIER.ColliderDesc.convexHull(new Float32Array(hexPoints(...p.hex).flat()));
     else if (p.prism) c = RAPIER.ColliderDesc.convexHull(new Float32Array(prismPoints(...p.prism).flat()));
     if (p.at) c.setTranslation(...p.at);
-    c.setFriction(0.9).setRestitution(0.02).setDensity(600);
+    c.setFriction(friction).setRestitution(0.02).setDensity(600);
     out.push(c);
   }
   return out;

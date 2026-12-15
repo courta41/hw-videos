@@ -8,10 +8,8 @@ import { Particles, Popups } from './fx.js';
 import { Sound } from './audio.js';
 import { Board } from './ui.js';
 import { clamp, mulberry32 } from './noise.js';
+import { LEVELS, loadProgress, saveProgress, starsFor, unlockedUpTo } from './levels.js';
 
-const BLOCKS_PER_GAME = 15;
-const QUAKE_EVERY = 4;
-const BEST_KEY = 'stack-it-best';
 const STEP = 1 / 120;
 
 async function main() {
@@ -51,14 +49,25 @@ async function main() {
   phys.createCollider(RAPIER.ColliderDesc.cylinder((PED.top - 0.08) / 2, 0.24), column);
   const slabY = PED.top - 0.04;
   const slab = phys.createRigidBody(RAPIER.RigidBodyDesc.kinematicPositionBased().setTranslation(PED.x, slabY, PED.z));
-  phys.createCollider(RAPIER.ColliderDesc.cuboid(PED.half, 0.04, PED.half).setFriction(1.0), slab);
+  let slabCollider = phys.createCollider(RAPIER.ColliderDesc.cuboid(PED.half, 0.04, PED.half).setFriction(1.0), slab);
+  let plinthHalf = PED.half;
+  // Levels can make the plinth top smaller.
+  function setPlinth(half) {
+    if (half === plinthHalf) return;
+    phys.removeCollider(slabCollider, true);
+    slabCollider = phys.createCollider(RAPIER.ColliderDesc.cuboid(half, 0.04, half).setFriction(1.0), slab);
+    plinthHalf = half;
+    slabMesh.scale.set(half / PED.half, 1, half / PED.half);
+    markerFrame.scale.set(1.3 * half / PED.half, 1.3 * half / PED.half, 1);
+  }
   const slabMesh = new THREE.Mesh(new RoundedBoxGeometry(PED.half * 2, 0.08, PED.half * 2, 2, 0.012), new THREE.MeshLambertMaterial({ color: '#b98a5e' }));
   slabMesh.castShadow = true; slabMesh.receiveShadow = true; scene.add(slabMesh);
 
   // -------------------------------------------------------------- game state
   const state = {
-    mode: 'title', phase: 'ready', phaseT: 0, calm: 0, left: BLOCKS_PER_GAME, placed: 0, height: 0, maxHeight: 0,
-    best: Number(localStorage.getItem(BEST_KEY) || 0), newBest: false, message: '', alert: false, level: 0, finalQuake: false,
+    mode: 'title', phase: 'ready', phaseT: 0, calm: 0, left: 0, placed: 0, height: 0, maxHeight: 0,
+    lv: 0, progress: loadProgress(), stars: 0, passed: false, timeLeft: 0, spawnDelay: -1, measureT: 0,
+    best: 0, newBest: false, message: '', alert: false, level: 0, finalQuake: false,
     quake: null, bag: [], bagI: 0, rnd: Math.random, onTower: 0,
   };
   const blocks = [];
@@ -68,15 +77,24 @@ async function main() {
   let windStrength = 0, windAngle = 0;
   const viewer = new THREE.Vector3();
   const isVR = () => renderer.xr.isPresenting;
+  const L = () => LEVELS[state.lv];
 
   function refresh() {
     const next = state.bag[state.bagI] ? SHAPES[state.bag[state.bagI]].name : '';
-    board.draw({ ...state, next: state.left > 0 ? next : '', vr: isVR(), windText: windStrength > 0.05 ? `Wind ${['', 'breezy', 'gusty', 'stormy', 'wild'][Math.min(state.level, 4)] || 'wild'}` : '' });
+    const lvl = L();
+    board.draw({ ...state, next: state.left > 0 ? next : '', vr: isVR(), levelName: `${state.lv + 1}. ${lvl.name}`, tip: lvl.tip, targets: lvl.stars, timed: !!lvl.timed, hasNext: state.lv < LEVELS.length - 1,
+      windText: windStrength > 0.05 ? `Wind: ${windStrength < 0.4 ? 'breezy' : windStrength < 0.7 ? 'gusty' : 'stormy'}` : '' });
+    hud.level.textContent = `${state.lv + 1}. ${lvl.name}`;
     hud.height.textContent = `${state.height} cm`;
     hud.best.textContent = `${state.best} cm`;
-    hud.left.textContent = state.left;
+    hud.leftLabel.textContent = lvl.timed ? 'TIME' : 'BLOCKS LEFT';
+    hud.left.textContent = lvl.timed ? `${Math.ceil(Math.max(state.timeLeft, 0))}s` : state.left;
+    hud.target.textContent = lvl.stars.map((c, i) => `${'★'.repeat(i + 1)} ${c}`).join('  ');
+    $('endBtns').classList.toggle('hidden', !(state.mode === 'over' && !isVR()));
+    if (state.mode !== 'title' && !isVR()) $('turns').classList.toggle('hidden', state.mode === 'over');
+    $('nextLevel').classList.toggle('hidden', !(state.passed && state.lv < LEVELS.length - 1));
     hud.next.textContent = current ? SHAPES[current.key].name : '';
-    hud.msg.textContent = state.mode === 'over' ? `Final height ${state.height} cm${state.newBest ? ' · new best!' : ''} · click to build again` : state.message;
+    hud.msg.textContent = state.mode === 'over' ? `${state.height} cm · ${'★'.repeat(state.stars)}${'☆'.repeat(3 - state.stars)} · ${state.passed ? 'level passed!' : `${lvl.stars[0]} cm to pass`}` : state.message;
     hud.msg.style.color = state.alert ? '#ffd0c8' : '#ffffff';
   }
 
@@ -87,7 +105,7 @@ async function main() {
     scene.add(mesh);
     const body = phys.createRigidBody(RAPIER.RigidBodyDesc.kinematicPositionBased().setTranslation(pos.x, pos.y, pos.z).setRotation(quat).setCcdEnabled(true));
     const b = { key, mesh, body, state: 'dispenser', pts: hullPoints(key), color, size: 0, hand: null, offset: new THREE.Vector3(), rotOffset: new THREE.Quaternion() };
-    for (const cd of buildColliders(key)) {
+    for (const cd of buildColliders(key, L().friction ?? 0.9)) {
       cd.setActiveEvents(RAPIER.ActiveEvents.COLLISION_EVENTS);
       const c = phys.createCollider(cd, body);
       byCollider.set(c.handle, b);
@@ -107,6 +125,7 @@ async function main() {
 
   function spawnNext() {
     if (state.left <= 0) return;
+    if (state.bagI >= state.bag.length) state.bag.push(...makeBag(state.rnd, L().pool, 40).slice(1));
     const key = state.bag[state.bagI++];
     const q = new THREE.Quaternion();
     current = makeBlock(key, DISPENSER, q);
@@ -172,11 +191,18 @@ async function main() {
   }
 
   // -------------------------------------------------------------- game flow
-  function startGame() {
+  function startGame(lv = state.lv) {
     for (const b of [...blocks]) removeBlock(b);
     current = null;
-    Object.assign(state, { mode: 'play', phase: 'ready', left: BLOCKS_PER_GAME, placed: 0, height: 0, maxHeight: 0, newBest: false, message: '', alert: false, level: 0, quake: null, finalQuake: false, onTower: 0 });
-    state.bag = makeBag(state.rnd); state.bagI = 0;
+    state.lv = clamp(lv, 0, LEVELS.length - 1);
+    const lvl = L();
+    Object.assign(state, { mode: 'play', phase: 'ready', left: lvl.timed ? Infinity : lvl.blocks, placed: 0, height: 0, maxHeight: 0, newBest: false, message: '', alert: false, level: 0, quake: null, finalQuake: false, onTower: 0,
+      stars: 0, passed: false, timeLeft: lvl.timed || 0, spawnDelay: -1, measureT: 0, best: state.progress.best[state.lv] || 0 });
+    state.bag = makeBag(state.rnd, lvl.pool, (lvl.blocks || 60) + 2); state.bagI = 0;
+    setPlinth(lvl.plinth || PED.half);
+    quakeOffset.set(0, 0, 0); sound.setRumble(0);
+    placeBestFlag(); placeStarLines();
+    popups.spawn(`LEVEL ${state.lv + 1}`, new THREE.Vector3(PED.x, PED.top + 0.55, PED.z), viewer, { color: '#ffd36b', big: true, sub: lvl.name });
     windStrength = 0; sound.setWind(0);
     marker.visible = false;
     spawnNext();
@@ -184,11 +210,21 @@ async function main() {
 
   function endGame() {
     state.mode = 'over'; state.phase = 'done';
-    if (state.height > state.best) { state.best = state.height; state.newBest = true; localStorage.setItem(BEST_KEY, String(state.best)); placeBestFlag(); }
-    sound.fanfare();
+    if (current) { removeBlock(current); current = null; }
+    for (const h of hands) h.block = null;
+    desk.hand.block = null;
+    state.stars = starsFor(state.lv, state.height);
+    state.passed = state.stars > 0;
+    const p = state.progress;
+    if (state.height > (p.best[state.lv] || 0)) { p.best[state.lv] = state.height; state.newBest = state.height > 0; }
+    p.stars[state.lv] = Math.max(p.stars[state.lv] || 0, state.stars);
+    saveProgress(p);
+    state.best = p.best[state.lv] || 0; placeBestFlag();
+    state.message = '';
+    if (state.passed) sound.fanfare(); else sound.lost();
     const top = new THREE.Vector3(PED.x, PED.top + state.height / 100 + 0.15, PED.z);
     particles.emit(top, { n: 120, speed: 2.2, size: 0.05, up: 2, grav: 2, life: 2.6 });
-    popups.spawn(`${state.height} cm`, top.clone().add(new THREE.Vector3(0, 0.1, 0)), viewer, { color: '#ffd36b', big: true, sub: state.newBest ? 'NEW BEST!' : 'FINAL HEIGHT' });
+    popups.spawn(`${'★'.repeat(state.stars)}${'☆'.repeat(3 - state.stars)}`, top.clone().add(new THREE.Vector3(0, 0.1, 0)), viewer, { color: state.passed ? '#ffd36b' : '#cfd8e0', big: true, sub: `${state.height} cm${state.newBest ? ' · NEW BEST' : ''}` });
     refresh();
   }
 
@@ -200,7 +236,12 @@ async function main() {
     if (v && v.length() > 2) v.setLength(2);
     setDynamic(b, v);
     sound.drop();
-    if (b === current) { current = null; state.phase = 'settle'; state.phaseT = 0; state.calm = 0; state.message = ''; refresh(); }
+    if (b === current) {
+      current = null; state.message = '';
+      if (L().timed) { state.placed++; state.spawnDelay = 0.35; }
+      else { state.phase = 'settle'; state.phaseT = 0; state.calm = 0; }
+      refresh();
+    }
   }
 
   function evaluate() {
@@ -239,14 +280,30 @@ async function main() {
       return;
     }
     state.placed++;
-    if (state.left <= 0) startQuake(state.level + 1, true);
-    else if (state.placed % QUAKE_EVERY === 0) { state.level++; startQuake(state.level, false); }
+    const lvl = L();
+    if (state.left <= 0) { if (lvl.finalQuake === false) endGame(); else startQuake(state.level + 1, true); }
+    else if (lvl.quakeEvery && state.placed % lvl.quakeEvery === 0) { state.level++; startQuake(state.level, false); }
     else spawnNext();
   }
 
   function updateFlow(dt, t) {
     if (state.mode !== 'play') return;
     state.phaseT += dt;
+    if (L().timed && state.phase === 'ready') {
+      // against the clock: blocks keep coming and the height is checked as you go
+      state.timeLeft -= dt;
+      if (state.spawnDelay >= 0) { state.spawnDelay -= dt; if (state.spawnDelay < 0) spawnNext(); }
+      state.measureT -= dt;
+      if (state.measureT <= 0) { state.measureT = 0.5; evaluate(); }
+      if (Math.ceil(state.timeLeft) !== Math.ceil(state.timeLeft + dt)) { refresh(); if (state.timeLeft <= 5) sound.warn(); }
+      if (state.timeLeft <= 0) {
+        if (current && current.state === 'held') release(current, null);
+        if (current) { removeBlock(current); current = null; }
+        state.quake = { final: true };
+        state.phase = 'after-quake'; state.phaseT = 0; state.calm = 0; state.message = 'Time! Hold steady…'; state.alert = true;
+        refresh();
+      }
+    }
     if (state.phase === 'settle' || state.phase === 'after-quake') {
       state.calm = motion() < 0.04 ? state.calm + dt : 0;
       if (state.calm > 0.6 || state.phaseT > 6) afterSettled();
@@ -256,7 +313,7 @@ async function main() {
       let off = 0, offZ = 0, k = 0;
       if (tt > 0 && tt < q.dur) {
         k = Math.sin((tt / q.dur) * Math.PI);
-        const A = (0.004 + 0.002 * q.level) * k;
+        const A = (0.004 + 0.002 * (q.level + (L().quakeBoost || 0))) * k;
         off = Math.sin(tt * Math.PI * 2 * 5.5) * A + Math.sin(tt * Math.PI * 2 * 9.1) * A * 0.35;
         offZ = Math.sin(tt * Math.PI * 2 * 4.3 + 1) * A * 0.7;
         if (Math.random() < 0.3) for (const h of hands) h.source?.gamepad?.hapticActuators?.[0]?.pulse?.(0.2 + k * 0.5, 30);
@@ -267,7 +324,8 @@ async function main() {
       if (tt >= q.dur) { quakeOffset.set(0, 0, 0); sound.setRumble(0); state.phase = 'after-quake'; state.phaseT = 0; state.calm = 0; state.message = 'Hold steady…'; refresh(); }
     }
     // wind picks up after the first quake
-    const target = state.level >= 1 ? 0.25 + state.level * 0.22 : 0;
+    const lvl = L();
+    const target = state.mode !== 'play' || lvl.wind === 0 ? 0 : lvl.wind !== undefined ? lvl.wind + state.level * 0.12 : state.level >= 1 ? 0.25 + state.level * 0.2 : 0;
     windStrength += (target - windStrength) * clamp(dt * 0.5, 0, 1);
     windAngle += dt * 0.05;
     const gust = 0.55 + 0.45 * Math.sin(t * 0.8) * Math.sin(t * 0.31 + 1.3);
@@ -309,6 +367,24 @@ async function main() {
     bestLabel.userData.draw(`BEST ${state.best}`);
   }
   placeBestFlag();
+
+  // the star heights for this level, marked beside the ruler
+  const starLines = [0, 1, 2].map((i) => {
+    const g = new THREE.Group();
+    const line = new THREE.Mesh(new THREE.BoxGeometry(0.3, 0.006, 0.006), new THREE.MeshBasicMaterial({ color: ['#9fe0a8', '#7fd0ff', '#d9a8ff'][i], transparent: true, opacity: 0.8 }));
+    line.position.x = 0.15;
+    const lbl = labelSprite('', ['#9fe0a8', '#7fd0ff', '#d9a8ff'][i]); lbl.position.set(0.38, 0, 0); lbl.scale.set(0.15, 0.056, 1);
+    g.add(line, lbl); g.userData.lbl = lbl; scene.add(g);
+    return g;
+  });
+  function placeStarLines() {
+    L().stars.forEach((cm, i) => {
+      const g = starLines[i];
+      g.position.set(PED.x - 0.38, PED.top + cm / 100, PED.z - 0.34);
+      g.userData.lbl.userData.draw(`${'★'.repeat(i + 1)} ${cm}`);
+    });
+  }
+  placeStarLines();
 
   // -------------------------------------------------------------- wind streaks
   const STREAKS = 26;
@@ -402,15 +478,21 @@ async function main() {
     const h = { i, ctrl, grip, source: null, block: null, hist: [], vr: true, buttons: 0 };
     ctrl.addEventListener('connected', (e) => { h.source = e.data; });
     ctrl.addEventListener('disconnected', () => { h.source = null; });
-    const down = () => { h.buttons++; sound.start(); grabWith(h); };
+    const down = (kind) => { h.buttons++; sound.start(); grabWith(h, kind); };
     const up = () => { h.buttons = Math.max(0, h.buttons - 1); if (h.buttons === 0 && h.block) release(h.block, handVelocity(h)); };
-    ctrl.addEventListener('selectstart', down); ctrl.addEventListener('squeezestart', down);
+    ctrl.addEventListener('selectstart', () => down('trigger')); ctrl.addEventListener('squeezestart', () => down('grip'));
     ctrl.addEventListener('selectend', up); ctrl.addEventListener('squeezeend', up);
     return h;
   });
 
-  function grabWith(h) {
-    if (state.mode === 'over') { startGame(); return; }
+  // After a game: trigger = next level if you passed (otherwise try again), grip = try again.
+  function afterGameChoice(kind) {
+    if (kind === 'trigger' && state.passed && state.lv < LEVELS.length - 1) startGame(state.lv + 1);
+    else startGame(state.lv);
+  }
+
+  function grabWith(h, kind) {
+    if (state.mode === 'over') { afterGameChoice(kind); return; }
     if (state.mode !== 'play' || state.phase !== 'ready' || !current) return;
     const b = current;
     if (b.hand === h) return;
@@ -476,7 +558,7 @@ async function main() {
     if (isVR() || state.mode === 'title') return;
     sound.start();
     if (e.button === 2) { rotate('roll'); return; }
-    if (state.mode === 'over') { startGame(); return; }
+    if (state.mode === 'over') return;
     if (state.phase !== 'ready' || !current || current.state === 'held') return;
     setAim(e);
     desk.yaw = 0; desk.roll = 0; updateDeskQ();
@@ -514,9 +596,31 @@ async function main() {
 
   // -------------------------------------------------------------- HTML overlay
   const $ = (id) => document.getElementById(id);
-  const hud = { height: $('height'), best: $('best'), left: $('left'), next: $('next'), msg: $('msg') };
+  const hud = { level: $('level'), height: $('height'), best: $('best'), left: $('left'), leftLabel: $('leftLabel'), target: $('target'), next: $('next'), msg: $('msg') };
   const overlay = $('overlay');
-  $('playHere').addEventListener('click', () => { sound.start(); overlay.classList.add('hidden'); $('hud').classList.remove('hidden'); $('turns').classList.remove('hidden'); startGame(); });
+  // level picker on the menu
+  function drawLevels() {
+    const p = state.progress, open = unlockedUpTo(p);
+    if (state.lv > open) state.lv = open;
+    const box = $('levels'); box.innerHTML = '';
+    LEVELS.forEach((lvl, i) => {
+      const b = document.createElement('button');
+      const st = p.stars[i] || 0;
+      b.className = `lv${i === state.lv ? ' sel' : ''}`;
+      b.disabled = i > open;
+      b.innerHTML = `<b>${i + 1}</b><span>${i > open ? '🔒' : lvl.name}</span><em>${i > open ? '' : '★'.repeat(st) + '☆'.repeat(3 - st)}</em>`;
+      b.title = lvl.tip;
+      b.addEventListener('click', () => { state.lv = i; drawLevels(); });
+      box.appendChild(b);
+    });
+    const sel = LEVELS[state.lv];
+    $('lvTip').textContent = `${state.lv + 1}. ${sel.name}: ${sel.tip.replace(/[.!]$/, '')}. Reach ${sel.stars[0]} cm to pass.`;
+  }
+  function showMenu() { overlay.classList.remove('hidden'); $('hud').classList.add('hidden'); $('turns').classList.add('hidden'); $('endBtns').classList.add('hidden'); drawLevels(); }
+  $('playHere').addEventListener('click', () => { sound.start(); overlay.classList.add('hidden'); $('hud').classList.remove('hidden'); $('turns').classList.remove('hidden'); startGame(state.lv); });
+  $('retry').addEventListener('click', () => startGame(state.lv));
+  $('nextLevel').addEventListener('click', () => startGame(state.lv + 1));
+  $('allLevels').addEventListener('click', () => { state.mode = 'title'; showMenu(); });
   for (const [id, kind] of [['turnL', 'yaw-'], ['turnR', 'yaw+'], ['tip', 'roll']]) $(id).addEventListener('pointerdown', (e) => { e.stopPropagation(); rotate(kind); });
   const vrBtn = $('playVR');
   if (navigator.xr) {
@@ -531,11 +635,12 @@ async function main() {
       const session = await navigator.xr.requestSession('immersive-vr', { optionalFeatures: ['local-floor', 'bounded-floor'] });
       await renderer.xr.setSession(session);
       overlay.classList.add('hidden'); $('hud').classList.add('hidden'); $('turns').classList.add('hidden');
-      startGame();
-      session.addEventListener('end', () => { overlay.classList.remove('hidden'); state.mode = 'title'; refresh(); });
+      startGame(state.lv);
+      session.addEventListener('end', () => { state.mode = 'title'; showMenu(); refresh(); });
     } catch (err) { vrBtn.textContent = 'Could not start VR'; console.error(err); }
   });
   $('loading')?.remove();
+  drawLevels();
 
   window.addEventListener('resize', () => {
     camera.aspect = window.innerWidth / window.innerHeight; camera.updateProjectionMatrix();
@@ -573,7 +678,7 @@ async function main() {
 
   // Test hooks (used by automated checks; harmless in play).
   window.__game = {
-    state, blocks, hands, camera, startGame, wind,
+    state, blocks, hands, camera, startGame, wind, LEVELS, afterGameChoice,
     get current() { return current; },
     // Put the current block at a spot on the plinth (yaw in radians) and let go.
     place(x, y, z, yaw = 0, roll = 0) {

@@ -23,19 +23,24 @@ export class Board {
     const txt = (t, x, y, size, col = '#ffffff', align = 'left', weight = 800) => {
       g.font = `${weight} ${size}px "Trebuchet MS", "Segoe UI", sans-serif`; g.textAlign = align; g.fillStyle = col; g.fillText(t, x, y);
     };
-    txt('STACK-IT', W / 2, 96, 76, '#ffd36b', 'center', 900);
+    txt(s.levelName || 'STACK-IT', W / 2, 92, s.levelName && s.levelName.length > 16 ? 60 : 70, '#ffd36b', 'center', 900);
+    const stars = (n) => '★'.repeat(n) + '☆'.repeat(3 - n);
     if (s.mode === 'over') {
-      txt('FINAL HEIGHT', W / 2, 200, 48, '#cfe3ea', 'center');
-      txt(`${s.height} cm`, W / 2, 340, 140, '#ffffff', 'center', 900);
-      txt(s.newBest ? 'NEW BEST!' : `Best: ${s.best} cm`, W / 2, 430, 56, s.newBest ? '#ffd36b' : '#cfe3ea', 'center');
-      txt(`${s.onTower} blocks standing`, W / 2, 510, 46, '#cfe3ea', 'center');
-      txt(s.vr ? 'Pull a trigger to build again' : 'Click to build again', W / 2, 630, 48, '#9fe0a8', 'center');
+      txt(stars(s.stars), W / 2, 220, 120, s.passed ? '#ffd36b' : '#7d93b0', 'center', 900);
+      txt(`${s.height} cm`, W / 2, 335, 100, '#ffffff', 'center', 900);
+      txt(s.passed ? (s.newBest ? 'Level passed · new best!' : 'Level passed!') : `Not quite: ${s.targets[0]} cm to pass`, W / 2, 420, 50, s.passed ? '#9fe0a8' : '#ffb3a8', 'center');
+      txt(`Stars at ${s.targets.join(' / ')} cm  ·  best ${s.best} cm`, W / 2, 495, 40, '#cfe3ea', 'center');
+      if (s.vr) {
+        if (s.passed && s.hasNext) { txt('Trigger: next level', W / 2, 590, 46, '#9fe0a8', 'center'); txt('Grip: try again', W / 2, 650, 40, '#cfe3ea', 'center'); }
+        else txt('Pull a trigger to try again', W / 2, 620, 48, '#9fe0a8', 'center');
+      } else txt(s.passed && s.hasNext ? 'Next level or try again: buttons below' : 'Try again: button below', W / 2, 620, 42, '#9fe0a8', 'center');
     } else {
       txt('HEIGHT', 70, 190, 42, '#cfe3ea'); txt(`${s.height}`, 70, 310, 120, '#ffffff', 'left', 900); txt('cm', 70 + g.measureText(`${s.height}`).width + 14, 310, 50, '#cfe3ea');
-      txt('BEST', 640, 190, 42, '#cfe3ea'); txt(`${s.best} cm`, 640, 290, 72, '#ffd36b', 'left', 900);
-      txt(`Blocks left: ${s.left}`, 70, 400, 50);
-      txt(s.next ? `Next: ${s.next}` : '', 640, 400, 46, '#cfe3ea');
-      if (s.windText) txt(s.windText, 70, 480, 44, '#bfe6ff');
+      txt('STARS AT', 600, 180, 38, '#cfe3ea');
+      (s.targets || []).forEach((c, i) => txt(`${'★'.repeat(i + 1)} ${c} cm`, 600, 232 + i * 50, 42, s.height >= c ? '#ffd36b' : '#ffffff'));
+      txt(s.timed ? `Time: ${Math.ceil(Math.max(s.timeLeft, 0))}s` : `Blocks left: ${s.left}`, 70, 410, 50);
+      txt(s.next && !s.timed ? `Next: ${s.next}` : '', 600, 410, 42, '#cfe3ea');
+      txt(s.windText || (s.mode === 'play' ? s.tip || '' : ''), 70, 490, 40, '#bfe6ff');
       txt(s.message || '', W / 2, 620, 50, s.alert ? '#ffb3a8' : '#9fe0a8', 'center');
     }
     this.tex.needsUpdate = true;
