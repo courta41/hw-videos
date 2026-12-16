@@ -1,0 +1,732 @@
+{
+ "videos": [
+  {
+   "id": "dd1",
+   "title": "Only 2 titles are essential",
+   "series": "DOOMSDAY PREP · <b>1/6</b>",
+   "scenes": [
+    {
+     "kind": "title",
+     "acc": "doom",
+     "big": "2",
+     "sub": "MUST-WATCH TITLES",
+     "kick": "Before Doomsday",
+     "head": "Only 2 titles are <em>essential</em>",
+     "text": "Doomsday's co-director says you only need to watch *two* things first."
+    },
+    {
+     "kind": "list",
+     "acc": "blue",
+     "items": [
+      {
+       "t": "Avengers: Endgame",
+       "y": "2019",
+       "why": "Where the original team left off"
+      },
+      {
+       "t": "Loki (both seasons)",
+       "y": "2021–23",
+       "why": "How the multiverse broke open"
+      }
+     ],
+     "show": 1,
+     "active": 0,
+     "fresh": true,
+     "kick": "Must-watch 1",
+     "head": "Avengers: <em>Endgame</em>",
+     "text": "Number one: *Avengers: Endgame*. It's where the original team left off."
+    },
+    {
+     "kind": "list",
+     "acc": "multi",
+     "items": [
+      {
+       "t": "Avengers: Endgame",
+       "y": "2019",
+       "why": "Where the original team left off"
+      },
+      {
+       "t": "Loki (both seasons)",
+       "y": "2021–23",
+       "why": "How the multiverse broke open"
+      }
+     ],
+     "show": 2,
+     "active": 1,
+     "fresh": true,
+     "kick": "Must-watch 2",
+     "head": "<em>Loki</em>, both seasons",
+     "text": "Number two: *Loki*, both seasons. That's how the multiverse broke open."
+    },
+    {
+     "kind": "stack",
+     "acc": "gold",
+     "hot": true,
+     "items": [
+      "+ Multiverse of Madness",
+      "+ Thunderbolts*",
+      "+ The Fantastic Four: First Steps"
+     ],
+     "kick": "Bonus round",
+     "head": "Got <em>more time?</em>",
+     "text": "Got more time? Add these *three*, and you're fully caught up."
+    },
+    {
+     "kind": "date",
+     "acc": "doom",
+     "d": "16",
+     "m": "DEC",
+     "sub": "UK CINEMAS · US 18 DEC",
+     "kick": "Release",
+     "head": "Doomsday is <em>here</em>",
+     "text": "Doomsday is in UK cinemas from the *16th* of December.",
+     "say": "Doomsday is in UK cinemas from the sixteenth of December."
+    },
+    {
+     "kind": "title",
+     "acc": "doom",
+     "big": "2/6",
+     "sub": "THE FULL WATCH ORDER",
+     "kick": "Next",
+     "head": "Part 2: the <em>full order</em>",
+     "text": "Follow for part two: the *full* watch order."
+    }
+   ]
+  },
+  {
+   "id": "dd2",
+   "title": "The full road to Doomsday",
+   "series": "DOOMSDAY PREP · <b>2/6</b>",
+   "scenes": [
+    {
+     "kind": "title",
+     "acc": "doom",
+     "big": "10",
+     "sub": "IN RELEASE ORDER",
+     "kick": "The full road",
+     "head": "The <em>full</em> watch order",
+     "text": "Want the full picture? Here are *ten* titles, in order."
+    },
+    {
+     "kind": "list",
+     "acc": "blue",
+     "items": [
+      {
+       "t": "Avengers: Endgame",
+       "y": "2019"
+      },
+      {
+       "t": "Loki (seasons 1–2)",
+       "y": "2021"
+      },
+      {
+       "t": "Spider-Man: No Way Home",
+       "y": "2021"
+      },
+      {
+       "t": "Dr Strange: Multiverse of Madness",
+       "y": "2022"
+      },
+      {
+       "t": "Black Panther: Wakanda Forever",
+       "y": "2022"
+      },
+      {
+       "t": "Deadpool & Wolverine",
+       "y": "2024"
+      },
+      {
+       "t": "Captain America: Brave New World",
+       "y": "2025"
+      },
+      {
+       "t": "Thunderbolts*",
+       "y": "2025"
+      },
+      {
+       "t": "The Fantastic Four: First Steps",
+       "y": "2025"
+      },
+      {
+       "t": "Spider-Man: Brand New Day",
+       "y": "2026"
+      }
+     ],
+     "show": 2,
+     "active": 1,
+     "fresh": true,
+     "kick": "Titles 1–2",
+     "head": "Start with <em>the basics</em>",
+     "text": "Start with *Endgame*, then both seasons of Loki."
+    },
+    {
+     "kind": "list",
+     "acc": "multi",
+     "items": [
+      {
+       "t": "Avengers: Endgame",
+       "y": "2019"
+      },
+      {
+       "t": "Loki (seasons 1–2)",
+       "y": "2021"
+      },
+      {
+       "t": "Spider-Man: No Way Home",
+       "y": "2021"
+      },
+      {
+       "t": "Dr Strange: Multiverse of Madness",
+       "y": "2022"
+      },
+      {
+       "t": "Black Panther: Wakanda Forever",
+       "y": "2022"
+      },
+      {
+       "t": "Deadpool & Wolverine",
+       "y": "2024"
+      },
+      {
+       "t": "Captain America: Brave New World",
+       "y": "2025"
+      },
+      {
+       "t": "Thunderbolts*",
+       "y": "2025"
+      },
+      {
+       "t": "The Fantastic Four: First Steps",
+       "y": "2025"
+      },
+      {
+       "t": "Spider-Man: Brand New Day",
+       "y": "2026"
+      }
+     ],
+     "show": 4,
+     "active": 3,
+     "fresh": true,
+     "kick": "Titles 3–4",
+     "head": "The <em>multiverse</em> opens",
+     "text": "Then *No Way Home*, and Multiverse of Madness for the incursions."
+    },
+    {
+     "kind": "list",
+     "acc": "cyan",
+     "items": [
+      {
+       "t": "Avengers: Endgame",
+       "y": "2019"
+      },
+      {
+       "t": "Loki (seasons 1–2)",
+       "y": "2021"
+      },
+      {
+       "t": "Spider-Man: No Way Home",
+       "y": "2021"
+      },
+      {
+       "t": "Dr Strange: Multiverse of Madness",
+       "y": "2022"
+      },
+      {
+       "t": "Black Panther: Wakanda Forever",
+       "y": "2022"
+      },
+      {
+       "t": "Deadpool & Wolverine",
+       "y": "2024"
+      },
+      {
+       "t": "Captain America: Brave New World",
+       "y": "2025"
+      },
+      {
+       "t": "Thunderbolts*",
+       "y": "2025"
+      },
+      {
+       "t": "The Fantastic Four: First Steps",
+       "y": "2025"
+      },
+      {
+       "t": "Spider-Man: Brand New Day",
+       "y": "2026"
+      }
+     ],
+     "show": 6,
+     "active": 5,
+     "fresh": true,
+     "kick": "Titles 5–6",
+     "head": "New <em>worlds</em>",
+     "text": "Next, *Wakanda Forever*, then Deadpool and Wolverine."
+    },
+    {
+     "kind": "list",
+     "acc": "red",
+     "items": [
+      {
+       "t": "Avengers: Endgame",
+       "y": "2019"
+      },
+      {
+       "t": "Loki (seasons 1–2)",
+       "y": "2021"
+      },
+      {
+       "t": "Spider-Man: No Way Home",
+       "y": "2021"
+      },
+      {
+       "t": "Dr Strange: Multiverse of Madness",
+       "y": "2022"
+      },
+      {
+       "t": "Black Panther: Wakanda Forever",
+       "y": "2022"
+      },
+      {
+       "t": "Deadpool & Wolverine",
+       "y": "2024"
+      },
+      {
+       "t": "Captain America: Brave New World",
+       "y": "2025"
+      },
+      {
+       "t": "Thunderbolts*",
+       "y": "2025"
+      },
+      {
+       "t": "The Fantastic Four: First Steps",
+       "y": "2025"
+      },
+      {
+       "t": "Spider-Man: Brand New Day",
+       "y": "2026"
+      }
+     ],
+     "show": 8,
+     "active": 7,
+     "fresh": true,
+     "kick": "Titles 7–8",
+     "head": "The new <em>teams</em>",
+     "text": "Then *Brave New World*, and Thunderbolts."
+    },
+    {
+     "kind": "list",
+     "acc": "gold",
+     "items": [
+      {
+       "t": "Avengers: Endgame",
+       "y": "2019"
+      },
+      {
+       "t": "Loki (seasons 1–2)",
+       "y": "2021"
+      },
+      {
+       "t": "Spider-Man: No Way Home",
+       "y": "2021"
+      },
+      {
+       "t": "Dr Strange: Multiverse of Madness",
+       "y": "2022"
+      },
+      {
+       "t": "Black Panther: Wakanda Forever",
+       "y": "2022"
+      },
+      {
+       "t": "Deadpool & Wolverine",
+       "y": "2024"
+      },
+      {
+       "t": "Captain America: Brave New World",
+       "y": "2025"
+      },
+      {
+       "t": "Thunderbolts*",
+       "y": "2025"
+      },
+      {
+       "t": "The Fantastic Four: First Steps",
+       "y": "2025"
+      },
+      {
+       "t": "Spider-Man: Brand New Day",
+       "y": "2026"
+      }
+     ],
+     "show": 10,
+     "active": 9,
+     "fresh": true,
+     "kick": "Titles 9–10",
+     "head": "The <em>final</em> two",
+     "text": "Finish with *The Fantastic Four*, and Spider-Man: Brand New Day."
+    },
+    {
+     "kind": "list",
+     "acc": "doom",
+     "items": [
+      {
+       "t": "Avengers: Endgame",
+       "y": "2019",
+       "tag": "MUST"
+      },
+      {
+       "t": "Loki (seasons 1–2)",
+       "y": "2021",
+       "tag": "MUST"
+      },
+      {
+       "t": "Spider-Man: No Way Home",
+       "y": "2021"
+      },
+      {
+       "t": "Dr Strange: Multiverse of Madness",
+       "y": "2022"
+      },
+      {
+       "t": "Black Panther: Wakanda Forever",
+       "y": "2022"
+      },
+      {
+       "t": "Deadpool & Wolverine",
+       "y": "2024"
+      },
+      {
+       "t": "Captain America: Brave New World",
+       "y": "2025"
+      },
+      {
+       "t": "Thunderbolts*",
+       "y": "2025"
+      },
+      {
+       "t": "The Fantastic Four: First Steps",
+       "y": "2025"
+      },
+      {
+       "t": "Spider-Man: Brand New Day",
+       "y": "2026"
+      }
+     ],
+     "show": 10,
+     "active": -1,
+     "kick": "Short on time?",
+     "head": "Just the <em>must-watches</em>",
+     "text": "Short on time? *Endgame* and Loki are the must-watches."
+    },
+    {
+     "kind": "title",
+     "acc": "doom",
+     "big": "3/6",
+     "sub": "ENDGAME IN 60 SECONDS",
+     "kick": "Next",
+     "head": "Part 3: <em>Endgame</em> recap",
+     "text": "Follow for part three: *Endgame* in sixty seconds.",
+     "say": "Follow for part three: Endgame in sixty seconds."
+    }
+   ]
+  },
+  {
+   "id": "dd3",
+   "title": "Endgame in 60 seconds",
+   "series": "DOOMSDAY PREP · <b>3/6</b>",
+   "scenes": [
+    {
+     "kind": "gems",
+     "acc": "gold",
+     "at": 99,
+     "kick": "Recap 1",
+     "head": "<em>Endgame</em> in 60 seconds",
+     "text": "Before Doomsday, here's where *Endgame* left the Avengers."
+    },
+    {
+     "kind": "dust",
+     "acc": "red",
+     "kick": "Infinity War",
+     "head": "Half of all life, <em>gone</em>",
+     "text": "Thanos had snapped away *half* of all life in the universe."
+    },
+    {
+     "kind": "dust",
+     "acc": "blue",
+     "reverse": true,
+     "big": "5 YEARS",
+     "kick": "The time heist",
+     "head": "Five years <em>later</em>",
+     "text": "Five years later, the Avengers pulled off a *time heist*."
+    },
+    {
+     "kind": "dust",
+     "acc": "cyan",
+     "reverse": true,
+     "kick": "The return",
+     "head": "Everyone <em>comes back</em>",
+     "text": "They got the stones back, and brought *everyone* home."
+    },
+    {
+     "kind": "gems",
+     "acc": "red",
+     "at": 1.2,
+     "kick": "The final battle",
+     "head": "Tony's <em>last snap</em>",
+     "text": "Tony Stark snapped Thanos away, and it *cost* him his life."
+    },
+    {
+     "kind": "pass",
+     "acc": "blue",
+     "a": "STEVE",
+     "b": "SAM",
+     "kick": "The shield",
+     "head": "A new <em>Captain America</em>",
+     "text": "Steve stayed in the past, and handed the shield to *Sam Wilson*."
+    },
+    {
+     "kind": "doom",
+     "acc": "doom",
+     "big": "DOOM",
+     "kick": "Doomsday",
+     "head": "A <em>familiar face</em>",
+     "text": "Now Robert Downey Junior is back, as *Doctor Doom*."
+    },
+    {
+     "kind": "title",
+     "acc": "multi",
+     "big": "4/6",
+     "sub": "THE MULTIVERSE EXPLAINED",
+     "kick": "Next",
+     "head": "Part 4: the <em>multiverse</em>",
+     "text": "Follow for part four: the *multiverse*, explained."
+    }
+   ]
+  },
+  {
+   "id": "dd4",
+   "title": "The multiverse, explained",
+   "series": "DOOMSDAY PREP · <b>4/6</b>",
+   "scenes": [
+    {
+     "kind": "branches",
+     "acc": "multi",
+     "kick": "Recap 2",
+     "head": "The multiverse, <em>explained</em>",
+     "text": "Doomsday is a *multiverse* story. Here's how it broke open."
+    },
+    {
+     "kind": "branches",
+     "acc": "cyan",
+     "kick": "Loki",
+     "head": "One timeline, <em>shattered</em>",
+     "text": "In Loki, the single timeline split into *countless* universes."
+    },
+    {
+     "kind": "throne",
+     "acc": "doom",
+     "kick": "Loki season 2",
+     "head": "Loki's <em>sacrifice</em>",
+     "text": "Loki now sits at the centre, holding the *branches* together."
+    },
+    {
+     "kind": "incursion",
+     "acc": "red",
+     "at": 99,
+     "a": "UNIVERSE A",
+     "b": "UNIVERSE B",
+     "kick": "Multiverse of Madness",
+     "head": "The real <em>threat</em>",
+     "text": "Multiverse of Madness named the danger: an *incursion*."
+    },
+    {
+     "kind": "incursion",
+     "acc": "red",
+     "at": 0.7,
+     "big": "BOTH GONE",
+     "kick": "Incursion",
+     "head": "Two worlds <em>collide</em>",
+     "text": "Two universes collide, and *both* are destroyed."
+    },
+    {
+     "kind": "earths",
+     "acc": "gold",
+     "a": "MAIN MCU",
+     "b": "EARTH-10005",
+     "ship": "left",
+     "kick": "Deadpool & Wolverine",
+     "head": "Saved from <em>erasing</em>",
+     "text": "And Deadpool and Wolverine stopped *Earth-10005* being erased.",
+     "say": "And Deadpool and Wolverine stopped Earth ten thousand and five being erased."
+    },
+    {
+     "kind": "title",
+     "acc": "red",
+     "big": "5/6",
+     "sub": "THE NEW AVENGERS",
+     "kick": "Next",
+     "head": "Part 5: the <em>New Avengers</em>",
+     "text": "Follow for part five: the *New Avengers*."
+    }
+   ]
+  },
+  {
+   "id": "dd5",
+   "title": "Who are the Avengers now?",
+   "series": "DOOMSDAY PREP · <b>5/6</b>",
+   "scenes": [
+    {
+     "kind": "pass",
+     "acc": "blue",
+     "a": "STEVE",
+     "b": "SAM",
+     "kick": "Recap 3",
+     "head": "Who are the <em>Avengers</em> now?",
+     "text": "Sam Wilson is Captain America now. But the Avengers are *gone*."
+    },
+    {
+     "kind": "portal",
+     "acc": "multi",
+     "tag": "\"THE OTHERS\"",
+     "kick": "Brave New World",
+     "head": "A <em>warning</em>",
+     "text": "Brave New World ends with a warning: this isn't the *only* world."
+    },
+    {
+     "kind": "stack",
+     "acc": "red",
+     "items": [
+      "Yelena",
+      "Bucky",
+      "Red Guardian",
+      "Ghost",
+      "John Walker",
+      "Bob"
+     ],
+     "kick": "Thunderbolts*",
+     "head": "A team of <em>misfits</em>",
+     "text": "Then a team of misfits saved New York, in *Thunderbolts*."
+    },
+    {
+     "kind": "stack",
+     "acc": "red",
+     "hot": true,
+     "items": [
+      "Thunderbolts*",
+      "↓",
+      "THE NEW AVENGERS"
+     ],
+     "kick": "Rebranded",
+     "head": "The <em>New Avengers</em>",
+     "text": "The world was told they're the *New Avengers*."
+    },
+    {
+     "kind": "versus",
+     "acc": "gold",
+     "a": "SAM'S\nAVENGERS",
+     "b": "NEW\nAVENGERS",
+     "kick": "Post-credits",
+     "head": "<em>14 months</em> later",
+     "text": "Fourteen months later, Sam is fighting them over the *name*."
+    },
+    {
+     "kind": "earths",
+     "acc": "cyan",
+     "a": "EARTH-828",
+     "b": "MCU EARTH",
+     "ship": "right",
+     "kick": "Then…",
+     "head": "A ship <em>arrives</em>",
+     "text": "Then a ship with a *4* on it arrives from another universe.",
+     "say": "Then a ship with a four on it arrives from another universe."
+    },
+    {
+     "kind": "title",
+     "acc": "cyan",
+     "big": "6/6",
+     "sub": "FANTASTIC FOUR + DOOM",
+     "kick": "Next",
+     "head": "Part 6: <em>Doom</em>",
+     "text": "Follow for part six: the *Fantastic Four*, and Doom."
+    }
+   ]
+  },
+  {
+   "id": "dd6",
+   "title": "The Fantastic Four and Doom",
+   "series": "DOOMSDAY PREP · <b>6/6</b>",
+   "scenes": [
+    {
+     "kind": "title",
+     "acc": "cyan",
+     "big": "828",
+     "sub": "EARTH-828",
+     "kick": "Recap 4",
+     "head": "Meet the <em>Fantastic Four</em>",
+     "text": "The Fantastic Four live on *Earth-828*, a different universe.",
+     "say": "The Fantastic Four live on Earth eight two eight, a different universe."
+    },
+    {
+     "kind": "devourer",
+     "acc": "multi",
+     "a": "EARTH-828",
+     "kick": "First Steps",
+     "head": "<em>Galactus</em> arrives",
+     "text": "Galactus came to devour their planet, and wanted baby *Franklin*."
+    },
+    {
+     "kind": "stack",
+     "acc": "cyan",
+     "hot": true,
+     "items": [
+      "Reed",
+      "Sue",
+      "Ben",
+      "Johnny",
+      "+ baby Franklin"
+     ],
+     "kick": "Family first",
+     "head": "They <em>refused</em>",
+     "text": "The family refused, and stopped him *together*."
+    },
+    {
+     "kind": "portal",
+     "acc": "doom",
+     "tag": "4 YEARS LATER",
+     "kick": "Mid-credits scene",
+     "head": "A <em>visitor</em>",
+     "text": "Four years later, a cloaked figure visits *Franklin*."
+    },
+    {
+     "kind": "doom",
+     "acc": "doom",
+     "big": "DOOM",
+     "kick": "The mask",
+     "head": "A <em>green cloak</em>",
+     "text": "He's holding a mask. That's *Doctor Doom*."
+    },
+    {
+     "kind": "date",
+     "acc": "doom",
+     "d": "16",
+     "m": "DEC",
+     "sub": "UK CINEMAS · US 18 DEC",
+     "kick": "Avengers: Doomsday",
+     "head": "Doom vs <em>everyone</em>",
+     "text": "See it all collide in *Avengers: Doomsday*."
+    },
+    {
+     "kind": "title",
+     "acc": "doom",
+     "big": "6/6",
+     "sub": "SERIES COMPLETE",
+     "kick": "That's the series",
+     "head": "You're <em>ready</em>",
+     "text": "You're ready. Follow for more *Doomsday*."
+    }
+   ]
+  }
+ ]
+}

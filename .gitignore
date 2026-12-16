@@ -9,3 +9,4 @@ studio/voices/
 daily/*/voice/
 daily/*/*.log
 daily/*/renders/*.log
+doomsday/renders/
