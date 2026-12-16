@@ -87,6 +87,15 @@
  ],
  "problems": [
   {
+   "text": "Glass body: the liver is still a smooth pink blob (the brain now has folds); give it a liver shape in stage_body.html",
+   "severity": "note",
+   "skill": "create",
+   "opened": "2026-12-16T05:38:51Z",
+   "seen": "2026-12-16T05:38:51Z",
+   "status": "open",
+   "count": 1
+  },
+  {
    "text": "No publish report for 14 Dec: batch looks unposted",
    "severity": "fix",
    "skill": "publish",
@@ -538,6 +547,11 @@
   }
  ],
  "log": [
+  {
+   "t": "2026-12-16T05:38:51Z",
+   "skill": "create",
+   "text": "problem (note): Glass body: the liver is still a smooth pink blob (the brain now has folds); give it a liver shape in stage_body.html"
+  },
   {
    "t": "2026-12-16T05:35:52Z",
    "skill": "review",
@@ -1532,11 +1546,6 @@
    "t": "2026-12-03T11:32:22Z",
    "skill": "create",
    "text": "done: 10/10 rendered · ElevenLabs voice (designed H&W voices), no Kokoro fallback"
-  },
-  {
-   "t": "2026-12-03T11:20:21Z",
-   "skill": "create",
-   "text": "running: ElevenLabs voiceover: 60 lines (voices designed + saved)"
   }
  ],
  "day": "2026-12-16",
@@ -1545,5 +1554,5 @@
   "finished": null,
   "summary": ""
  },
- "updated": "2026-12-16T05:35:52Z"
+ "updated": "2026-12-16T05:38:51Z"
 }
