@@ -77,3 +77,6 @@
 - Batch (3 body + 1 money, per the playbook mix): 12:15 glass/liver (14 units a week = about 6 pints, spread over 3+ days, drink-free days; NHS), 15:15 airway cough timeline (3 to 4 weeks; GP after 3 weeks; NHS), 18:15 money (100-envelope challenge £5,050; 50 envelopes £1,275), 20:15 gut fluids (6 to 8 glasses; tea and coffee count; NHS). Series Parts 10-12.
 - ElevenLabs: one whole video, the 12:15 health video (glass hook). Budget 331 (9,204 left, 27.7 days); spent 183 credits on 4 lines (flow NOxrtvu8CAjXQjHIDrKb); the follow line "Follow for one body fact a day." was downloaded from the 15 Dec generation into the health voice cache for free. The other three videos use the backup voice throughout. Tomorrow: give ElevenLabs to the money video.
 - Pre-QA fixes: the cough video was 12.5 s (one line lengthened with NHS wording, now 13.3 s); the liver hook used the head shot and opened on the brain, now focus on the liver. QA 4/4 pass. The liver is still a smooth pink blob (note logged).
+
+## 2026-12-16 (owner)
+- Owner stopped the daily run: the content is not bringing followers (1 follower after 3.7K views). Both 05:10 scheduled tasks are paused (not deleted). Today's 16 Dec batch is still in Drive if wanted.

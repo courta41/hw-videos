@@ -400,6 +400,12 @@
  ],
  "notifications": [
   {
+   "t": "2026-12-16T07:07:29Z",
+   "text": "Daily run paused by the owner on 16 Dec: no followers from the content. Both scheduled runs are off.",
+   "severity": "info",
+   "link": null
+  },
+  {
    "t": "2026-12-16T06:07:57Z",
    "text": "16 Dec: 4 videos ready. Open the H&W Publisher chat and type publish",
    "severity": "action",
@@ -1564,5 +1570,5 @@
   "finished": "2026-12-16T06:07:57Z",
   "summary": "4 videos in Drive (3 body, 1 money). 12:15 fully in ElevenLabs (183 credits). Followers 1."
  },
- "updated": "2026-12-16T06:07:57Z"
+ "updated": "2026-12-16T07:07:29Z"
 }
