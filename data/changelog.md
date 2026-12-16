@@ -80,3 +80,6 @@
 
 ## 2026-12-16 (owner)
 - Owner stopped the daily run: the content is not bringing followers (1 follower after 3.7K views). Both 05:10 scheduled tasks are paused (not deleted). Today's 16 Dec batch is still in Drive if wanted.
+
+## 2026-12-16 — Doomsday Prep series scheduled
+- 6 videos + schedule_final.json in Drive H&W Daily/2026-12-16-doomsday (1OUvMKoyfS0LUwwcgqbNqqnXbZ9mwxu5M). Slots: 16 Dec 14:00/18:00/21:00, 17 Dec 13:00/17:00/20:00. Owner runs the H&W Publisher pointing at that folder.
