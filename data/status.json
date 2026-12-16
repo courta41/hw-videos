@@ -29,14 +29,14 @@
    "updated": "2026-12-16T05:12:37Z"
   },
   "create": {
-   "state": "running",
-   "summary": "4 scripts written; ElevenLabs for the 12:15 video, rendering",
-   "updated": "2026-12-16T05:12:37Z"
+   "state": "done",
+   "summary": "4/4 rendered (12:15 in ElevenLabs, rest backup voice)",
+   "updated": "2026-12-16T05:35:52Z"
   },
   "review": {
-   "state": "waiting",
-   "summary": "",
-   "updated": "2026-12-16T05:11:01Z"
+   "state": "running",
+   "summary": "QA on 4 videos",
+   "updated": "2026-12-16T05:35:52Z"
   },
   "edit": {
    "state": "waiting",
@@ -63,26 +63,26 @@
   {
    "id": "2026-12-16_h22",
    "theme": "health",
-   "stage": "brief",
-   "updated": "2026-12-16T05:12:37Z"
+   "stage": "rendered",
+   "updated": "2026-12-16T05:35:52Z"
   },
   {
    "id": "2026-12-16_h23",
    "theme": "health",
-   "stage": "brief",
-   "updated": "2026-12-16T05:12:37Z"
+   "stage": "rendered",
+   "updated": "2026-12-16T05:35:52Z"
   },
   {
    "id": "2026-12-16_w21",
    "theme": "wealth",
-   "stage": "brief",
-   "updated": "2026-12-16T05:12:37Z"
+   "stage": "rendered",
+   "updated": "2026-12-16T05:35:52Z"
   },
   {
    "id": "2026-12-16_h24",
    "theme": "health",
-   "stage": "brief",
-   "updated": "2026-12-16T05:12:37Z"
+   "stage": "rendered",
+   "updated": "2026-12-16T05:35:52Z"
   }
  ],
  "problems": [
@@ -520,7 +520,7 @@
   },
   {
    "t": "2026-12-03T11:39:11Z",
-   "text": "Batch 2026-12-03b (10 videos) is in Drive \u2192 H&W Daily/2026-12-03b",
+   "text": "Batch 2026-12-03b (10 videos) is in Drive → H&W Daily/2026-12-03b",
    "severity": "info",
    "link": "https://drive.google.com/drive/folders/1DUNIlAXvoAsMJnOs-ILSX9ckNA49heuC"
   },
@@ -538,6 +538,16 @@
   }
  ],
  "log": [
+  {
+   "t": "2026-12-16T05:35:52Z",
+   "skill": "review",
+   "text": "running: QA on 4 videos"
+  },
+  {
+   "t": "2026-12-16T05:35:52Z",
+   "skill": "create",
+   "text": "done: 4/4 rendered (12:15 in ElevenLabs, rest backup voice)"
+  },
   {
    "t": "2026-12-16T05:12:37Z",
    "skill": "create",
@@ -641,12 +651,12 @@
   {
    "t": "2026-12-15T05:49:57Z",
    "skill": "edit",
-   "text": "[old duplicate run] done: 1 fixed \u00b7 0 dropped"
+   "text": "[old duplicate run] done: 1 fixed · 0 dropped"
   },
   {
    "t": "2026-12-15T05:49:57Z",
    "skill": "review",
-   "text": "[old duplicate run] done: 4/4 reviewed \u00b7 3 pass, 1 fix (title wrap)"
+   "text": "[old duplicate run] done: 4/4 reviewed · 3 pass, 1 fix (title wrap)"
   },
   {
    "t": "2026-12-15T05:34:14Z",
@@ -686,7 +696,7 @@
   {
    "t": "2026-12-15T05:12:42Z",
    "skill": "research",
-   "text": "[old duplicate run] done: 4 briefs (2 health, 2 wealth) \u00b7 top product: humidifier (future pick)"
+   "text": "[old duplicate run] done: 4 briefs (2 health, 2 wealth) · top product: humidifier (future pick)"
   },
   {
    "t": "2026-12-15T05:12:22Z",
@@ -696,7 +706,7 @@
   {
    "t": "2026-12-15T05:12:22Z",
    "skill": "analytics",
-   "text": "[old duplicate run] done: no data yet (Drive unavailable) \u00b7 followers 0 last known"
+   "text": "[old duplicate run] done: no data yet (Drive unavailable) · followers 0 last known"
   },
   {
    "t": "2026-12-15T05:11:59Z",
@@ -706,7 +716,7 @@
   {
    "t": "2026-12-15T05:11:59Z",
    "skill": "research",
-   "text": "done: 4 briefs: eye dry heating, 52-week \u00a31,378, glass brain sleep, 50/30/20 \u00a34,800"
+   "text": "done: 4 briefs: eye dry heating, 52-week £1,378, glass brain sleep, 50/30/20 £4,800"
   },
   {
    "t": "2026-12-15T05:11:59Z",
@@ -796,7 +806,7 @@
   {
    "t": "2026-12-14T05:13:22Z",
    "skill": "research",
-   "text": "[old duplicate run] done: 4 briefs \u00b7 vitamin D (skin), Marriage Allowance, cough (airway timeline), Warm Home Discount"
+   "text": "[old duplicate run] done: 4 briefs · vitamin D (skin), Marriage Allowance, cough (airway timeline), Warm Home Discount"
   },
   {
    "t": "2026-12-14T05:12:17Z",
@@ -806,7 +816,7 @@
   {
    "t": "2026-12-14T05:12:17Z",
    "skill": "research",
-   "text": "done: 4 briefs: airway cold timeline, lunch \u00a3910, skin handwashing, subscriptions \u00a3311.64"
+   "text": "done: 4 briefs: airway cold timeline, lunch £910, skin handwashing, subscriptions £311.64"
   },
   {
    "t": "2026-12-14T05:12:17Z",
@@ -926,7 +936,7 @@
   {
    "t": "2026-12-09T05:12:18Z",
    "skill": "research",
-   "text": "[old duplicate run] done: 4 briefs \u00b7 alcohol units (glass), social tariffs, fibre (gut), subscriptions"
+   "text": "[old duplicate run] done: 4 briefs · alcohol units (glass), social tariffs, fibre (gut), subscriptions"
   },
   {
    "t": "2026-12-09T05:12:15Z",
@@ -1021,12 +1031,12 @@
   {
    "t": "2026-12-08T05:11:39Z",
    "skill": "research",
-   "text": "done: 3 new (3D eye, 2 stick) + 1 backlog \u00b7 styles body/stick/mascot/stick"
+   "text": "done: 3 new (3D eye, 2 stick) + 1 backlog · styles body/stick/mascot/stick"
   },
   {
    "t": "2026-12-08T05:11:39Z",
    "skill": "analytics",
-   "text": "done: 7 Dec: 4/4 scheduled \u00b7 no stats since 4 Dec"
+   "text": "done: 7 Dec: 4/4 scheduled · no stats since 4 Dec"
   },
   {
    "t": "2026-12-08T05:10:46Z",
@@ -1091,7 +1101,7 @@
   {
    "t": "2026-12-07T05:13:43Z",
    "skill": "research",
-   "text": "done: 4 briefs (4/day) \u00b7 body eye/stick/mascot/stick \u00b7 2 series Part 3s \u00b7 product research thin"
+   "text": "done: 4 briefs (4/day) · body eye/stick/mascot/stick · 2 series Part 3s · product research thin"
   },
   {
    "t": "2026-12-07T05:11:45Z",
@@ -1136,7 +1146,7 @@
   {
    "t": "2026-12-07T05:10:48Z",
    "skill": "analytics",
-   "text": "done: 6 Dec: 4/4 scheduled \u00b7 no new stats since 4 Dec (0 followers)"
+   "text": "done: 6 Dec: 4/4 scheduled · no new stats since 4 Dec (0 followers)"
   },
   {
    "t": "2026-12-07T05:10:33Z",
@@ -1201,7 +1211,7 @@
   {
    "t": "2026-12-06T05:26:31Z",
    "skill": "edit",
-   "text": "done: 2 fixed in 1 loop (h13 +1 scene \u2192 15.5s, w13 label) \u00b7 0 dropped \u00b7 4/4 pass"
+   "text": "done: 2 fixed in 1 loop (h13 +1 scene → 15.5s, w13 label) · 0 dropped · 4/4 pass"
   },
   {
    "t": "2026-12-06T05:24:16Z",
@@ -1211,7 +1221,7 @@
   {
    "t": "2026-12-06T05:24:16Z",
    "skill": "review",
-   "text": "done: 4/4 sheets viewed \u00b7 2 pass first time (incl. first 3D video) \u00b7 2 fix (h13 length, w13 label)"
+   "text": "done: 4/4 sheets viewed · 2 pass first time (incl. first 3D video) · 2 fix (h13 length, w13 label)"
   },
   {
    "t": "2026-12-06T05:22:10Z",
@@ -1231,7 +1241,7 @@
   {
    "t": "2026-12-06T05:19:48Z",
    "skill": "create",
-   "text": "done: 4/4 rendered \u00b7 Kokoro fallback voice (no ElevenLabs) \u00b7 12.4-17.9s (h13 too short, to edit)"
+   "text": "done: 4/4 rendered · Kokoro fallback voice (no ElevenLabs) · 12.4-17.9s (h13 too short, to edit)"
   },
   {
    "t": "2026-12-06T05:13:07Z",
@@ -1241,7 +1251,7 @@
   {
    "t": "2026-12-06T05:13:02Z",
    "skill": "research",
-   "text": "done: 4 briefs (4/day) \u00b7 NHS services P3, Money missing P3, first 3D body video (quit smoking timeline), 100 envelope challenge \u00b7 product research thin (no Dec 2026 UK data)"
+   "text": "done: 4 briefs (4/day) · NHS services P3, Money missing P3, first 3D body video (quit smoking timeline), 100 envelope challenge · product research thin (no Dec 2026 UK data)"
   },
   {
    "t": "2026-12-06T05:12:12Z",
@@ -1251,7 +1261,7 @@
   {
    "t": "2026-12-06T05:11:44Z",
    "skill": "research",
-   "text": "done: 4 briefs: 1 new 3D (stop smoking timeline) + 3 backlog \u00b7 styles body/stick/mascot/stick"
+   "text": "done: 4 briefs: 1 new 3D (stop smoking timeline) + 3 backlog · styles body/stick/mascot/stick"
   },
   {
    "t": "2026-12-06T05:11:44Z",
@@ -1276,7 +1286,7 @@
   {
    "t": "2026-12-06T05:11:01Z",
    "skill": "analytics",
-   "text": "error: no new data: Drive unavailable \u00b7 last known 0 followers (5 Dec) \u00b7 projection 0 by day 7, low confidence"
+   "text": "error: no new data: Drive unavailable · last known 0 followers (5 Dec) · projection 0 by day 7, low confidence"
   },
   {
    "t": "2026-12-06T05:11:01Z",
@@ -1341,12 +1351,12 @@
   {
    "t": "2026-12-05T05:22:04Z",
    "skill": "edit",
-   "text": "done: h11 label shortened, w11 subtitle '1st', qa.py GOV.UK word \u00b7 4/4 pass after 1 loop"
+   "text": "done: h11 label shortened, w11 subtitle '1st', qa.py GOV.UK word · 4/4 pass after 1 loop"
   },
   {
    "t": "2026-12-05T05:22:04Z",
    "skill": "review",
-   "text": "done: 4/4 sheets viewed \u00b7 1 pass first time \u00b7 3 fix (label off screen, 2 checker false alarms)"
+   "text": "done: 4/4 sheets viewed · 1 pass first time · 3 fix (label off screen, 2 checker false alarms)"
   },
   {
    "t": "2026-12-05T05:17:57Z",
@@ -1356,7 +1366,7 @@
   {
    "t": "2026-12-05T05:17:57Z",
    "skill": "create",
-   "text": "done: 4/4 rendered \u00b7 ElevenLabs voices \u00b7 15.9-19.1s (shorter-cut experiment)"
+   "text": "done: 4/4 rendered · ElevenLabs voices · 15.9-19.1s (shorter-cut experiment)"
   },
   {
    "t": "2026-12-05T05:12:30Z",
@@ -1366,7 +1376,7 @@
   {
    "t": "2026-12-05T05:12:30Z",
    "skill": "research",
-   "text": "done: 4 briefs (posting cut to 4/day) \u00b7 series: NHS services P2, Money missing P2 \u00b7 1p challenge follows best post"
+   "text": "done: 4 briefs (posting cut to 4/day) · series: NHS services P2, Money missing P2 · 1p challenge follows best post"
   },
   {
    "t": "2026-12-05T05:11:30Z",
@@ -1386,7 +1396,7 @@
   {
    "t": "2026-12-05T05:11:30Z",
    "skill": "analytics",
-   "text": "done: 0 followers \u00b7 ~2,700 views on first 6 posts, drop at 0:01, later posts throttled \u00b7 best: 52 week challenge"
+   "text": "done: 0 followers · ~2,700 views on first 6 posts, drop at 0:01, later posts throttled · best: 52 week challenge"
   },
   {
    "t": "2026-12-05T05:10:39Z",
@@ -1441,7 +1451,7 @@
   {
    "t": "2026-12-04T05:13:38Z",
    "skill": "research",
-   "text": "done: 10 briefs, all value 5/5 with official sources \u00b7 news hook: price cap +26% from 1 Jan \u00b7 3 new series"
+   "text": "done: 10 briefs, all value 5/5 with official sources · news hook: price cap +26% from 1 Jan · 3 new series"
   },
   {
    "t": "2026-12-04T05:11:54Z",
@@ -1501,12 +1511,12 @@
   {
    "t": "2026-12-03T11:37:50Z",
    "skill": "edit",
-   "text": "done: 3 fixed (w3 trimmed, w5 set+overlay, qa.py LED/pee) \u00b7 0 dropped"
+   "text": "done: 3 fixed (w3 trimmed, w5 set+overlay, qa.py LED/pee) · 0 dropped"
   },
   {
    "t": "2026-12-03T11:37:50Z",
    "skill": "review",
-   "text": "done: 10/10 pass \u00b7 sheets viewed \u00b7 stick jumps cosmetic"
+   "text": "done: 10/10 pass · sheets viewed · stick jumps cosmetic"
   },
   {
    "t": "2026-12-03T11:37:50Z",
@@ -1521,22 +1531,12 @@
   {
    "t": "2026-12-03T11:32:22Z",
    "skill": "create",
-   "text": "done: 10/10 rendered \u00b7 ElevenLabs voice (designed H&W voices), no Kokoro fallback"
+   "text": "done: 10/10 rendered · ElevenLabs voice (designed H&W voices), no Kokoro fallback"
   },
   {
    "t": "2026-12-03T11:20:21Z",
    "skill": "create",
    "text": "running: ElevenLabs voiceover: 60 lines (voices designed + saved)"
-  },
-  {
-   "t": "2026-12-03T11:19:32Z",
-   "skill": "research",
-   "text": "done: 10 briefs \u00b7 top product: heated throw \u00b7 series: Winter Body Fix P3, Christmas on a budget P2"
-  },
-  {
-   "t": "2026-12-03T11:17:41Z",
-   "skill": "research",
-   "text": "running: Trends + 10 briefs for 2026-12-04"
   }
  ],
  "day": "2026-12-16",
@@ -1545,5 +1545,5 @@
   "finished": null,
   "summary": ""
  },
- "updated": "2026-12-16T05:12:37Z"
+ "updated": "2026-12-16T05:35:52Z"
 }

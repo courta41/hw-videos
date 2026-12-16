@@ -14,14 +14,14 @@
     {
      "text": "*14 units* a week is the NHS limit.",
      "say": "Fourteen units a week is the N H S limit.",
-     "shot": "head",
+     "shot": "focus",
      "organ": "liver",
      "particle": "#ffb020"
     },
     {
      "text": "That's about *6 pints* of average-strength beer.",
      "say": "That's about six pints of average-strength beer.",
-     "shot": "focus",
+     "shot": "torso",
      "organ": "liver",
      "particle": "#ffb020"
     },
@@ -33,12 +33,12 @@
     {
      "text": "Drink that much? *Spread* it over 3 or more days.",
      "say": "Drink that much? Spread it over three or more days.",
-     "shot": "torso",
+     "shot": "focus",
      "organ": "liver"
     },
     {
      "text": "And have *several* drink-free days each week.",
-     "shot": "focus",
+     "shot": "full",
      "organ": "liver",
      "note": "Source: NHS"
     }
@@ -88,12 +88,13 @@
      "counterSub": "weeks"
     },
     {
-     "text": "Most coughs clear up *on their own*.",
+     "text": "There's usually *no need* to see a GP for a cough.",
      "shot": "wall",
      "object": "water",
      "stage": 2,
      "counter": "3",
-     "counterSub": "weeks"
+     "counterSub": "weeks",
+     "say": "There's usually no need to see a G P for a cough."
     },
     {
      "text": "Still coughing after *3 weeks*? See a GP.",
