@@ -71,3 +71,8 @@
 - stage_body.html: hook scenes rush in; new money shot `hook`; eye `rush`, `blink` and `dry`; brain has folds. The "plain pink brain and liver" problem was update() resetting scale every frame; shapes are now baked into the geometry.
 - render2.py: one voice per video (a part-recorded clip set is ignored). Fixed a rounding bug that could fill `env` with NaN and stop a render.
 - ElevenLabs: 209 credits spent on all 5 lines of h21 (flow DkKI3jJVPeE27oBRYJvj) but not used: that session could not download from elevenlabsusercontent.com. The line "Follow for one body fact a day." (generation m80p7lzNNUo9S2csgdWU) can be downloaded into the health voice cache for free by a session that can reach it.
+
+## 2026-12-16
+- 15 Dec publish report: the remade four were all scheduled (12:15, 15:15, 18:15, 20:15). The unposted 14 Dec batch was replaced by them; problem closed.
+- Batch (3 body + 1 money, per the playbook mix): 12:15 glass/liver (14 units a week = about 6 pints, spread over 3+ days, drink-free days; NHS), 15:15 airway cough timeline (3 to 4 weeks; GP after 3 weeks; NHS), 18:15 money (100-envelope challenge £5,050; 50 envelopes £1,275), 20:15 gut fluids (6 to 8 glasses; tea and coffee count; NHS). Series Parts 10-12.
+- ElevenLabs: one whole video, the 12:15 health video (glass hook). Budget 331 (9,204 left, 27.7 days); spent 183 credits on 4 lines (flow NOxrtvu8CAjXQjHIDrKb); the follow line "Follow for one body fact a day." was downloaded from the 15 Dec generation into the health voice cache for free. The other three videos use the backup voice throughout. Tomorrow: give ElevenLabs to the money video.

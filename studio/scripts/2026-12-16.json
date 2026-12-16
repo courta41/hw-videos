@@ -1,0 +1,230 @@
+{
+ "videos": [
+  {
+   "id": "2026-12-16_h22",
+   "style": "body",
+   "set": "glass",
+   "series": "Inside your body",
+   "title": "14 units a week is the limit",
+   "titleHighlight": [
+    "14 units"
+   ],
+   "cta": "",
+   "scenes": [
+    {
+     "text": "*14 units* a week is the NHS limit.",
+     "say": "Fourteen units a week is the N H S limit.",
+     "shot": "head",
+     "organ": "liver",
+     "particle": "#ffb020"
+    },
+    {
+     "text": "That's about *6 pints* of average-strength beer.",
+     "say": "That's about six pints of average-strength beer.",
+     "shot": "focus",
+     "organ": "liver",
+     "particle": "#ffb020"
+    },
+    {
+     "text": "Follow for one *body fact* a day.",
+     "shot": "orbit",
+     "organ": "heart"
+    },
+    {
+     "text": "Drink that much? *Spread* it over 3 or more days.",
+     "say": "Drink that much? Spread it over three or more days.",
+     "shot": "torso",
+     "organ": "liver"
+    },
+    {
+     "text": "And have *several* drink-free days each week.",
+     "shot": "focus",
+     "organ": "liver",
+     "note": "Source: NHS"
+    }
+   ],
+   "caption": "14 units a week is the limit 🍺 Did you know it was 6 pints? 👇 Source: NHS #alcoholunits #nhs #christmas #insideyourbody #healthtips",
+   "product": "(value) NHS guidance"
+  },
+  {
+   "id": "2026-12-16_h23",
+   "style": "body",
+   "set": "airway",
+   "series": "Inside your body",
+   "title": "Your cough can last 3 to 4 weeks",
+   "titleHighlight": [
+    "3 to 4 weeks"
+   ],
+   "timeline": {
+    "stages": [
+     "WEEK 1",
+     "WEEK 2",
+     "WEEK 3",
+     "3+ WEEKS"
+    ]
+   },
+   "cta": "",
+   "scenes": [
+    {
+     "text": "A cough can take *3 to 4 weeks* to clear.",
+     "say": "A cough can take three to four weeks to clear.",
+     "shot": "follow",
+     "object": "water"
+    },
+    {
+     "text": "Rest, and drink plenty of *fluids*.",
+     "shot": "flow",
+     "object": "water",
+     "stage": 0,
+     "counter": "1",
+     "counterSub": "week"
+    },
+    {
+     "text": "Follow for one *body fact* a day.",
+     "shot": "close",
+     "object": "water",
+     "stage": 1,
+     "counter": "2",
+     "counterSub": "weeks"
+    },
+    {
+     "text": "Most coughs clear up *on their own*.",
+     "shot": "wall",
+     "object": "water",
+     "stage": 2,
+     "counter": "3",
+     "counterSub": "weeks"
+    },
+    {
+     "text": "Still coughing after *3 weeks*? See a GP.",
+     "say": "Still coughing after three weeks? See a G P.",
+     "shot": "follow",
+     "object": "water",
+     "stage": 3,
+     "counter": "3+",
+     "counterSub": "weeks",
+     "note": "Source: NHS"
+    }
+   ],
+   "caption": "Your cough can last 3 to 4 weeks 🤧 Which week are you on? 👇 Source: NHS #cough #nhs #winterhealth #insideyourbody #healthtips",
+   "product": "(value) NHS guidance"
+  },
+  {
+   "id": "2026-12-16_w21",
+   "style": "money",
+   "cta": "",
+   "title": "100 envelopes. £5,050.",
+   "titleHighlight": [
+    "£5,050"
+   ],
+   "scenes": [
+    {
+     "text": "100 envelopes can hold *£5,050*.",
+     "say": "One hundred envelopes can hold five thousand and fifty pounds.",
+     "shot": "hook",
+     "coins": 150,
+     "rain": true,
+     "notes": true,
+     "big": {
+      "count": [
+       0,
+       5050
+      ],
+      "prefix": "£",
+      "sub": "100 envelopes"
+     }
+    },
+    {
+     "text": "Number them *1 to 100*. Pick one a day.",
+     "say": "Number them one to a hundred. Pick one a day.",
+     "shot": "hero",
+     "coins": 40,
+     "big": {
+      "text": "1–100",
+      "sub": "envelopes"
+     }
+    },
+    {
+     "text": "Follow for daily *money tips*.",
+     "shot": "orbit",
+     "coins": 60
+    },
+    {
+     "text": "Put in what it says. Envelope 37? *£37*.",
+     "say": "Put in what it says. Envelope thirty seven? Thirty seven pounds.",
+     "shot": "top",
+     "coins": 100,
+     "big": {
+      "count": [
+       0,
+       37
+      ],
+      "prefix": "£",
+      "sub": "envelope 37"
+     }
+    },
+    {
+     "text": "Too much? *50 envelopes* still make £1,275.",
+     "say": "Too much? Fifty envelopes still make one thousand two hundred and seventy five pounds.",
+     "shot": "jar",
+     "jar": [
+      0.2,
+      1
+     ],
+     "big": {
+      "count": [
+       0,
+       1275
+      ],
+      "prefix": "£",
+      "sub": "envelopes 1 to 50"
+     }
+    }
+   ],
+   "caption": "100 envelopes = £5,050 ✉️ Would you do 100 or 50? 👇 Save this for January. #100envelopechallenge #savingchallenge #moneytips #ukmoney #savingmoney",
+   "product": "(value) saving challenge"
+  },
+  {
+   "id": "2026-12-16_h24",
+   "style": "body",
+   "set": "gut",
+   "series": "Inside your body",
+   "title": "6 to 8 glasses a day",
+   "titleHighlight": [
+    "6 to 8"
+   ],
+   "cta": "",
+   "scenes": [
+    {
+     "text": "Your body needs *6 to 8* glasses of fluid a day.",
+     "say": "Your body needs six to eight glasses of fluid a day.",
+     "shot": "follow",
+     "object": "water"
+    },
+    {
+     "text": "*Tea* and coffee count towards it too.",
+     "shot": "flow",
+     "object": "water"
+    },
+    {
+     "text": "Follow for one *body fact* a day.",
+     "shot": "close",
+     "object": "water"
+    },
+    {
+     "text": "Lower-fat *milk* and lower-sugar drinks count as well.",
+     "shot": "wall",
+     "object": "water"
+    },
+    {
+     "text": "Unwell or sweating? Drink *extra*. Water is best.",
+     "shot": "follow",
+     "object": "water",
+     "note": "Source: NHS"
+    }
+   ],
+   "caption": "6 to 8 glasses a day, and tea counts 🫖 How many have you had today? 👇 Source: NHS #hydration #nhs #drinkwater #insideyourbody #healthtips",
+   "product": "(value) NHS guidance"
+  }
+ ]
+}

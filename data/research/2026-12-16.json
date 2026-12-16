@@ -1,0 +1,64 @@
+{
+ "date": "2026-12-16",
+ "insights": [
+  "15 Dec remade batch scheduled 4/4; followers 1",
+  "Rules from 15 Dec analytics: rush-in openings, statement hooks, follow line in scene 3, one voice per video, 13-17 s",
+  "Mix until 31 Dec: 3 body + 1 money; prefer glass, gut, airway"
+ ],
+ "products": [],
+ "briefs": [
+  {
+   "slot": 1,
+   "theme": "health",
+   "style": "body",
+   "set": "glass",
+   "organ": "liver",
+   "series": "Inside your body (Part 10)",
+   "takeaway": "No more than 14 units a week (about 6 pints of average-strength beer), spread over 3 or more days, several drink-free days",
+   "value_score": 5,
+   "sources": [
+    "https://www.nhs.uk/live-well/alcohol-advice/calculating-alcohol-units/",
+    "https://www.nhs.uk/live-well/alcohol-advice/the-risks-of-drinking-too-much/"
+   ],
+   "why": "Christmas week; glass set held 47% at 3 s"
+  },
+  {
+   "slot": 2,
+   "theme": "health",
+   "style": "body",
+   "set": "airway",
+   "timeline": true,
+   "series": "Inside your body (Part 11)",
+   "takeaway": "A cough usually clears up within 3 to 4 weeks; rest and fluids; see a GP if it lasts more than 3 weeks",
+   "value_score": 4,
+   "sources": [
+    "https://www.nhs.uk/conditions/cough/"
+   ],
+   "why": "Winter cough season; timeline format"
+  },
+  {
+   "slot": 3,
+   "theme": "wealth",
+   "style": "money",
+   "takeaway": "100-envelope challenge: \u00a31 to \u00a3100 = \u00a35,050; 50 envelopes = \u00a31,275",
+   "value_score": 4,
+   "sources": [
+    "maths: sum 1..100 = 5,050; sum 1..50 = 1,275"
+   ],
+   "why": "Saving challenge with a big total (search traffic)"
+  },
+  {
+   "slot": 4,
+   "theme": "health",
+   "style": "body",
+   "set": "gut",
+   "series": "Inside your body (Part 12)",
+   "takeaway": "Aim for 6 to 8 cups or glasses of fluid a day; water, lower-fat milk and lower-sugar drinks including tea and coffee count; drink extra if sweating or unwell",
+   "value_score": 4,
+   "sources": [
+    "https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/water-drinks-nutrition/"
+   ],
+   "why": "gut fly-through held 44% at 3 s"
+  }
+ ]
+}
