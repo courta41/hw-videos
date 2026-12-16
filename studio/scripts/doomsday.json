@@ -15,61 +15,40 @@
      "text": "Doomsday's co-director says you only need to watch *two* things first."
     },
     {
-     "kind": "list",
+     "kind": "cast",
      "acc": "blue",
-     "items": [
-      {
-       "t": "Avengers: Endgame",
-       "y": "2019",
-       "why": "Where the original team left off"
-      },
-      {
-       "t": "Loki (both seasons)",
-       "y": "2021–23",
-       "why": "How the multiverse broke open"
-      }
-     ],
-     "show": 1,
-     "active": 0,
-     "fresh": true,
      "kick": "Must-watch 1",
      "head": "Avengers: <em>Endgame</em>",
-     "text": "Number one: *Avengers: Endgame*. It's where the original team left off."
+     "text": "Number one: *Avengers: Endgame*. It's where the original team left off.",
+     "cast": [
+      "ironman",
+      "cap"
+     ],
+     "chip": "AVENGERS: ENDGAME · 2019"
     },
     {
-     "kind": "list",
+     "kind": "cast",
      "acc": "multi",
-     "items": [
-      {
-       "t": "Avengers: Endgame",
-       "y": "2019",
-       "why": "Where the original team left off"
-      },
-      {
-       "t": "Loki (both seasons)",
-       "y": "2021–23",
-       "why": "How the multiverse broke open"
-      }
-     ],
-     "show": 2,
-     "active": 1,
-     "fresh": true,
      "kick": "Must-watch 2",
      "head": "<em>Loki</em>, both seasons",
-     "text": "Number two: *Loki*, both seasons. That's how the multiverse broke open."
+     "text": "Number two: *Loki*, both seasons. That's how the multiverse broke open.",
+     "cast": [
+      "loki"
+     ],
+     "chip": "LOKI · SEASONS 1–2"
     },
     {
-     "kind": "stack",
+     "kind": "cast",
      "acc": "gold",
-     "hot": true,
-     "items": [
-      "+ Multiverse of Madness",
-      "+ Thunderbolts*",
-      "+ The Fantastic Four: First Steps"
-     ],
      "kick": "Bonus round",
      "head": "Got <em>more time?</em>",
-     "text": "Got more time? Add these *three*, and you're fully caught up."
+     "text": "Got more time? Add these *three*, and you're fully caught up.",
+     "cast": [
+      "strange",
+      "yelena",
+      "reed"
+     ],
+     "chip": "+ 3 BONUS PICKS"
     },
     {
      "kind": "date",
@@ -443,14 +422,23 @@
      "at": 99,
      "kick": "Recap 1",
      "head": "<em>Endgame</em> in 60 seconds",
-     "text": "Before Doomsday, here's where *Endgame* left the Avengers."
+     "text": "Before Doomsday, here's where *Endgame* left the Avengers.",
+     "who": "thanos"
     },
     {
      "kind": "dust",
      "acc": "red",
      "kick": "Infinity War",
      "head": "Half of all life, <em>gone</em>",
-     "text": "Thanos had snapped away *half* of all life in the universe."
+     "text": "Thanos had snapped away *half* of all life in the universe.",
+     "cast": [
+      "ironman",
+      "strange",
+      "cap",
+      "bucky",
+      "loki",
+      "sam"
+     ]
     },
     {
      "kind": "dust",
@@ -459,7 +447,15 @@
      "big": "5 YEARS",
      "kick": "The time heist",
      "head": "Five years <em>later</em>",
-     "text": "Five years later, the Avengers pulled off a *time heist*."
+     "text": "Five years later, the Avengers pulled off a *time heist*.",
+     "cast": [
+      "ironman",
+      "strange",
+      "cap",
+      "bucky",
+      "loki",
+      "sam"
+     ]
     },
     {
      "kind": "dust",
@@ -467,7 +463,15 @@
      "reverse": true,
      "kick": "The return",
      "head": "Everyone <em>comes back</em>",
-     "text": "They got the stones back, and brought *everyone* home."
+     "text": "They got the stones back, and brought *everyone* home.",
+     "cast": [
+      "ironman",
+      "strange",
+      "cap",
+      "bucky",
+      "loki",
+      "sam"
+     ]
     },
     {
      "kind": "gems",
@@ -475,7 +479,8 @@
      "at": 1.2,
      "kick": "The final battle",
      "head": "Tony's <em>last snap</em>",
-     "text": "Tony Stark snapped Thanos away, and it *cost* him his life."
+     "text": "Tony Stark snapped Thanos away, and it *cost* him his life.",
+     "who": "ironman"
     },
     {
      "kind": "pass",
@@ -484,7 +489,9 @@
      "b": "SAM",
      "kick": "The shield",
      "head": "A new <em>Captain America</em>",
-     "text": "Steve stayed in the past, and handed the shield to *Sam Wilson*."
+     "text": "Steve stayed in the past, and handed the shield to *Sam Wilson*.",
+     "from": "oldsteve",
+     "to": "sam"
     },
     {
      "kind": "doom",
@@ -518,11 +525,15 @@
      "text": "Doomsday is a *multiverse* story. Here's how it broke open."
     },
     {
-     "kind": "branches",
+     "kind": "cast",
      "acc": "cyan",
      "kick": "Loki",
      "head": "One timeline, <em>shattered</em>",
-     "text": "In Loki, the single timeline split into *countless* universes."
+     "text": "In Loki, the single timeline split into *countless* universes.",
+     "cast": [
+      "loki"
+     ],
+     "chip": "LOKI · 2021–23"
     },
     {
      "kind": "throne",
@@ -532,14 +543,15 @@
      "text": "Loki now sits at the centre, holding the *branches* together."
     },
     {
-     "kind": "incursion",
+     "kind": "cast",
      "acc": "red",
-     "at": 99,
-     "a": "UNIVERSE A",
-     "b": "UNIVERSE B",
      "kick": "Multiverse of Madness",
      "head": "The real <em>threat</em>",
-     "text": "Multiverse of Madness named the danger: an *incursion*."
+     "text": "Multiverse of Madness named the danger: an *incursion*.",
+     "cast": [
+      "strange"
+     ],
+     "chip": "MULTIVERSE OF MADNESS · 2022"
     },
     {
      "kind": "incursion",
@@ -551,15 +563,17 @@
      "text": "Two universes collide, and *both* are destroyed."
     },
     {
-     "kind": "earths",
+     "kind": "cast",
      "acc": "gold",
-     "a": "MAIN MCU",
-     "b": "EARTH-10005",
-     "ship": "left",
      "kick": "Deadpool & Wolverine",
      "head": "Saved from <em>erasing</em>",
      "text": "And Deadpool and Wolverine stopped *Earth-10005* being erased.",
-     "say": "And Deadpool and Wolverine stopped Earth ten thousand and five being erased."
+     "say": "And Deadpool and Wolverine stopped Earth ten thousand and five being erased.",
+     "cast": [
+      "deadpool",
+      "wolverine"
+     ],
+     "chip": "EARTH-10005 · SAVED"
     },
     {
      "kind": "title",
@@ -578,13 +592,18 @@
    "series": "DOOMSDAY PREP · <b>5/6</b>",
    "scenes": [
     {
-     "kind": "pass",
+     "kind": "cast",
      "acc": "blue",
-     "a": "STEVE",
-     "b": "SAM",
      "kick": "Recap 3",
      "head": "Who are the <em>Avengers</em> now?",
-     "text": "Sam Wilson is Captain America now. But the Avengers are *gone*."
+     "text": "Sam Wilson is Captain America now. But the Avengers are *gone*.",
+     "cast": [
+      "sam"
+     ],
+     "chip": "CAPTAIN AMERICA: BRAVE NEW WORLD",
+     "poses": {
+      "sam": "hold"
+     }
     },
     {
      "kind": "portal",
@@ -595,19 +614,19 @@
      "text": "Brave New World ends with a warning: this isn't the *only* world."
     },
     {
-     "kind": "stack",
+     "kind": "cast",
      "acc": "red",
-     "items": [
-      "Yelena",
-      "Bucky",
-      "Red Guardian",
-      "Ghost",
-      "John Walker",
-      "Bob"
-     ],
      "kick": "Thunderbolts*",
      "head": "A team of <em>misfits</em>",
-     "text": "Then a team of misfits saved New York, in *Thunderbolts*."
+     "text": "Then a team of misfits saved New York, in *Thunderbolts*.",
+     "cast": [
+      "yelena",
+      "bucky",
+      "redguard",
+      "ghost",
+      "walker",
+      "bob"
+     ]
     },
     {
      "kind": "stack",
@@ -623,13 +642,16 @@
      "text": "The world was told they're the *New Avengers*."
     },
     {
-     "kind": "versus",
+     "kind": "cast",
      "acc": "gold",
-     "a": "SAM'S\nAVENGERS",
-     "b": "NEW\nAVENGERS",
      "kick": "Post-credits",
      "head": "<em>14 months</em> later",
-     "text": "Fourteen months later, Sam is fighting them over the *name*."
+     "text": "Fourteen months later, Sam is fighting them over the *name*.",
+     "vs": true,
+     "cast": [
+      "sam",
+      "yelena"
+     ]
     },
     {
      "kind": "earths",
@@ -659,14 +681,19 @@
    "series": "DOOMSDAY PREP · <b>6/6</b>",
    "scenes": [
     {
-     "kind": "title",
+     "kind": "cast",
      "acc": "cyan",
-     "big": "828",
-     "sub": "EARTH-828",
      "kick": "Recap 4",
      "head": "Meet the <em>Fantastic Four</em>",
      "text": "The Fantastic Four live on *Earth-828*, a different universe.",
-     "say": "The Fantastic Four live on Earth eight two eight, a different universe."
+     "say": "The Fantastic Four live on Earth eight two eight, a different universe.",
+     "cast": [
+      "reed",
+      "sue",
+      "ben",
+      "johnny"
+     ],
+     "chip": "EARTH-828"
     },
     {
      "kind": "devourer",
@@ -677,19 +704,17 @@
      "text": "Galactus came to devour their planet, and wanted baby *Franklin*."
     },
     {
-     "kind": "stack",
+     "kind": "cast",
      "acc": "cyan",
-     "hot": true,
-     "items": [
-      "Reed",
-      "Sue",
-      "Ben",
-      "Johnny",
-      "+ baby Franklin"
-     ],
      "kick": "Family first",
      "head": "They <em>refused</em>",
-     "text": "The family refused, and stopped him *together*."
+     "text": "The family refused, and stopped him *together*.",
+     "cast": [
+      "reed",
+      "sue",
+      "ben"
+     ],
+     "baby": true
     },
     {
      "kind": "portal",
@@ -705,7 +730,8 @@
      "big": "DOOM",
      "kick": "The mask",
      "head": "A <em>green cloak</em>",
-     "text": "He's holding a mask. That's *Doctor Doom*."
+     "text": "He's holding a mask. That's *Doctor Doom*.",
+     "hidden": true
     },
     {
      "kind": "date",
