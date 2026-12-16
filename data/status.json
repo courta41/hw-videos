@@ -34,19 +34,19 @@
    "updated": "2026-12-16T05:35:52Z"
   },
   "review": {
-   "state": "running",
-   "summary": "QA on 4 videos",
-   "updated": "2026-12-16T05:35:52Z"
+   "state": "done",
+   "summary": "4/4 pass, 0 issues, sync 100%, -15 LUFS",
+   "updated": "2026-12-16T06:07:57Z"
   },
   "edit": {
-   "state": "waiting",
-   "summary": "",
-   "updated": "2026-12-16T05:11:01Z"
+   "state": "done",
+   "summary": "2 pre-QA fixes: cough video lengthened to 13.3 s; liver hook now rushes into the liver",
+   "updated": "2026-12-16T06:07:57Z"
   },
   "package": {
-   "state": "waiting",
-   "summary": "",
-   "updated": "2026-12-16T05:11:01Z"
+   "state": "done",
+   "summary": "Drive: H&W Daily/2026-12-16 (4 videos)",
+   "updated": "2026-12-16T06:07:57Z"
   },
   "publish": {
    "state": "done",
@@ -63,26 +63,30 @@
   {
    "id": "2026-12-16_h22",
    "theme": "health",
-   "stage": "rendered",
-   "updated": "2026-12-16T05:35:52Z"
+   "stage": "packaged",
+   "updated": "2026-12-16T06:07:56Z",
+   "verdict": "pass"
   },
   {
    "id": "2026-12-16_h23",
    "theme": "health",
-   "stage": "rendered",
-   "updated": "2026-12-16T05:35:52Z"
+   "stage": "packaged",
+   "updated": "2026-12-16T06:07:56Z",
+   "verdict": "pass"
   },
   {
    "id": "2026-12-16_w21",
    "theme": "wealth",
-   "stage": "rendered",
-   "updated": "2026-12-16T05:35:52Z"
+   "stage": "packaged",
+   "updated": "2026-12-16T06:07:56Z",
+   "verdict": "pass"
   },
   {
    "id": "2026-12-16_h24",
    "theme": "health",
-   "stage": "rendered",
-   "updated": "2026-12-16T05:35:52Z"
+   "stage": "packaged",
+   "updated": "2026-12-16T06:07:56Z",
+   "verdict": "pass"
   }
  ],
  "problems": [
@@ -396,6 +400,12 @@
  ],
  "notifications": [
   {
+   "t": "2026-12-16T06:07:57Z",
+   "text": "16 Dec: 4 videos ready. Open the H&W Publisher chat and type publish",
+   "severity": "action",
+   "link": "https://drive.google.com/drive/folders/1kJBeKxeIGDZS0hSPrwrtyKhCrAL5OLKJ"
+  },
+  {
    "t": "2026-12-15T06:01:26Z",
    "text": "15 Dec: 4 videos ready. Open the H&W Publisher chat and type publish",
    "severity": "action",
@@ -547,6 +557,26 @@
   }
  ],
  "log": [
+  {
+   "t": "2026-12-16T06:07:57Z",
+   "skill": "chief",
+   "text": "Run finished: 4 videos in Drive (3 body, 1 money). 12:15 fully in ElevenLabs (183 credits). Followers 1."
+  },
+  {
+   "t": "2026-12-16T06:07:57Z",
+   "skill": "package",
+   "text": "done: Drive: H&W Daily/2026-12-16 (4 videos)"
+  },
+  {
+   "t": "2026-12-16T06:07:57Z",
+   "skill": "edit",
+   "text": "done: 2 pre-QA fixes: cough video lengthened to 13.3 s; liver hook now rushes into the liver"
+  },
+  {
+   "t": "2026-12-16T06:07:57Z",
+   "skill": "review",
+   "text": "done: 4/4 pass, 0 issues, sync 100%, -15 LUFS"
+  },
   {
    "t": "2026-12-16T05:38:51Z",
    "skill": "create",
@@ -1526,33 +1556,13 @@
    "t": "2026-12-03T11:37:50Z",
    "skill": "edit",
    "text": "done: 3 fixed (w3 trimmed, w5 set+overlay, qa.py LED/pee) · 0 dropped"
-  },
-  {
-   "t": "2026-12-03T11:37:50Z",
-   "skill": "review",
-   "text": "done: 10/10 pass · sheets viewed · stick jumps cosmetic"
-  },
-  {
-   "t": "2026-12-03T11:37:50Z",
-   "skill": "review",
-   "text": "problem (note): Stick man jumps ~80-95px at set/pose changes (4 videos)"
-  },
-  {
-   "t": "2026-12-03T11:32:22Z",
-   "skill": "review",
-   "text": "running: QA 10 videos"
-  },
-  {
-   "t": "2026-12-03T11:32:22Z",
-   "skill": "create",
-   "text": "done: 10/10 rendered · ElevenLabs voice (designed H&W voices), no Kokoro fallback"
   }
  ],
  "day": "2026-12-16",
  "run": {
   "started": "2026-12-16T05:11:01Z",
-  "finished": null,
-  "summary": ""
+  "finished": "2026-12-16T06:07:57Z",
+  "summary": "4 videos in Drive (3 body, 1 money). 12:15 fully in ElevenLabs (183 credits). Followers 1."
  },
- "updated": "2026-12-16T05:38:51Z"
+ "updated": "2026-12-16T06:07:57Z"
 }

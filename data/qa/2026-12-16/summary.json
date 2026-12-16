@@ -1,0 +1,46 @@
+[
+  {
+    "id": "2026-12-16_h22",
+    "theme": "health",
+    "verdict": "pass",
+    "duration": 16.8,
+    "lufs": -15.3,
+    "peak": -1.5,
+    "sync_pct": 100,
+    "issues": [],
+    "sheet": "2026-12-16_h22_sheet.jpg"
+  },
+  {
+    "id": "2026-12-16_h23",
+    "theme": "health",
+    "verdict": "pass",
+    "duration": 13.3,
+    "lufs": -15.3,
+    "peak": -1.4,
+    "sync_pct": 100,
+    "issues": [],
+    "sheet": "2026-12-16_h23_sheet.jpg"
+  },
+  {
+    "id": "2026-12-16_w21",
+    "theme": "wealth",
+    "verdict": "pass",
+    "duration": 17.2,
+    "lufs": -15.3,
+    "peak": -1.5,
+    "sync_pct": 100,
+    "issues": [],
+    "sheet": "2026-12-16_w21_sheet.jpg"
+  },
+  {
+    "id": "2026-12-16_h24",
+    "theme": "health",
+    "verdict": "pass",
+    "duration": 14.2,
+    "lufs": -15.2,
+    "peak": -1.4,
+    "sync_pct": 100,
+    "issues": [],
+    "sheet": "2026-12-16_h24_sheet.jpg"
+  }
+]
